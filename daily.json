@@ -17187,8 +17187,9 @@
   "core_rotation_v34": 4,
   "teaching_api": {
     "date": "2026-11-30",
-    "calls": 2,
-    "core": 2
+    "calls": 3,
+    "core": 2,
+    "news": 1
   },
   "course_status_v34": {
     "authored_total": 30,
@@ -17206,22 +17207,22 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-11-30T02:12:27.467722+00:00",
+    "run_at": "2026-11-30T19:12:47.054123+00:00",
     "new_published": 0,
     "new_ids": [],
     "pending": 16,
-    "api_remaining": 3,
-    "api_error": "",
-    "next_retry_utc": null
+    "api_remaining": 2,
+    "api_error": "HTTP 503",
+    "next_retry_utc": "2026-11-30T19:42:46.962130+00:00"
   },
   "api_health_v41": {
-    "last_model": "gemini-3.5-flash-lite",
-    "last_scope": "core",
-    "last_attempt": "2026-11-30T02:12:20.953760+00:00",
-    "consecutive_failures": 0,
-    "retry_after": 0,
-    "last_error": "",
-    "last_http": 200,
+    "last_model": "gemini-3.8-flash",
+    "last_scope": "news",
+    "last_attempt": "2026-11-30T19:12:22.869392+00:00",
+    "consecutive_failures": 1,
+    "retry_after": 1796067766.96213,
+    "last_error": "HTTP 503",
+    "last_http": 503,
     "last_success": "2026-11-30T02:12:27.324793+00:00"
   }
 }
