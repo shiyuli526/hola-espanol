@@ -12335,6 +12335,774 @@
           "meaning": "一个；某个（阴性）",
           "en": "a; one",
           "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
+        },
+        "actividad": {
+          "word": "actividad",
+          "meaning": "活动",
+          "en": "activity",
+          "es": "facultad de hacer algo o conjunto de operaciones",
+          "lemma": "actividad",
+          "pos": "sustantivo femenino singular"
+        },
+        "además": {
+          "word": "además",
+          "meaning": "此外",
+          "en": "furthermore",
+          "es": "expresión que indica la incorporación de otro argumento",
+          "lemma": "además",
+          "pos": "adverbio"
+        },
+        "al": {
+          "word": "al",
+          "meaning": "到... / 在... (a + el)",
+          "en": "to the",
+          "es": "contracción de la preposición a y el artículo el",
+          "lemma": "a",
+          "pos": "contracción masculina singular"
+        },
+        "antes": {
+          "word": "antes",
+          "meaning": "之前",
+          "en": "before",
+          "es": "con anterioridad en el tiempo",
+          "lemma": "antes",
+          "pos": "adverbio"
+        },
+        "aprendiendo": {
+          "word": "aprendiendo",
+          "meaning": "正在学习",
+          "en": "learning",
+          "es": "adquirir el conocimiento de algo",
+          "lemma": "aprender",
+          "pos": "verbo gerundio"
+        },
+        "ayuda": {
+          "word": "ayuda",
+          "meaning": "帮助",
+          "en": "help",
+          "es": "asistencia o auxilio que se presta",
+          "lemma": "ayuda",
+          "pos": "sustantivo femenino singular"
+        },
+        "biblioteca": {
+          "word": "biblioteca",
+          "meaning": "图书馆",
+          "en": "library",
+          "es": "lugar donde se tiene una colección de libros",
+          "lemma": "biblioteca",
+          "pos": "sustantivo femenino singular"
+        },
+        "bien": {
+          "word": "bien",
+          "meaning": "好",
+          "en": "well",
+          "es": "de manera favorable o correcta",
+          "lemma": "bien",
+          "pos": "adverbio"
+        },
+        "buena": {
+          "word": "buena",
+          "meaning": "好的",
+          "en": "good",
+          "es": "que tiene cualidad favorable",
+          "lemma": "bueno",
+          "pos": "adjetivo femenino singular"
+        },
+        "café": {
+          "word": "café",
+          "meaning": "咖啡",
+          "en": "coffee",
+          "es": "bebida que se obtiene a partir de las semillas tostadas del café",
+          "lemma": "café",
+          "pos": "sustantivo masculino singular"
+        },
+        "chica": {
+          "word": "chica",
+          "meaning": "女孩",
+          "en": "girl",
+          "es": "persona joven",
+          "lemma": "chico",
+          "pos": "sustantivo femenino singular"
+        },
+        "con": {
+          "word": "con",
+          "meaning": "与，和",
+          "en": "with",
+          "es": "preposición que denota compañía o medio",
+          "lemma": "con",
+          "pos": "preposición"
+        },
+        "conocía": {
+          "word": "conocía",
+          "meaning": "认识，了解",
+          "en": "knew",
+          "es": "tener noción o información de alguien o algo",
+          "lemma": "conocer",
+          "pos": "verbo imperfecto 1ª/3ª persona singular"
+        },
+        "conversación": {
+          "word": "conversación",
+          "meaning": "对话",
+          "en": "conversation",
+          "es": "plática entre dos o más personas",
+          "lemma": "conversación",
+          "pos": "sustantivo femenino singular"
+        },
+        "corto": {
+          "word": "corto",
+          "meaning": "短的",
+          "en": "short",
+          "es": "que tiene poca longitud o duración",
+          "lemma": "corto",
+          "pos": "adjetivo masculino singular"
+        },
+        "cuando": {
+          "word": "cuando",
+          "meaning": "当...时",
+          "en": "when",
+          "es": "en el tiempo en que",
+          "lemma": "cuando",
+          "pos": "adverbio"
+        },
+        "cuento": {
+          "word": "cuento",
+          "meaning": "故事",
+          "en": "story",
+          "es": "narración breve de ficción",
+          "lemma": "cuento",
+          "pos": "sustantivo masculino singular"
+        },
+        "cuesta": {
+          "word": "cuesta",
+          "meaning": "困难，费劲",
+          "en": "costs / is difficult",
+          "es": "requerir esfuerzo o dificultad",
+          "lemma": "costar",
+          "pos": "verbo presente 3ª persona singular"
+        },
+        "cómo": {
+          "word": "cómo",
+          "meaning": "如何",
+          "en": "how",
+          "es": "de qué manera",
+          "lemma": "cómo",
+          "pos": "adverbio interrogativo"
+        },
+        "demás": {
+          "word": "demás",
+          "meaning": "其他",
+          "en": "others",
+          "es": "otras personas o cosas",
+          "lemma": "demás",
+          "pos": "pronombre plural"
+        },
+        "difícil": {
+          "word": "difícil",
+          "meaning": "困难的",
+          "en": "difficult",
+          "es": "que requiere mucho esfuerzo",
+          "lemma": "difícil",
+          "pos": "adjetivo singular"
+        },
+        "dijiste": {
+          "word": "dijiste",
+          "meaning": "你说",
+          "en": "you said",
+          "es": "expresar verbalmente un pensamiento",
+          "lemma": "decir",
+          "pos": "verbo pretérito indefinido 2ª persona singular"
+        },
+        "día": {
+          "word": "día",
+          "meaning": "天，日子",
+          "en": "day",
+          "es": "periodo de veinticuatro horas",
+          "lemma": "día",
+          "pos": "sustantivo masculino singular"
+        },
+        "dónde": {
+          "word": "dónde",
+          "meaning": "哪里",
+          "en": "where",
+          "es": "en qué lugar",
+          "lemma": "dónde",
+          "pos": "adverbio interrogativo"
+        },
+        "empezamos": {
+          "word": "empezamos",
+          "meaning": "开始",
+          "en": "we started",
+          "es": "dar principio a una obra o acción",
+          "lemma": "empezar",
+          "pos": "verbo presente/pretérito 1ª persona plural"
+        },
+        "encontrado": {
+          "word": "encontrado",
+          "meaning": "找到",
+          "en": "found",
+          "es": "dar con alguien o algo que se busca",
+          "lemma": "encontrar",
+          "pos": "verbo participio masculino singular"
+        },
+        "entendí": {
+          "word": "entendí",
+          "meaning": "我懂了",
+          "en": "I understood",
+          "es": "comprender el sentido de algo",
+          "lemma": "entender",
+          "pos": "verbo pretérito indefinido 1ª persona singular"
+        },
+        "entonces": {
+          "word": "entonces",
+          "meaning": "那么",
+          "en": "then",
+          "es": "en ese tiempo o por lo tanto",
+          "lemma": "entonces",
+          "pos": "adverbio"
+        },
+        "era": {
+          "word": "era",
+          "meaning": "曾经是",
+          "en": "was",
+          "es": "existir o tener cierta naturaleza en el pasado",
+          "lemma": "ser",
+          "pos": "verbo imperfecto 1ª/3ª persona singular"
+        },
+        "escena": {
+          "word": "escena",
+          "meaning": "场景",
+          "en": "scene",
+          "es": "parte de una obra dramática o narración",
+          "lemma": "escena",
+          "pos": "sustantivo femenino singular"
+        },
+        "eso": {
+          "word": "eso",
+          "meaning": "这个，那个",
+          "en": "that",
+          "es": "pronombre demostrativo neutro",
+          "lemma": "eso",
+          "pos": "pronombre demostrativo neutro"
+        },
+        "español": {
+          "word": "español",
+          "meaning": "西班牙语",
+          "en": "Spanish",
+          "es": "idioma oficial de España",
+          "lemma": "español",
+          "pos": "sustantivo masculino singular"
+        },
+        "estaba": {
+          "word": "estaba",
+          "meaning": "当时在...",
+          "en": "was",
+          "es": "hallarse en un estado o lugar",
+          "lemma": "estar",
+          "pos": "verbo imperfecto 1ª/3ª persona singular"
+        },
+        "está": {
+          "word": "está",
+          "meaning": "在 / 是",
+          "en": "is",
+          "es": "hallarse en determinado estado o lugar",
+          "lemma": "estar",
+          "pos": "verbo presente 3ª persona singular"
+        },
+        "explicar": {
+          "word": "explicar",
+          "meaning": "解释",
+          "en": "to explain",
+          "es": "declarar o manifestar una idea para que se entienda",
+          "lemma": "explicar",
+          "pos": "verbo infinitivo"
+        },
+        "expliqué": {
+          "word": "expliqué",
+          "meaning": "我解释了",
+          "en": "I explained",
+          "es": "declarar o manifestar una idea para que se entienda",
+          "lemma": "explicar",
+          "pos": "verbo pretérito indefinido 1ª persona singular"
+        },
+        "familia": {
+          "word": "familia",
+          "meaning": "家庭",
+          "en": "family",
+          "es": "grupo de personas emparentadas",
+          "lemma": "familia",
+          "pos": "sustantivo femenino singular"
+        },
+        "fin": {
+          "word": "fin",
+          "meaning": "终点，末尾",
+          "en": "end",
+          "es": "término o conclusión de algo",
+          "lemma": "fin",
+          "pos": "sustantivo masculino singular"
+        },
+        "final": {
+          "word": "final",
+          "meaning": "最后",
+          "en": "end",
+          "es": "última parte de algo",
+          "lemma": "final",
+          "pos": "sustantivo masculino singular"
+        },
+        "forma": {
+          "word": "forma",
+          "meaning": "方式",
+          "en": "way / form",
+          "es": "modo o manera de hacer algo",
+          "lemma": "forma",
+          "pos": "sustantivo femenino singular"
+        },
+        "fui": {
+          "word": "fui",
+          "meaning": "我去了",
+          "en": "I went",
+          "es": "desplazarse de un lugar a otro",
+          "lemma": "ir",
+          "pos": "verbo pretérito indefinido 1ª persona singular"
+        },
+        "grupo": {
+          "word": "grupo",
+          "meaning": "小组",
+          "en": "group",
+          "es": "conjunto de personas o cosas",
+          "lemma": "grupo",
+          "pos": "sustantivo masculino singular"
+        },
+        "hablar": {
+          "word": "hablar",
+          "meaning": "说，讲话",
+          "en": "to speak",
+          "es": "emitir palabras para comunicarse",
+          "lemma": "hablar",
+          "pos": "verbo infinitivo"
+        },
+        "hablaron": {
+          "word": "hablaron",
+          "meaning": "他们说话了",
+          "en": "they spoke",
+          "es": "emitir palabras para comunicarse",
+          "lemma": "hablar",
+          "pos": "verbo pretérito indefinido 3ª persona plural"
+        },
+        "has": {
+          "word": "has",
+          "meaning": "你已经... (助动词)",
+          "en": "you have",
+          "es": "auxiliar para formar tiempos compuestos",
+          "lemma": "haber",
+          "pos": "verbo presente 2ª persona singular"
+        },
+        "he": {
+          "word": "he",
+          "meaning": "我已经... (助动词)",
+          "en": "I have",
+          "es": "auxiliar para formar tiempos compuestos",
+          "lemma": "haber",
+          "pos": "verbo presente 1ª persona singular"
+        },
+        "ir": {
+          "word": "ir",
+          "meaning": "去",
+          "en": "to go",
+          "es": "moverse de un sitio hacia otro",
+          "lemma": "ir",
+          "pos": "verbo infinitivo"
+        },
+        "lectura": {
+          "word": "lectura",
+          "meaning": "阅读",
+          "en": "reading",
+          "es": "acción de leer",
+          "lemma": "lectura",
+          "pos": "sustantivo femenino singular"
+        },
+        "les": {
+          "word": "les",
+          "meaning": "向他们，对他们",
+          "en": "to them, for them",
+          "es": "pronombre personal que designa al objeto indirecto plural",
+          "lemma": "él",
+          "pos": "pronombre personal átono, tercera persona plural"
+        },
+        "leísteis": {
+          "word": "leísteis",
+          "meaning": "你们读了",
+          "en": "you read",
+          "es": "segunda persona del plural del pretérito perfecto simple de indicativo del verbo leer",
+          "lemma": "leer",
+          "pos": "verbo transitivo, pretérito perfecto simple, segunda persona plural"
+        },
+        "libro": {
+          "word": "libro",
+          "meaning": "书",
+          "en": "book",
+          "es": "conjunto de hojas de papel con texto impreso encuadernadas",
+          "lemma": "libro",
+          "pos": "sustantivo masculino, singular"
+        },
+        "me": {
+          "word": "me",
+          "meaning": "我（宾格/与格）",
+          "en": "me, to me, myself",
+          "es": "pronombre personal átono que designa al objeto directo o indirecto de primera persona singular",
+          "lemma": "yo",
+          "pos": "pronombre personal átono, primera persona singular"
+        },
+        "mis": {
+          "word": "mis",
+          "meaning": "我的（复数）",
+          "en": "my",
+          "es": "adjetivo posesivo que indica posesión de varios elementos por parte de la primera persona",
+          "lemma": "mi",
+          "pos": "adjetivo posesivo, plural"
+        },
+        "muchas": {
+          "word": "muchas",
+          "meaning": "许多的（阴性复数）",
+          "en": "many, a lot of",
+          "es": "indica una gran cantidad de elementos de género femenino",
+          "lemma": "mucho",
+          "pos": "adjetivo indefinido, femenino plural"
+        },
+        "mucho": {
+          "word": "mucho",
+          "meaning": "非常，很，许多",
+          "en": "a lot, much",
+          "es": "indica una gran intensidad o cantidad",
+          "lemma": "mucho",
+          "pos": "adverbio de cantidad"
+        },
+        "mí": {
+          "word": "mí",
+          "meaning": "我（介词宾语）",
+          "en": "me",
+          "es": "pronombre personal tónico que sigue a una preposición",
+          "lemma": "yo",
+          "pos": "pronombre personal tónico, primera persona singular"
+        },
+        "nadie": {
+          "word": "nadie",
+          "meaning": "没有人",
+          "en": "no one, nobody",
+          "es": "ninguna persona",
+          "lemma": "nadie",
+          "pos": "pronombre indefinido, masculino singular"
+        },
+        "nerviosa": {
+          "word": "nerviosa",
+          "meaning": "紧张的（阴性单数）",
+          "en": "nervous",
+          "es": "que experimenta inquietud o nerviosismo",
+          "lemma": "nervioso",
+          "pos": "adjetivo calificativo, femenino singular"
+        },
+        "nivel": {
+          "word": "nivel",
+          "meaning": "水平，标准",
+          "en": "level",
+          "es": "grado o altura alcanzada en un proceso o actividad",
+          "lemma": "nivel",
+          "pos": "sustantivo masculino, singular"
+        },
+        "nuevas": {
+          "word": "nuevas",
+          "meaning": "新的（阴性复数）",
+          "en": "new",
+          "es": "que no ha existido antes o se conoce por primera vez, género femenino plural",
+          "lemma": "nuevo",
+          "pos": "adjetivo calificativo, femenino plural"
+        },
+        "otro": {
+          "word": "otro",
+          "meaning": "另一个，别的",
+          "en": "other, another",
+          "es": "diferente o adicional a lo mencionado",
+          "lemma": "otro",
+          "pos": "adjetivo indefinido, masculino singular"
+        },
+        "palabras": {
+          "word": "palabras",
+          "meaning": "单词，话语",
+          "en": "words",
+          "es": "unidades de lenguaje con significado, en plural",
+          "lemma": "palabra",
+          "pos": "sustantivo femenino, plural"
+        },
+        "para": {
+          "word": "para",
+          "meaning": "为了，对于",
+          "en": "for, to",
+          "es": "indica el destino, objetivo o finalidad de una acción",
+          "lemma": "para",
+          "pos": "preposición"
+        },
+        "pedir": {
+          "word": "pedir",
+          "meaning": "请求，要求",
+          "en": "to ask for, to request",
+          "es": "expresar el deseo de que alguien dé o haga algo",
+          "lemma": "pedir",
+          "pos": "verbo transitivo, infinitivo"
+        },
+        "pequeño": {
+          "word": "pequeño",
+          "meaning": "小的",
+          "en": "small, little",
+          "es": "de tamaño reducido",
+          "lemma": "pequeño",
+          "pos": "adjetivo calificativo, masculino singular"
+        },
+        "personas": {
+          "word": "personas",
+          "meaning": "人（复数）",
+          "en": "people, persons",
+          "es": "seres humanos, en plural",
+          "lemma": "persona",
+          "pos": "sustantivo femenino, plural"
+        },
+        "poco": {
+          "word": "poco",
+          "meaning": "少，一点",
+          "en": "little, a little",
+          "es": "cantidad escasa",
+          "lemma": "poco",
+          "pos": "adverbio de cantidad"
+        },
+        "por": {
+          "word": "por",
+          "meaning": "由于，通过，经由",
+          "en": "by, through, for",
+          "es": "indica causa, motivo o medio",
+          "lemma": "por",
+          "pos": "preposición"
+        },
+        "practicar": {
+          "word": "practicar",
+          "meaning": "练习",
+          "en": "to practice",
+          "es": "ejercitar una actividad para adquirir destreza",
+          "lemma": "practicar",
+          "pos": "verbo transitivo, infinitivo"
+        },
+        "preguntó": {
+          "word": "preguntó",
+          "meaning": "问，询问",
+          "en": "asked",
+          "es": "tercera persona del singular del pretérito perfecto simple de indicativo del verbo preguntar",
+          "lemma": "preguntar",
+          "pos": "verbo transitivo, pretérito perfecto simple, tercera persona singular"
+        },
+        "principio": {
+          "word": "principio",
+          "meaning": "开始，起初",
+          "en": "beginning, start",
+          "es": "primer momento o parte de algo",
+          "lemma": "principio",
+          "pos": "sustantivo masculino, singular"
+        },
+        "propias": {
+          "word": "propias",
+          "meaning": "自己的（阴性复数）",
+          "en": "own",
+          "es": "perteneciente de manera exclusiva a alguien, género femenino plural",
+          "lemma": "propio",
+          "pos": "adjetivo determinativo, femenino plural"
+        },
+        "próxima": {
+          "word": "próxima",
+          "meaning": "下一次的，紧接的（阴性）",
+          "en": "next",
+          "es": "que sucederá inmediatamente después, género femenino",
+          "lemma": "próximo",
+          "pos": "adjetivo calificativo, femenino singular"
+        },
+        "pude": {
+          "word": "pude",
+          "meaning": "我能够（过去式）",
+          "en": "I could, I managed to",
+          "es": "primera persona del singular del pretérito perfecto simple de indicativo del verbo poder",
+          "lemma": "poder",
+          "pos": "verbo modal, pretérito perfecto simple, primera persona singular"
+        },
+        "pudiste": {
+          "word": "pudiste",
+          "meaning": "你能够（过去式）",
+          "en": "you could, you managed to",
+          "es": "segunda persona del singular del pretérito perfecto simple de indicativo del verbo poder",
+          "lemma": "poder",
+          "pos": "verbo modal, pretérito perfecto simple, segunda persona singular"
+        },
+        "que": {
+          "word": "que",
+          "meaning": "连词/代词：……的，引导从句",
+          "en": "that, which, who",
+          "es": "conjunción subordinante o pronombre relativo",
+          "lemma": "que",
+          "pos": "conjunción o pronombre"
+        },
+        "quedado": {
+          "word": "quedado",
+          "meaning": "约好，留下（分词）",
+          "en": "met up, stayed",
+          "es": "participio del verbo quedar, usado en tiempos compuestos",
+          "lemma": "quedar",
+          "pos": "verbo pronominal o intransitivo, participio"
+        },
+        "querías": {
+          "word": "querías",
+          "meaning": "你想要（过去未完成时）",
+          "en": "you wanted",
+          "es": "segunda persona del singular del pretérito imperfecto de indicativo del verbo querer",
+          "lemma": "querer",
+          "pos": "verbo transitivo, pretérito imperfecto, segunda persona singular"
+        },
+        "quiero": {
+          "word": "quiero",
+          "meaning": "我想要",
+          "en": "I want",
+          "es": "primera persona del singular del presente de indicativo del verbo querer",
+          "lemma": "querer",
+          "pos": "verbo transitivo, presente de indicativo, primera persona singular"
+        },
+        "qué": {
+          "word": "qué",
+          "meaning": "什么（疑问词）",
+          "en": "what",
+          "es": "pronombres o adverbios interrogativos para preguntar por cosas o conceptos",
+          "lemma": "qué",
+          "pos": "pronombre o determinativo interrogativo"
+        },
+        "reunión": {
+          "word": "reunión",
+          "meaning": "会议，聚会",
+          "en": "meeting, gathering",
+          "es": "asamblea o encuentro de personas",
+          "lemma": "reunión",
+          "pos": "sustantivo femenino, singular"
+        },
+        "seguir": {
+          "word": "seguir",
+          "meaning": "继续，跟随",
+          "en": "to follow, to continue",
+          "es": "proseguir con una acción o ir detrás de alguien",
+          "lemma": "seguir",
+          "pos": "verbo transitivo, infinitivo"
+        },
+        "semana": {
+          "word": "semana",
+          "meaning": "星期，周",
+          "en": "week",
+          "es": "período de siete días consecutivos",
+          "lemma": "semana",
+          "pos": "sustantivo femenino, singular"
+        },
+        "sentiste": {
+          "word": "sentiste",
+          "meaning": "你感觉（过去式）",
+          "en": "you felt",
+          "es": "segunda persona del singular del pretérito perfecto simple de indicativo del verbo sentir",
+          "lemma": "sentir",
+          "pos": "verbo pronominal, pretérito perfecto simple, segunda persona singular"
+        },
+        "sobre": {
+          "word": "sobre",
+          "meaning": "关于，在……上面",
+          "en": "on, about",
+          "es": "indica el tema de un discurso o la posición superior",
+          "lemma": "sobre",
+          "pos": "preposición"
+        },
+        "suerte": {
+          "word": "suerte",
+          "meaning": "运气，幸亏（作插入语）",
+          "en": "luck, fortunately",
+          "es": "circunstancia favorable o fortuna",
+          "lemma": "suerte",
+          "pos": "sustantivo femenino, singular"
+        },
+        "sábado": {
+          "word": "sábado",
+          "meaning": "星期六",
+          "en": "Saturday",
+          "es": "séptimo día de la semana",
+          "lemma": "sábado",
+          "pos": "sustantivo masculino, singular"
+        },
+        "tal": {
+          "word": "tal",
+          "meaning": "如此，这样（如 ¿qué tal?）",
+          "en": "such, like (in greetings: how is it going?)",
+          "es": "empleado en expresiones para preguntar por el estado de algo",
+          "lemma": "tal",
+          "pos": "adjetivo o adverbio"
+        },
+        "te": {
+          "word": "te",
+          "meaning": "你（宾格/与格）",
+          "en": "you",
+          "es": "pronombre personal átono que designa al objeto directo o indirecto de segunda persona singular",
+          "lemma": "tú",
+          "pos": "pronombre personal átono, segunda persona singular"
+        },
+        "toda": {
+          "word": "toda",
+          "meaning": "整个的，所有的（阴性单数）",
+          "en": "all, whole",
+          "es": "por entero, sin que falte nada, género femenino singular",
+          "lemma": "todo",
+          "pos": "adjetivo indefinido, femenino singular"
+        },
+        "todo": {
+          "word": "todo",
+          "meaning": "所有的，一切（阳性单数）",
+          "en": "all, everything",
+          "es": "la totalidad de algo",
+          "lemma": "todo",
+          "pos": "pronombre o adjetivo indefinido, masculino singular"
+        },
+        "tomar": {
+          "word": "tomar",
+          "meaning": "喝，取",
+          "en": "to take, to drink",
+          "es": "ingerir un líquido o alimento",
+          "lemma": "tomar",
+          "pos": "verbo transitivo, infinitivo"
+        },
+        "tu": {
+          "word": "tu",
+          "meaning": "你的",
+          "en": "your",
+          "es": "adjetivo posesivo que indica pertenencia a la segunda persona singular",
+          "lemma": "tu",
+          "pos": "adjetivo posesivo, singular"
+        },
+        "tuviste": {
+          "word": "tuviste",
+          "meaning": "你拥有，你不得不（过去式）",
+          "en": "you had",
+          "es": "segunda persona del singular del pretérito perfecto simple de indicativo del verbo tener",
+          "lemma": "tener",
+          "pos": "verbo transitivo, pretérito perfecto simple, segunda persona singular"
+        },
+        "varias": {
+          "word": "varias",
+          "meaning": "几个的，不同的（阴性复数）",
+          "en": "several",
+          "es": "más de dos y sin llegar a ser muchos, género femenino plural",
+          "lemma": "vario",
+          "pos": "adjetivo indefinido, femenino plural"
+        },
+        "vas": {
+          "word": "vas",
+          "meaning": "你去（现在时）",
+          "en": "you go",
+          "es": "segunda persona del singular del presente de indicativo del verbo ir",
+          "lemma": "ir",
+          "pos": "verbo intransitivo, presente de indicativo, segunda persona singular"
         }
       },
       "dict": {
@@ -12352,7 +13120,103 @@
         "la": "阴性定冠词；她/它（直接宾语代词）",
         "los": "阳性复数定冠词；他们/它们（直接宾语）",
         "un": "一个；某个",
-        "una": "一个；某个（阴性）"
+        "una": "一个；某个（阴性）",
+        "actividad": "活动",
+        "además": "此外",
+        "al": "到... / 在... (a + el)",
+        "antes": "之前",
+        "aprendiendo": "正在学习",
+        "ayuda": "帮助",
+        "biblioteca": "图书馆",
+        "bien": "好",
+        "buena": "好的",
+        "café": "咖啡",
+        "chica": "女孩",
+        "con": "与，和",
+        "conocía": "认识，了解",
+        "conversación": "对话",
+        "corto": "短的",
+        "cuando": "当...时",
+        "cuento": "故事",
+        "cuesta": "困难，费劲",
+        "cómo": "如何",
+        "demás": "其他",
+        "difícil": "困难的",
+        "dijiste": "你说",
+        "día": "天，日子",
+        "dónde": "哪里",
+        "empezamos": "开始",
+        "encontrado": "找到",
+        "entendí": "我懂了",
+        "entonces": "那么",
+        "era": "曾经是",
+        "escena": "场景",
+        "eso": "这个，那个",
+        "español": "西班牙语",
+        "estaba": "当时在...",
+        "está": "在 / 是",
+        "explicar": "解释",
+        "expliqué": "我解释了",
+        "familia": "家庭",
+        "fin": "终点，末尾",
+        "final": "最后",
+        "forma": "方式",
+        "fui": "我去了",
+        "grupo": "小组",
+        "hablar": "说，讲话",
+        "hablaron": "他们说话了",
+        "has": "你已经... (助动词)",
+        "he": "我已经... (助动词)",
+        "ir": "去",
+        "lectura": "阅读",
+        "les": "向他们，对他们",
+        "leísteis": "你们读了",
+        "libro": "书",
+        "me": "我（宾格/与格）",
+        "mis": "我的（复数）",
+        "muchas": "许多的（阴性复数）",
+        "mucho": "非常，很，许多",
+        "mí": "我（介词宾语）",
+        "nadie": "没有人",
+        "nerviosa": "紧张的（阴性单数）",
+        "nivel": "水平，标准",
+        "nuevas": "新的（阴性复数）",
+        "otro": "另一个，别的",
+        "palabras": "单词，话语",
+        "para": "为了，对于",
+        "pedir": "请求，要求",
+        "pequeño": "小的",
+        "personas": "人（复数）",
+        "poco": "少，一点",
+        "por": "由于，通过，经由",
+        "practicar": "练习",
+        "preguntó": "问，询问",
+        "principio": "开始，起初",
+        "propias": "自己的（阴性复数）",
+        "próxima": "下一次的，紧接的（阴性）",
+        "pude": "我能够（过去式）",
+        "pudiste": "你能够（过去式）",
+        "que": "连词/代词：……的，引导从句",
+        "quedado": "约好，留下（分词）",
+        "querías": "你想要（过去未完成时）",
+        "quiero": "我想要",
+        "qué": "什么（疑问词）",
+        "reunión": "会议，聚会",
+        "seguir": "继续，跟随",
+        "semana": "星期，周",
+        "sentiste": "你感觉（过去式）",
+        "sobre": "关于，在……上面",
+        "suerte": "运气，幸亏（作插入语）",
+        "sábado": "星期六",
+        "tal": "如此，这样（如 ¿qué tal?）",
+        "te": "你（宾格/与格）",
+        "toda": "整个的，所有的（阴性单数）",
+        "todo": "所有的，一切（阳性单数）",
+        "tomar": "喝，取",
+        "tu": "你的",
+        "tuviste": "你拥有，你不得不（过去式）",
+        "varias": "几个的，不同的（阴性复数）",
+        "vas": "你去（现在时）"
       },
       "library": "core",
       "core_key": "A2:2",
@@ -16322,8 +17186,9 @@
   },
   "core_rotation_v34": 4,
   "teaching_api": {
-    "date": "2026-11-29",
-    "calls": 5
+    "date": "2026-11-30",
+    "calls": 2,
+    "core": 2
   },
   "course_status_v34": {
     "authored_total": 30,
@@ -16341,12 +17206,22 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-11-29T22:11:45.053479+00:00",
+    "run_at": "2026-11-30T02:12:27.467722+00:00",
     "new_published": 0,
     "new_ids": [],
     "pending": 16,
-    "api_remaining": 0,
+    "api_remaining": 3,
     "api_error": "",
     "next_retry_utc": null
+  },
+  "api_health_v41": {
+    "last_model": "gemini-3.5-flash-lite",
+    "last_scope": "core",
+    "last_attempt": "2026-11-30T02:12:20.953760+00:00",
+    "consecutive_failures": 0,
+    "retry_after": 0,
+    "last_error": "",
+    "last_http": 200,
+    "last_success": "2026-11-30T02:12:27.324793+00:00"
   }
 }
