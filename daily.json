@@ -13329,6 +13329,257 @@
   "audio_recovery_v29": true,
   "teaching_pending": [
     {
+      "level": "A2",
+      "genre": "account",
+      "title": "课程 A2-04：小时候的一个星期天",
+      "esTitle": "Los domingos de mi infancia",
+      "pairs": [
+        [
+          "Cuando era pequeña, los domingos eran mis días favoritos porque no tenía que levantarme temprano para ir al colegio.",
+          "小时候，星期天是我最喜欢的日子，因为不必早起上学。"
+        ],
+        [
+          "Vivíamos en un piso pequeño y mis abuelos tenían una casa con jardín a las afueras de la ciudad.",
+          "我们住在一套小公寓里，而爷爷奶奶在城郊有一栋带花园的房子。"
+        ],
+        [
+          "Cada domingo íbamos allí en autobús y llevábamos algo para compartir durante la comida.",
+          "每个星期天我们乘公交过去，带些东西在吃饭时一起分享。"
+        ],
+        [
+          "Mientras los mayores preparaban la comida, mi hermano y yo jugábamos en el jardín o leíamos cuentos.",
+          "大人们准备饭菜时，我和弟弟在花园里玩耍或读故事书。"
+        ],
+        [
+          "Un día empezó a llover muy fuerte y tuvimos que entrar en casa antes de lo previsto.",
+          "有一天突然下起大雨，我们不得不比预想的更早进屋。"
+        ],
+        [
+          "Mi abuela sacó una caja llena de fotos antiguas y nos contó la historia de cada persona.",
+          "奶奶拿出一个装满旧照片的盒子，给我们讲每个人的故事。"
+        ],
+        [
+          "Entonces descubrí que mi padre también vivió en aquella casa cuando tenía mi edad.",
+          "那时我发现，爸爸在我这个年纪时也曾住在那栋房子里。"
+        ],
+        [
+          "A partir de aquel día, empecé a interesarme mucho más por las historias de mi familia y a hacer preguntas.",
+          "从那天起，我对家人的故事更感兴趣，也开始问问题。"
+        ],
+        [
+          "Ahora vivo lejos, pero todavía llamo a mi abuela los domingos para recordar aquellos momentos.",
+          "现在我住得很远，但星期天仍会打电话给奶奶，一起回忆那些时光。"
+        ]
+      ],
+      "grammar": "目标：区分习惯背景和一次性事件。① imperfecto：era、vivíamos、íbamos、jugábamos 描写过去习惯。② indefinido：empezó、sacó、descubrí 推动故事。vivió 表示完成的过去经历。语块：a las afueras 在城郊；mientras 当……时；antes de lo previsto 比预计早；desde aquel día 从那天起。迁移：De pequeña iba al parque los domingos, pero un día empezó a nevar.",
+      "questions": [
+        {
+          "q": "¿Qué hacían normalmente los niños mientras se preparaba la comida?",
+          "options": [
+            "Volvían al colegio.",
+            "Preparaban las fotos.",
+            "Jugaban o leían cuentos."
+          ],
+          "answer": 2,
+          "evidence": "mi hermano y yo jugábamos en el jardín o leíamos cuentos"
+        },
+        {
+          "q": "¿Qué cambió aquel domingo de lluvia?",
+          "options": [
+            "La familia dejó de visitarla.",
+            "La abuela les enseñó fotos y contó historias.",
+            "El autobús no llegó."
+          ],
+          "answer": 1,
+          "evidence": "Mi abuela sacó una caja llena de fotos antiguas"
+        },
+        {
+          "q": "¿Qué hace ahora la narradora los domingos?",
+          "options": [
+            "Llama a su abuela.",
+            "Viaja siempre a la ciudad.",
+            "Lee las fotos en el jardín."
+          ],
+          "answer": 0,
+          "evidence": "todavía llamo a mi abuela los domingos"
+        }
+      ],
+      "course": {
+        "level": "A2",
+        "sequence": 3,
+        "unit": 2,
+        "cycle": 1,
+        "phase": "introduce",
+        "unit_title": "Narrating the past",
+        "grammar": "imperfect for background versus indefinido",
+        "theme": "a childhood memory",
+        "expressions": "antes; mientras; de repente; entonces",
+        "review_expressions": "esta semana; ayer; al final; por suerte",
+        "objective": "Introduce target expressions naturally"
+      },
+      "lexicon": {
+        "y": {
+          "meaning": "和",
+          "en": "and",
+          "es": "Une palabras o ideas.",
+          "lemma": "y",
+          "pos": "conjunción"
+        },
+        "pero": {
+          "lemma": "pero",
+          "pos": "conjunción",
+          "meaning": "但是",
+          "en": "but",
+          "es": "Introduce una idea que contrasta con la anterior."
+        },
+        "o": {
+          "lemma": "o",
+          "pos": "conjunción disyuntiva",
+          "meaning": "或者",
+          "en": "or",
+          "es": "Presenta alternativas."
+        },
+        "muy": {
+          "lemma": "muy",
+          "pos": "adverbio de grado",
+          "meaning": "很；非常",
+          "en": "very",
+          "es": "Intensifica el significado de un adjetivo o adverbio."
+        },
+        "de": {
+          "lemma": "de",
+          "pos": "preposición",
+          "meaning": "的；从；用于固定搭配",
+          "en": "of; from; in fixed expressions",
+          "es": "Relaciona elementos, indica origen, pertenencia u otras relaciones."
+        },
+        "a": {
+          "lemma": "a",
+          "pos": "preposición",
+          "meaning": "向；到；在（时间）；引出补语",
+          "en": "to; at; marks certain complements",
+          "es": "Indica destino, hora o introduce determinados complementos."
+        },
+        "en": {
+          "lemma": "en",
+          "pos": "preposición",
+          "meaning": "在；用；处于",
+          "en": "in; on; at; by",
+          "es": "Indica lugar, situación, medio u otras relaciones."
+        },
+        "no": {
+          "lemma": "no",
+          "pos": "adverbio de negación",
+          "meaning": "不；没有；不是",
+          "en": "no; not",
+          "es": "Niega una afirmación, acción o idea."
+        },
+        "el": {
+          "lemma": "el",
+          "pos": "artículo determinado masculino singular",
+          "meaning": "阳性单数定冠词",
+          "en": "the",
+          "es": "Determina un nombre masculino singular."
+        },
+        "la": {
+          "lemma": "el / la",
+          "pos": "artículo determinado o pronombre átono femenino",
+          "meaning": "阴性定冠词；她/它（直接宾语代词）",
+          "en": "the; her; it",
+          "es": "Determina un nombre femenino o sustituye un complemento directo femenino."
+        },
+        "las": {
+          "lemma": "el / la",
+          "pos": "artículo determinado o pronombre átono femenino plural",
+          "meaning": "阴性复数定冠词；她们/它们（直接宾语）",
+          "en": "the; them",
+          "es": "Determina nombres femeninos plurales o sustituye un complemento directo femenino plural."
+        },
+        "los": {
+          "lemma": "el",
+          "pos": "artículo determinado o pronombre átono masculino plural",
+          "meaning": "阳性复数定冠词；他们/它们（直接宾语）",
+          "en": "the; them",
+          "es": "Determina nombres masculinos plurales o sustituye un complemento directo masculino plural."
+        },
+        "un": {
+          "lemma": "uno",
+          "pos": "artículo indeterminado masculino singular",
+          "meaning": "一个；某个",
+          "en": "a; one",
+          "es": "Introduce un nombre masculino singular no identificado o indica una unidad."
+        },
+        "una": {
+          "lemma": "uno",
+          "pos": "artículo indeterminado femenino singular",
+          "meaning": "一个；某个（阴性）",
+          "en": "a; one",
+          "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
+        }
+      },
+      "dict": {
+        "y": "和",
+        "pero": "但是",
+        "o": "或者",
+        "muy": "很；非常",
+        "de": "的；从；用于固定搭配",
+        "a": "向；到；在（时间）；引出补语",
+        "en": "在；用；处于",
+        "no": "不；没有；不是",
+        "el": "阳性单数定冠词",
+        "la": "阴性定冠词；她/它（直接宾语代词）",
+        "las": "阴性复数定冠词；她们/它们（直接宾语）",
+        "los": "阳性复数定冠词；他们/它们（直接宾语）",
+        "un": "一个；某个",
+        "una": "一个；某个（阴性）"
+      },
+      "library": "core",
+      "core_key": "A2:3",
+      "_rich_v32": true,
+      "id": "core-a2-04",
+      "source": {
+        "name": "原创固定课程 · CEFR/PCIC分级参考（非新闻）",
+        "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm",
+        "date": "2026-11-26"
+      },
+      "cover": "covers/general.svg",
+      "quality": {
+        "rubric": "CEFR/PCIC-inspired; ChatGPT-authored and self-edited; not independently certified",
+        "estimated_level": "A2",
+        "authored": true
+      },
+      "_reviewed": true,
+      "_source": {
+        "kind": "original",
+        "name": "原创教学",
+        "title": "Los domingos de mi infancia",
+        "course": {
+          "level": "A2",
+          "sequence": 3,
+          "unit": 2,
+          "cycle": 1,
+          "phase": "introduce",
+          "unit_title": "Narrating the past",
+          "grammar": "imperfect for background versus indefinido",
+          "theme": "a childhood memory",
+          "expressions": "antes; mientras; de repente; entonces",
+          "review_expressions": "esta semana; ayer; al final; por suerte",
+          "objective": "Introduce target expressions naturally"
+        }
+      },
+      "audio": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
       "level": "B1",
       "genre": "account",
       "title": "课程 B1-01：搬到新城市后如何找到归属感",
@@ -14113,92 +14364,92 @@
     },
     {
       "level": "A2",
-      "genre": "account",
-      "title": "课程 A2-04：小时候的一个星期天",
-      "esTitle": "Los domingos de mi infancia",
+      "genre": "email",
+      "title": "课程 A2-05：给朋友写信讲述搬家经历",
+      "esTitle": "Mi primer mes en otro barrio",
       "pairs": [
         [
-          "Cuando era pequeña, los domingos eran mis días favoritos porque no tenía que levantarme temprano para ir al colegio.",
-          "小时候，星期天是我最喜欢的日子，因为不必早起上学。"
+          "Hola, Sara. Hace un mes que vivo en el nuevo piso y quería contarte cómo me va en el barrio.",
+          "你好，萨拉。我搬到新公寓已经一个月了，想告诉你我在新街区过得怎么样。"
         ],
         [
-          "Vivíamos en un piso pequeño y mis abuelos tenían una casa con jardín a las afueras de la ciudad.",
-          "我们住在一套小公寓里，而爷爷奶奶在城郊有一栋带花园的房子。"
+          "Antes vivía cerca de la universidad, pero compartía una habitación muy pequeña y no tenía espacio para estudiar.",
+          "以前我住在大学附近，但和别人合住一个很小的房间，没有地方学习。"
         ],
         [
-          "Cada domingo íbamos allí en autobús y llevábamos algo para compartir durante la comida.",
-          "每个星期天我们乘公交过去，带些东西在吃饭时一起分享。"
+          "A finales del mes pasado encontré este piso por casualidad, cuando una compañera me habló de una habitación libre.",
+          "上月底我偶然发现了这套房子，当时一个同学告诉我有个空房间。"
         ],
         [
-          "Mientras los mayores preparaban la comida, mi hermano y yo jugábamos en el jardín o leíamos cuentos.",
-          "大人们准备饭菜时，我和弟弟在花园里玩耍或读故事书。"
+          "El día de la mudanza fue bastante largo porque tenía muchas cajas y el ascensor no funcionaba.",
+          "搬家那天很漫长，因为我有很多箱子，而电梯坏了。"
         ],
         [
-          "Un día empezó a llover muy fuerte y tuvimos que entrar en casa antes de lo previsto.",
-          "有一天突然下起大雨，我们不得不比预想的更早进屋。"
+          "Por suerte, los nuevos compañeros de piso me ayudaron a subir las cosas al tercer piso.",
+          "幸好新室友帮我把东西搬上了三楼。"
         ],
         [
-          "Mi abuela sacó una caja llena de fotos antiguas y nos contó la historia de cada persona.",
-          "奶奶拿出一个装满旧照片的盒子，给我们讲每个人的故事。"
+          "Al principio no conocía las tiendas de la zona y tardaba mucho en hacer la compra.",
+          "起初我不认识附近的商店，买东西要花很长时间。"
         ],
         [
-          "Entonces descubrí que mi padre también vivió en aquella casa cuando tenía mi edad.",
-          "那时我发现，爸爸在我这个年纪时也曾住在那栋房子里。"
+          "Ahora ya sé dónde comprar fruta barata y tengo una biblioteca a diez minutos de casa.",
+          "现在我已经知道在哪里买便宜水果，离家十分钟还有一家图书馆。"
         ],
         [
-          "A partir de aquel día, empecé a interesarme mucho más por las historias de mi familia y a hacer preguntas.",
-          "从那天起，我对家人的故事更感兴趣，也开始问问题。"
+          "El trayecto hasta la universidad es un poco más largo, aunque puedo aprovecharlo para escuchar podcasts.",
+          "去大学的路程长了一些，不过我可以利用这段时间听播客。"
         ],
         [
-          "Ahora vivo lejos, pero todavía llamo a mi abuela los domingos para recordar aquellos momentos.",
-          "现在我住得很远，但星期天仍会打电话给奶奶，一起回忆那些时光。"
+          "Cuando tengas tiempo, ven a conocer mi habitación. Podemos preparar una cena juntas y ponernos al día.",
+          "你有空时，来看看我的房间吧。我们可以一起准备晚餐，聊聊近况。"
         ]
       ],
-      "grammar": "目标：区分习惯背景和一次性事件。① imperfecto：era、vivíamos、íbamos、jugábamos 描写过去习惯。② indefinido：empezó、sacó、descubrí 推动故事。vivió 表示完成的过去经历。语块：a las afueras 在城郊；mientras 当……时；antes de lo previsto 比预计早；desde aquel día 从那天起。迁移：De pequeña iba al parque los domingos, pero un día empezó a nevar.",
+      "grammar": "目标：书信中对比过去和现在。① Antes vivía/tenía 描写旧状态；encontré、fue、ayudaron 表示已完成事件。② hace un mes que vivo 表示持续到现在的时间。语块：por casualidad 偶然；hacer la compra 采购；aprovechar el trayecto 利用路程；ponerse al día 互相了解近况。Cuando tengas tiempo 是常用未来时间表达，A2以理解为主。迁移：Antes vivía…, pero ahora…",
       "questions": [
         {
-          "q": "¿Qué hacían normalmente los niños mientras se preparaba la comida?",
+          "q": "¿Por qué quería cambiar de habitación?",
           "options": [
-            "Volvían al colegio.",
-            "Preparaban las fotos.",
-            "Jugaban o leían cuentos."
-          ],
-          "answer": 2,
-          "evidence": "mi hermano y yo jugábamos en el jardín o leíamos cuentos"
-        },
-        {
-          "q": "¿Qué cambió aquel domingo de lluvia?",
-          "options": [
-            "La familia dejó de visitarla.",
-            "La abuela les enseñó fotos y contó historias.",
-            "El autobús no llegó."
-          ],
-          "answer": 1,
-          "evidence": "Mi abuela sacó una caja llena de fotos antiguas"
-        },
-        {
-          "q": "¿Qué hace ahora la narradora los domingos?",
-          "options": [
-            "Llama a su abuela.",
-            "Viaja siempre a la ciudad.",
-            "Lee las fotos en el jardín."
+            "Porque no tenía espacio para estudiar.",
+            "Porque no había tiendas de fruta.",
+            "Porque el nuevo piso tenía un ascensor."
           ],
           "answer": 0,
-          "evidence": "todavía llamo a mi abuela los domingos"
+          "evidence": "no tenía espacio para estudiar"
+        },
+        {
+          "q": "¿Quién le ayudó durante la mudanza?",
+          "options": [
+            "Su profesora.",
+            "Los dueños de la biblioteca.",
+            "Sus nuevos compañeros de piso."
+          ],
+          "answer": 2,
+          "evidence": "los nuevos compañeros de piso me ayudaron"
+        },
+        {
+          "q": "¿Cómo aprovecha ahora el trayecto más largo?",
+          "options": [
+            "Hace la compra en el metro.",
+            "Escucha podcasts.",
+            "Lee cartas de su amiga."
+          ],
+          "answer": 1,
+          "evidence": "puedo aprovecharlo para escuchar podcasts"
         }
       ],
       "course": {
         "level": "A2",
-        "sequence": 3,
+        "sequence": 4,
         "unit": 2,
         "cycle": 1,
-        "phase": "introduce",
+        "phase": "transfer",
         "unit_title": "Narrating the past",
         "grammar": "imperfect for background versus indefinido",
-        "theme": "a childhood memory",
+        "theme": "a move to a new city",
         "expressions": "antes; mientras; de repente; entonces",
         "review_expressions": "esta semana; ayer; al final; por suerte",
-        "objective": "Introduce target expressions naturally"
+        "objective": "Reuse earlier targets in a different situation"
       },
       "lexicon": {
         "y": {
@@ -14215,12 +14466,12 @@
           "en": "but",
           "es": "Introduce una idea que contrasta con la anterior."
         },
-        "o": {
-          "lemma": "o",
-          "pos": "conjunción disyuntiva",
-          "meaning": "或者",
-          "en": "or",
-          "es": "Presenta alternativas."
+        "hasta": {
+          "lemma": "hasta",
+          "pos": "preposición",
+          "meaning": "直到；到",
+          "en": "until; to",
+          "es": "Indica un límite espacial o temporal."
         },
         "muy": {
           "lemma": "muy",
@@ -14228,6 +14479,13 @@
           "meaning": "很；非常",
           "en": "very",
           "es": "Intensifica el significado de un adjetivo o adverbio."
+        },
+        "hola": {
+          "lemma": "hola",
+          "pos": "interjección",
+          "meaning": "你好",
+          "en": "hello",
+          "es": "Saludo habitual al encontrarse con alguien."
         },
         "de": {
           "lemma": "de",
@@ -14303,8 +14561,9 @@
       "dict": {
         "y": "和",
         "pero": "但是",
-        "o": "或者",
+        "hasta": "直到；到",
         "muy": "很；非常",
+        "hola": "你好",
         "de": "的；从；用于固定搭配",
         "a": "向；到；在（时间）；引出补语",
         "en": "在；用；处于",
@@ -14317,9 +14576,9 @@
         "una": "一个；某个（阴性）"
       },
       "library": "core",
-      "core_key": "A2:3",
+      "core_key": "A2:4",
       "_rich_v32": true,
-      "id": "core-a2-04",
+      "id": "core-a2-05",
       "source": {
         "name": "原创固定课程 · CEFR/PCIC分级参考（非新闻）",
         "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm",
@@ -14335,19 +14594,19 @@
       "_source": {
         "kind": "original",
         "name": "原创教学",
-        "title": "Los domingos de mi infancia",
+        "title": "Mi primer mes en otro barrio",
         "course": {
           "level": "A2",
-          "sequence": 3,
+          "sequence": 4,
           "unit": 2,
           "cycle": 1,
-          "phase": "introduce",
+          "phase": "transfer",
           "unit_title": "Narrating the past",
           "grammar": "imperfect for background versus indefinido",
-          "theme": "a childhood memory",
+          "theme": "a move to a new city",
           "expressions": "antes; mientras; de repente; entonces",
           "review_expressions": "esta semana; ayer; al final; por suerte",
-          "objective": "Introduce target expressions naturally"
+          "objective": "Reuse earlier targets in a different situation"
         }
       },
       "audio": [
@@ -15163,92 +15422,96 @@
     },
     {
       "level": "A2",
-      "genre": "email",
-      "title": "课程 A2-05：给朋友写信讲述搬家经历",
-      "esTitle": "Mi primer mes en otro barrio",
+      "genre": "dialogue",
+      "title": "课程 A2-06：旅行中的一次意外相遇",
+      "esTitle": "Un encuentro en la estación",
       "pairs": [
         [
-          "Hola, Sara. Hace un mes que vivo en el nuevo piso y quería contarte cómo me va en el barrio.",
-          "你好，萨拉。我搬到新公寓已经一个月了，想告诉你我在新街区过得怎么样。"
+          "¿Te acuerdas de Julia, la compañera con la que estudiábamos español el año pasado? Ayer me pasó algo curioso.",
+          "你记得胡莉娅吗，就是去年和我们一起学西语的同学？昨天我遇到了一件有趣的事。"
         ],
         [
-          "Antes vivía cerca de la universidad, pero compartía una habitación muy pequeña y no tenía espacio para estudiar.",
-          "以前我住在大学附近，但和别人合住一个很小的房间，没有地方学习。"
+          "Claro que me acuerdo. ¿No se mudó a otra ciudad después de terminar el curso?",
+          "当然记得。她不是课程结束后搬去另一座城市了吗？"
         ],
         [
-          "A finales del mes pasado encontré este piso por casualidad, cuando una compañera me habló de una habitación libre.",
-          "上月底我偶然发现了这套房子，当时一个同学告诉我有个空房间。"
+          "Sí, pero ayer estaba en la estación de tren, mientras esperaba a mi hermana, y la vi en la cafetería.",
+          "是的，但昨天我在火车站等姐姐时，看见她在咖啡馆里。"
         ],
         [
-          "El día de la mudanza fue bastante largo porque tenía muchas cajas y el ascensor no funcionaba.",
-          "搬家那天很漫长，因为我有很多箱子，而电梯坏了。"
+          "¡Qué casualidad! ¿Estaba de viaje o ha vuelto a vivir aquí?",
+          "真巧！她在旅行，还是搬回来住了？"
         ],
         [
-          "Por suerte, los nuevos compañeros de piso me ayudaron a subir las cosas al tercer piso.",
-          "幸好新室友帮我把东西搬上了三楼。"
+          "Estaba de viaje por trabajo. Tenía una reunión por la mañana y su tren salía a las cinco.",
+          "她在出差。她上午有个会议，火车五点出发。"
         ],
         [
-          "Al principio no conocía las tiendas de la zona y tardaba mucho en hacer la compra.",
-          "起初我不认识附近的商店，买东西要花很长时间。"
+          "¿Tuvisteis tiempo de hablar un poco? Hace meses que no sabemos nada de ella.",
+          "你们有时间聊一会儿吗？我们好几个月没她的消息了。"
         ],
         [
-          "Ahora ya sé dónde comprar fruta barata y tengo una biblioteca a diez minutos de casa.",
-          "现在我已经知道在哪里买便宜水果，离家十分钟还有一家图书馆。"
+          "Sí, nos sentamos juntas durante veinte minutos y me contó que sigue estudiando español dos veces por semana.",
+          "有的，我们一起坐了二十分钟，她告诉我仍然每周学两次西语。"
         ],
         [
-          "El trayecto hasta la universidad es un poco más largo, aunque puedo aprovecharlo para escuchar podcasts.",
-          "去大学的路程长了一些，不过我可以利用这段时间听播客。"
+          "¿Y cómo practica ahora? Antes le daba mucha vergüenza participar en las conversaciones.",
+          "她现在怎么练习？以前她很不好意思参与对话。"
         ],
         [
-          "Cuando tengas tiempo, ven a conocer mi habitación. Podemos preparar una cena juntas y ponernos al día.",
-          "你有空时，来看看我的房间吧。我们可以一起准备晚餐，聊聊近况。"
+          "Ahora trabaja con un equipo internacional y habla un poco todos los días. Dice que ha ganado mucha confianza.",
+          "现在她在一个国际团队工作，每天都说一些西语。她说自己自信了很多。"
+        ],
+        [
+          "Me alegro mucho. ¿Por qué no le escribimos para organizar una videollamada los tres el próximo domingo?",
+          "我真为她高兴。为什么不写消息给她，安排我们三个人下周日视频通话呢？"
         ]
       ],
-      "grammar": "目标：书信中对比过去和现在。① Antes vivía/tenía 描写旧状态；encontré、fue、ayudaron 表示已完成事件。② hace un mes que vivo 表示持续到现在的时间。语块：por casualidad 偶然；hacer la compra 采购；aprovechar el trayecto 利用路程；ponerse al día 互相了解近况。Cuando tengas tiempo 是常用未来时间表达，A2以理解为主。迁移：Antes vivía…, pero ahora…",
+      "grammar": "目标：叙述意外相遇并追问变化。① mientras esperaba（背景）与 la vi（完成事件）对比。② seguir + gerundio：sigue estudiando，表示持续做某事。语块：acordarse de 记得；¡Qué casualidad! 真巧；dar vergüenza 让人害羞；ganar confianza 增强自信。迁移：Mientras esperaba el autobús, vi a una amiga que no veía desde hacía meses.",
       "questions": [
         {
-          "q": "¿Por qué quería cambiar de habitación?",
+          "q": "¿Dónde vio a Julia?",
           "options": [
-            "Porque no tenía espacio para estudiar.",
-            "Porque no había tiendas de fruta.",
-            "Porque el nuevo piso tenía un ascensor."
-          ],
-          "answer": 0,
-          "evidence": "no tenía espacio para estudiar"
-        },
-        {
-          "q": "¿Quién le ayudó durante la mudanza?",
-          "options": [
-            "Su profesora.",
-            "Los dueños de la biblioteca.",
-            "Sus nuevos compañeros de piso."
-          ],
-          "answer": 2,
-          "evidence": "los nuevos compañeros de piso me ayudaron"
-        },
-        {
-          "q": "¿Cómo aprovecha ahora el trayecto más largo?",
-          "options": [
-            "Hace la compra en el metro.",
-            "Escucha podcasts.",
-            "Lee cartas de su amiga."
+            "En su antigua clase.",
+            "En la cafetería de la estación.",
+            "En una biblioteca."
           ],
           "answer": 1,
-          "evidence": "puedo aprovecharlo para escuchar podcasts"
+          "evidence": "la vi en la cafetería"
+        },
+        {
+          "q": "¿Por qué estaba Julia en la ciudad?",
+          "options": [
+            "Para cambiar de piso.",
+            "Para visitar a su hermana.",
+            "Por trabajo."
+          ],
+          "answer": 2,
+          "evidence": "Estaba de viaje por trabajo"
+        },
+        {
+          "q": "¿Qué propone al final la otra persona?",
+          "options": [
+            "Organizar una videollamada.",
+            "Reservar otro tren.",
+            "Dejar de estudiar español."
+          ],
+          "answer": 0,
+          "evidence": "organizar una videollamada los tres"
         }
       ],
       "course": {
         "level": "A2",
-        "sequence": 4,
+        "sequence": 5,
         "unit": 2,
         "cycle": 1,
-        "phase": "transfer",
+        "phase": "retrieve",
         "unit_title": "Narrating the past",
         "grammar": "imperfect for background versus indefinido",
-        "theme": "a move to a new city",
+        "theme": "an unexpected encounter during a trip",
         "expressions": "antes; mientras; de repente; entonces",
         "review_expressions": "esta semana; ayer; al final; por suerte",
-        "objective": "Reuse earlier targets in a different situation"
+        "objective": "Integrate unit targets and previous knowledge in a new task"
       },
       "lexicon": {
         "y": {
@@ -15265,26 +15528,33 @@
           "en": "but",
           "es": "Introduce una idea que contrasta con la anterior."
         },
-        "hasta": {
-          "lemma": "hasta",
-          "pos": "preposición",
-          "meaning": "直到；到",
-          "en": "until; to",
-          "es": "Indica un límite espacial o temporal."
+        "o": {
+          "lemma": "o",
+          "pos": "conjunción disyuntiva",
+          "meaning": "或者",
+          "en": "or",
+          "es": "Presenta alternativas."
         },
-        "muy": {
-          "lemma": "muy",
-          "pos": "adverbio de grado",
-          "meaning": "很；非常",
-          "en": "very",
-          "es": "Intensifica el significado de un adjetivo o adverbio."
+        "sí": {
+          "lemma": "sí",
+          "pos": "adverbio de afirmación",
+          "meaning": "是的；对",
+          "en": "yes",
+          "es": "Expresa una respuesta afirmativa."
         },
-        "hola": {
-          "lemma": "hola",
-          "pos": "interjección",
-          "meaning": "你好",
-          "en": "hello",
-          "es": "Saludo habitual al encontrarse con alguien."
+        "después": {
+          "lemma": "después",
+          "pos": "adverbio",
+          "meaning": "之后；然后",
+          "en": "afterwards; later",
+          "es": "En un momento posterior."
+        },
+        "dos": {
+          "lemma": "dos",
+          "pos": "numeral cardinal",
+          "meaning": "二；两个",
+          "en": "two",
+          "es": "Número que sigue al uno."
         },
         "de": {
           "lemma": "de",
@@ -15360,9 +15630,10 @@
       "dict": {
         "y": "和",
         "pero": "但是",
-        "hasta": "直到；到",
-        "muy": "很；非常",
-        "hola": "你好",
+        "o": "或者",
+        "sí": "是的；对",
+        "después": "之后；然后",
+        "dos": "二；两个",
         "de": "的；从；用于固定搭配",
         "a": "向；到；在（时间）；引出补语",
         "en": "在；用；处于",
@@ -15375,9 +15646,9 @@
         "una": "一个；某个（阴性）"
       },
       "library": "core",
-      "core_key": "A2:4",
+      "core_key": "A2:5",
       "_rich_v32": true,
-      "id": "core-a2-05",
+      "id": "core-a2-06",
       "source": {
         "name": "原创固定课程 · CEFR/PCIC分级参考（非新闻）",
         "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm",
@@ -15393,22 +15664,23 @@
       "_source": {
         "kind": "original",
         "name": "原创教学",
-        "title": "Mi primer mes en otro barrio",
+        "title": "Un encuentro en la estación",
         "course": {
           "level": "A2",
-          "sequence": 4,
+          "sequence": 5,
           "unit": 2,
           "cycle": 1,
-          "phase": "transfer",
+          "phase": "retrieve",
           "unit_title": "Narrating the past",
           "grammar": "imperfect for background versus indefinido",
-          "theme": "a move to a new city",
+          "theme": "an unexpected encounter during a trip",
           "expressions": "antes; mientras; de repente; entonces",
           "review_expressions": "esta semana; ayer; al final; por suerte",
-          "objective": "Reuse earlier targets in a different situation"
+          "objective": "Integrate unit targets and previous knowledge in a new task"
         }
       },
       "audio": [
+        "",
         "",
         "",
         "",
@@ -15931,96 +16203,92 @@
     },
     {
       "level": "A2",
-      "genre": "dialogue",
-      "title": "课程 A2-06：旅行中的一次意外相遇",
-      "esTitle": "Un encuentro en la estación",
+      "genre": "account",
+      "title": "课程 A2-07：怎样组织一次语言交换",
+      "esTitle": "Una tarde para practicar de verdad",
       "pairs": [
         [
-          "¿Te acuerdas de Julia, la compañera con la que estudiábamos español el año pasado? Ayer me pasó algo curioso.",
-          "你记得胡莉娅吗，就是去年和我们一起学西语的同学？昨天我遇到了一件有趣的事。"
+          "Hace unas semanas decidí organizar un pequeño intercambio de idiomas con varios compañeros de la universidad, porque todos queríamos practicar más.",
+          "几周前，我决定和几位大学同学组织一次小型语言交换，因为大家都想多练习。"
         ],
         [
-          "Claro que me acuerdo. ¿No se mudó a otra ciudad después de terminar el curso?",
-          "当然记得。她不是课程结束后搬去另一座城市了吗？"
+          "Primero les pregunté qué días tenían libres y qué lenguas podían ofrecer a los demás.",
+          "首先我问他们哪些天有空，以及可以帮助其他人练习什么语言。"
         ],
         [
-          "Sí, pero ayer estaba en la estación de tren, mientras esperaba a mi hermana, y la vi en la cafetería.",
-          "是的，但昨天我在火车站等姐姐时，看见她在咖啡馆里。"
+          "Una compañera podía venir los martes, mientras que otro compañero solo estaba libre los jueves después de trabajar.",
+          "一位女同学周二可以来，另一位男同学只有周四下班后有空。"
         ],
         [
-          "¡Qué casualidad! ¿Estaba de viaje o ha vuelto a vivir aquí?",
-          "真巧！她在旅行，还是搬回来住了？"
+          "Al final encontramos una hora que nos venía bien a todos: el jueves a las siete.",
+          "最后我们找到了一个大家都方便的时间：周四七点。"
         ],
         [
-          "Estaba de viaje por trabajo. Tenía una reunión por la mañana y su tren salía a las cinco.",
-          "她在出差。她上午有个会议，火车五点出发。"
+          "Quedamos en una cafetería tranquila, pero antes les envié un mensaje con tres temas sencillos para preparar la conversación.",
+          "我们约在一家安静的咖啡馆，不过之前我发了消息，提供三个简单话题让大家准备。"
         ],
         [
-          "¿Tuvisteis tiempo de hablar un poco? Hace meses que no sabemos nada de ella.",
-          "你们有时间聊一会儿吗？我们好几个月没她的消息了。"
+          "Durante la primera media hora hablamos en español y después cambiamos al inglés y así todos tenían tiempo para participar.",
+          "前半小时我们用西语交流，然后换成英语，这样大家都有时间参与。"
         ],
         [
-          "Sí, nos sentamos juntas durante veinte minutos y me contó que sigue estudiando español dos veces por semana.",
-          "有的，我们一起坐了二十分钟，她告诉我仍然每周学两次西语。"
+          "Cuando alguien no entendía una expresión, intentábamos explicarla con otras palabras en vez de traducirla inmediatamente.",
+          "有人不懂一个表达时，我们试着用其他词解释，而不是马上翻译。"
         ],
         [
-          "¿Y cómo practica ahora? Antes le daba mucha vergüenza participar en las conversaciones.",
-          "她现在怎么练习？以前她很不好意思参与对话。"
+          "La próxima semana me gustaría llevar un juego de preguntas y contar con dos participantes más.",
+          "下周我想带一个问答游戏，再邀请两位参加者。"
         ],
         [
-          "Ahora trabaja con un equipo internacional y habla un poco todos los días. Dice que ha ganado mucha confianza.",
-          "现在她在一个国际团队工作，每天都说一些西语。她说自己自信了很多。"
-        ],
-        [
-          "Me alegro mucho. ¿Por qué no le escribimos para organizar una videollamada los tres el próximo domingo?",
-          "我真为她高兴。为什么不写消息给她，安排我们三个人下周日视频通话呢？"
+          "Si alguien no puede venir, tiene que avisarnos con tiempo así podemos organizar mejor la actividad.",
+          "如果有人来不了，需要提前通知我们，好让我们更好地组织活动。"
         ]
       ],
-      "grammar": "目标：叙述意外相遇并追问变化。① mientras esperaba（背景）与 la vi（完成事件）对比。② seguir + gerundio：sigue estudiando，表示持续做某事。语块：acordarse de 记得；¡Qué casualidad! 真巧；dar vergüenza 让人害羞；ganar confianza 增强自信。迁移：Mientras esperaba el autobús, vi a una amiga que no veía desde hacía meses.",
+      "grammar": "目标：协调时间、安排活动及表达计划。① me gustaría + 原形 表示礼貌愿望；quedamos en… 表示约定地点。② pronombres les、nos 表示间接对象。语块：venir bien 方便；contar con 有……参与；avisar con tiempo 提前通知；en vez de 代替。así 引出结果。迁移：Me gustaría quedar el miércoles. Si no puedes, avísame con tiempo.",
       "questions": [
         {
-          "q": "¿Dónde vio a Julia?",
+          "q": "¿Qué horario encontraron al final?",
           "options": [
-            "En su antigua clase.",
-            "En la cafetería de la estación.",
-            "En una biblioteca."
-          ],
-          "answer": 1,
-          "evidence": "la vi en la cafetería"
-        },
-        {
-          "q": "¿Por qué estaba Julia en la ciudad?",
-          "options": [
-            "Para cambiar de piso.",
-            "Para visitar a su hermana.",
-            "Por trabajo."
-          ],
-          "answer": 2,
-          "evidence": "Estaba de viaje por trabajo"
-        },
-        {
-          "q": "¿Qué propone al final la otra persona?",
-          "options": [
-            "Organizar una videollamada.",
-            "Reservar otro tren.",
-            "Dejar de estudiar español."
+            "El jueves a las siete.",
+            "El martes por la mañana.",
+            "El sábado a las dos."
           ],
           "answer": 0,
-          "evidence": "organizar una videollamada los tres"
+          "evidence": "el jueves a las siete"
+        },
+        {
+          "q": "¿Cómo ayudaban a quien no entendía una expresión?",
+          "options": [
+            "Terminaban la conversación.",
+            "La explicaban con otras palabras.",
+            "Le enviaban una traducción inmediatamente."
+          ],
+          "answer": 1,
+          "evidence": "intentábamos explicarla con otras palabras"
+        },
+        {
+          "q": "¿Qué quiere llevar la próxima semana?",
+          "options": [
+            "Un examen oficial.",
+            "Una lista de cafeterías.",
+            "Un juego de preguntas."
+          ],
+          "answer": 2,
+          "evidence": "me gustaría llevar un juego de preguntas"
         }
       ],
       "course": {
         "level": "A2",
-        "sequence": 5,
-        "unit": 2,
+        "sequence": 6,
+        "unit": 3,
         "cycle": 1,
-        "phase": "retrieve",
-        "unit_title": "Narrating the past",
-        "grammar": "imperfect for background versus indefinido",
-        "theme": "an unexpected encounter during a trip",
-        "expressions": "antes; mientras; de repente; entonces",
-        "review_expressions": "esta semana; ayer; al final; por suerte",
-        "objective": "Integrate unit targets and previous knowledge in a new task"
+        "phase": "introduce",
+        "unit_title": "Plans and arrangements",
+        "grammar": "future plans, conditional polite formulas, pronouns",
+        "theme": "organising a language exchange",
+        "expressions": "me gustaría; quedar en; contar con; avisar",
+        "review_expressions": "antes; mientras; de repente; entonces",
+        "objective": "Introduce target expressions naturally"
       },
       "lexicon": {
         "y": {
@@ -16036,20 +16304,6 @@
           "meaning": "但是",
           "en": "but",
           "es": "Introduce una idea que contrasta con la anterior."
-        },
-        "o": {
-          "lemma": "o",
-          "pos": "conjunción disyuntiva",
-          "meaning": "或者",
-          "en": "or",
-          "es": "Presenta alternativas."
-        },
-        "sí": {
-          "lemma": "sí",
-          "pos": "adverbio de afirmación",
-          "meaning": "是的；对",
-          "en": "yes",
-          "es": "Expresa una respuesta afirmativa."
         },
         "después": {
           "lemma": "después",
@@ -16139,8 +16393,6 @@
       "dict": {
         "y": "和",
         "pero": "但是",
-        "o": "或者",
-        "sí": "是的；对",
         "después": "之后；然后",
         "dos": "二；两个",
         "de": "的；从；用于固定搭配",
@@ -16155,9 +16407,9 @@
         "una": "一个；某个（阴性）"
       },
       "library": "core",
-      "core_key": "A2:5",
+      "core_key": "A2:6",
       "_rich_v32": true,
-      "id": "core-a2-06",
+      "id": "core-a2-07",
       "source": {
         "name": "原创固定课程 · CEFR/PCIC分级参考（非新闻）",
         "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm",
@@ -16173,23 +16425,22 @@
       "_source": {
         "kind": "original",
         "name": "原创教学",
-        "title": "Un encuentro en la estación",
+        "title": "Una tarde para practicar de verdad",
         "course": {
           "level": "A2",
-          "sequence": 5,
-          "unit": 2,
+          "sequence": 6,
+          "unit": 3,
           "cycle": 1,
-          "phase": "retrieve",
-          "unit_title": "Narrating the past",
-          "grammar": "imperfect for background versus indefinido",
-          "theme": "an unexpected encounter during a trip",
-          "expressions": "antes; mientras; de repente; entonces",
-          "review_expressions": "esta semana; ayer; al final; por suerte",
-          "objective": "Integrate unit targets and previous knowledge in a new task"
+          "phase": "introduce",
+          "unit_title": "Plans and arrangements",
+          "grammar": "future plans, conditional polite formulas, pronouns",
+          "theme": "organising a language exchange",
+          "expressions": "me gustaría; quedar en; contar con; avisar",
+          "review_expressions": "antes; mientras; de repente; entonces",
+          "objective": "Introduce target expressions naturally"
         }
       },
       "audio": [
-        "",
         "",
         "",
         "",
@@ -16450,513 +16701,6 @@
           "expressions": "dar a conocer; acercarse a; a diferencia de; servir para",
           "review_expressions": "darse cuenta; a medida que; acabar por; desde entonces",
           "objective": "Introduce target expressions naturally"
-        }
-      },
-      "audio": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
-      "level": "A2",
-      "genre": "account",
-      "title": "课程 A2-07：怎样组织一次语言交换",
-      "esTitle": "Una tarde para practicar de verdad",
-      "pairs": [
-        [
-          "Hace unas semanas decidí organizar un pequeño intercambio de idiomas con varios compañeros de la universidad, porque todos queríamos practicar más.",
-          "几周前，我决定和几位大学同学组织一次小型语言交换，因为大家都想多练习。"
-        ],
-        [
-          "Primero les pregunté qué días tenían libres y qué lenguas podían ofrecer a los demás.",
-          "首先我问他们哪些天有空，以及可以帮助其他人练习什么语言。"
-        ],
-        [
-          "Una compañera podía venir los martes, mientras que otro compañero solo estaba libre los jueves después de trabajar.",
-          "一位女同学周二可以来，另一位男同学只有周四下班后有空。"
-        ],
-        [
-          "Al final encontramos una hora que nos venía bien a todos: el jueves a las siete.",
-          "最后我们找到了一个大家都方便的时间：周四七点。"
-        ],
-        [
-          "Quedamos en una cafetería tranquila, pero antes les envié un mensaje con tres temas sencillos para preparar la conversación.",
-          "我们约在一家安静的咖啡馆，不过之前我发了消息，提供三个简单话题让大家准备。"
-        ],
-        [
-          "Durante la primera media hora hablamos en español y después cambiamos al inglés y así todos tenían tiempo para participar.",
-          "前半小时我们用西语交流，然后换成英语，这样大家都有时间参与。"
-        ],
-        [
-          "Cuando alguien no entendía una expresión, intentábamos explicarla con otras palabras en vez de traducirla inmediatamente.",
-          "有人不懂一个表达时，我们试着用其他词解释，而不是马上翻译。"
-        ],
-        [
-          "La próxima semana me gustaría llevar un juego de preguntas y contar con dos participantes más.",
-          "下周我想带一个问答游戏，再邀请两位参加者。"
-        ],
-        [
-          "Si alguien no puede venir, tiene que avisarnos con tiempo así podemos organizar mejor la actividad.",
-          "如果有人来不了，需要提前通知我们，好让我们更好地组织活动。"
-        ]
-      ],
-      "grammar": "目标：协调时间、安排活动及表达计划。① me gustaría + 原形 表示礼貌愿望；quedamos en… 表示约定地点。② pronombres les、nos 表示间接对象。语块：venir bien 方便；contar con 有……参与；avisar con tiempo 提前通知；en vez de 代替。así 引出结果。迁移：Me gustaría quedar el miércoles. Si no puedes, avísame con tiempo.",
-      "questions": [
-        {
-          "q": "¿Qué horario encontraron al final?",
-          "options": [
-            "El jueves a las siete.",
-            "El martes por la mañana.",
-            "El sábado a las dos."
-          ],
-          "answer": 0,
-          "evidence": "el jueves a las siete"
-        },
-        {
-          "q": "¿Cómo ayudaban a quien no entendía una expresión?",
-          "options": [
-            "Terminaban la conversación.",
-            "La explicaban con otras palabras.",
-            "Le enviaban una traducción inmediatamente."
-          ],
-          "answer": 1,
-          "evidence": "intentábamos explicarla con otras palabras"
-        },
-        {
-          "q": "¿Qué quiere llevar la próxima semana?",
-          "options": [
-            "Un examen oficial.",
-            "Una lista de cafeterías.",
-            "Un juego de preguntas."
-          ],
-          "answer": 2,
-          "evidence": "me gustaría llevar un juego de preguntas"
-        }
-      ],
-      "course": {
-        "level": "A2",
-        "sequence": 6,
-        "unit": 3,
-        "cycle": 1,
-        "phase": "introduce",
-        "unit_title": "Plans and arrangements",
-        "grammar": "future plans, conditional polite formulas, pronouns",
-        "theme": "organising a language exchange",
-        "expressions": "me gustaría; quedar en; contar con; avisar",
-        "review_expressions": "antes; mientras; de repente; entonces",
-        "objective": "Introduce target expressions naturally"
-      },
-      "lexicon": {
-        "y": {
-          "meaning": "和",
-          "en": "and",
-          "es": "Une palabras o ideas.",
-          "lemma": "y",
-          "pos": "conjunción"
-        },
-        "pero": {
-          "lemma": "pero",
-          "pos": "conjunción",
-          "meaning": "但是",
-          "en": "but",
-          "es": "Introduce una idea que contrasta con la anterior."
-        },
-        "después": {
-          "lemma": "después",
-          "pos": "adverbio",
-          "meaning": "之后；然后",
-          "en": "afterwards; later",
-          "es": "En un momento posterior."
-        },
-        "dos": {
-          "lemma": "dos",
-          "pos": "numeral cardinal",
-          "meaning": "二；两个",
-          "en": "two",
-          "es": "Número que sigue al uno."
-        },
-        "de": {
-          "lemma": "de",
-          "pos": "preposición",
-          "meaning": "的；从；用于固定搭配",
-          "en": "of; from; in fixed expressions",
-          "es": "Relaciona elementos, indica origen, pertenencia u otras relaciones."
-        },
-        "a": {
-          "lemma": "a",
-          "pos": "preposición",
-          "meaning": "向；到；在（时间）；引出补语",
-          "en": "to; at; marks certain complements",
-          "es": "Indica destino, hora o introduce determinados complementos."
-        },
-        "en": {
-          "lemma": "en",
-          "pos": "preposición",
-          "meaning": "在；用；处于",
-          "en": "in; on; at; by",
-          "es": "Indica lugar, situación, medio u otras relaciones."
-        },
-        "no": {
-          "lemma": "no",
-          "pos": "adverbio de negación",
-          "meaning": "不；没有；不是",
-          "en": "no; not",
-          "es": "Niega una afirmación, acción o idea."
-        },
-        "el": {
-          "lemma": "el",
-          "pos": "artículo determinado masculino singular",
-          "meaning": "阳性单数定冠词",
-          "en": "the",
-          "es": "Determina un nombre masculino singular."
-        },
-        "la": {
-          "lemma": "el / la",
-          "pos": "artículo determinado o pronombre átono femenino",
-          "meaning": "阴性定冠词；她/它（直接宾语代词）",
-          "en": "the; her; it",
-          "es": "Determina un nombre femenino o sustituye un complemento directo femenino."
-        },
-        "las": {
-          "lemma": "el / la",
-          "pos": "artículo determinado o pronombre átono femenino plural",
-          "meaning": "阴性复数定冠词；她们/它们（直接宾语）",
-          "en": "the; them",
-          "es": "Determina nombres femeninos plurales o sustituye un complemento directo femenino plural."
-        },
-        "los": {
-          "lemma": "el",
-          "pos": "artículo determinado o pronombre átono masculino plural",
-          "meaning": "阳性复数定冠词；他们/它们（直接宾语）",
-          "en": "the; them",
-          "es": "Determina nombres masculinos plurales o sustituye un complemento directo masculino plural."
-        },
-        "un": {
-          "lemma": "uno",
-          "pos": "artículo indeterminado masculino singular",
-          "meaning": "一个；某个",
-          "en": "a; one",
-          "es": "Introduce un nombre masculino singular no identificado o indica una unidad."
-        },
-        "una": {
-          "lemma": "uno",
-          "pos": "artículo indeterminado femenino singular",
-          "meaning": "一个；某个（阴性）",
-          "en": "a; one",
-          "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
-        }
-      },
-      "dict": {
-        "y": "和",
-        "pero": "但是",
-        "después": "之后；然后",
-        "dos": "二；两个",
-        "de": "的；从；用于固定搭配",
-        "a": "向；到；在（时间）；引出补语",
-        "en": "在；用；处于",
-        "no": "不；没有；不是",
-        "el": "阳性单数定冠词",
-        "la": "阴性定冠词；她/它（直接宾语代词）",
-        "las": "阴性复数定冠词；她们/它们（直接宾语）",
-        "los": "阳性复数定冠词；他们/它们（直接宾语）",
-        "un": "一个；某个",
-        "una": "一个；某个（阴性）"
-      },
-      "library": "core",
-      "core_key": "A2:6",
-      "_rich_v32": true,
-      "id": "core-a2-07",
-      "source": {
-        "name": "原创固定课程 · CEFR/PCIC分级参考（非新闻）",
-        "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm",
-        "date": "2026-11-26"
-      },
-      "cover": "covers/general.svg",
-      "quality": {
-        "rubric": "CEFR/PCIC-inspired; ChatGPT-authored and self-edited; not independently certified",
-        "estimated_level": "A2",
-        "authored": true
-      },
-      "_reviewed": true,
-      "_source": {
-        "kind": "original",
-        "name": "原创教学",
-        "title": "Una tarde para practicar de verdad",
-        "course": {
-          "level": "A2",
-          "sequence": 6,
-          "unit": 3,
-          "cycle": 1,
-          "phase": "introduce",
-          "unit_title": "Plans and arrangements",
-          "grammar": "future plans, conditional polite formulas, pronouns",
-          "theme": "organising a language exchange",
-          "expressions": "me gustaría; quedar en; contar con; avisar",
-          "review_expressions": "antes; mientras; de repente; entonces",
-          "objective": "Introduce target expressions naturally"
-        }
-      },
-      "audio": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
-      "level": "B1",
-      "genre": "report",
-      "title": "课程 B1-05：一道菜如何连接不同家庭的故事",
-      "esTitle": "Recetas que viajan con las personas",
-      "pairs": [
-        [
-          "En un encuentro cultural ficticio, varias familias que viven en el mismo barrio organizan una comida en la que cada una lleva un plato preparado en casa.",
-          "在一场虚构的文化交流活动里，住在同一街区的几户家庭组织了一次聚餐，每家都带来一道自己做的菜。"
-        ],
-        [
-          "La propuesta inicial consiste en compartir no solo los alimentos, sino también la historia de las recetas y las razones por las que las preparan.",
-          "最初的想法不仅是分享食物，还要分享菜谱背后的故事，以及为什么做这些菜。"
-        ],
-        [
-          "Una mujer presenta una sopa que aprendió de su padre y explica que ahora utiliza verduras diferentes porque no siempre encuentra los ingredientes originales.",
-          "一位女士介绍了一道从父亲那里学来的汤，并解释说，由于不总能找到原来的食材，她现在会使用不同蔬菜。"
-        ],
-        [
-          "Otro participante cuenta que en su familia una misma receta cambia según la época del año y el tiempo disponible para cocinar.",
-          "另一位参加者说，在他家里，同一道菜谱会根据季节和可用的烹饪时间发生变化。"
-        ],
-        [
-          "Durante la comida, algunos vecinos preguntan por los condimentos y descubren que hay sabores parecidos en platos que tienen nombres muy distintos.",
-          "吃饭时，一些邻居询问调味料，发现名字差异很大的菜肴也可能有相似的味道。"
-        ],
-        [
-          "Sin embargo, una de las organizadoras recuerda que probar un plato no significa conocer por completo la cultura de la persona que lo ha preparado.",
-          "然而，一位组织者提醒大家，尝一道菜并不意味着已经完整了解做这道菜的人的文化。"
-        ],
-        [
-          "Cada familia tiene sus propias costumbres y puede seguir una tradición, modificarla o incluso decidir que una receta ya no forma parte de su vida cotidiana.",
-          "每个家庭都有自己的习惯，可以延续一种传统、修改它，甚至决定不再让一道菜属于自己的日常生活。"
-        ],
-        [
-          "Por eso, los participantes deciden escribir pequeñas historias junto a las recetas, en lugar de presentar cada plato como representante de todo un país.",
-          "因此，参加者决定在菜谱旁写一些小故事，而不是把每道菜都当作整个国家的代表。"
-        ],
-        [
-          "La actividad sirve para dar a conocer experiencias personales y, al mismo tiempo, para acercarse a otras formas de entender lo que se come.",
-          "这项活动有助于让他人了解个人经历，同时接触不同的饮食理解方式。"
-        ],
-        [
-          "Al acabar la reunión, las personas se llevan ideas para cocinar y preguntas que pueden seguir comentando en futuros encuentros.",
-          "活动结束时，人们带着新的烹饪点子，也带着能在以后聚会继续讨论的问题离开。"
-        ]
-      ],
-      "grammar": "目标：解释一种文化交流现象并避免概括。① razones por las que… 关系从句；② no solo…, sino también… 表示递进；sin embargo 引入限制。语块：dar a conocer 让人了解；acercarse a 接近、了解；formar parte de 属于；en lugar de 代替。迁移：Explica cómo cambia una receta en tu familia y evita presentarla como la única forma correcta. 本文为模拟文化活动，不将菜肴归属或习俗写成未核实事实。",
-      "questions": [
-        {
-          "q": "¿Por qué cambia los ingredientes de su sopa la primera participante?",
-          "options": [
-            "Porque no le gusta cocinar.",
-            "Porque no siempre encuentra los originales.",
-            "Porque la receta exige verduras nuevas cada día."
-          ],
-          "answer": 1,
-          "evidence": "no siempre encuentra los ingredientes originales"
-        },
-        {
-          "q": "¿Qué matiz introduce la organizadora?",
-          "options": [
-            "Todas las recetas deben conservarse sin cambios.",
-            "Solo se puede compartir comida del mismo país.",
-            "Un plato no representa toda la cultura de quien lo prepara."
-          ],
-          "answer": 2,
-          "evidence": "probar un plato no significa conocer por completo la cultura"
-        },
-        {
-          "q": "¿Qué deciden añadir junto a las recetas?",
-          "options": [
-            "Pequeñas historias personales.",
-            "Una clasificación oficial de países.",
-            "Precios de todos los ingredientes."
-          ],
-          "answer": 0,
-          "evidence": "escribir pequeñas historias junto a las recetas"
-        }
-      ],
-      "course": {
-        "level": "B1",
-        "sequence": 4,
-        "unit": 2,
-        "cycle": 1,
-        "phase": "transfer",
-        "unit_title": "Culture and discovery",
-        "grammar": "relative clauses and accessible explanation",
-        "theme": "a cultural tradition explained with sourced facts or labelled fiction",
-        "expressions": "dar a conocer; acercarse a; a diferencia de; servir para",
-        "review_expressions": "darse cuenta; a medida que; acabar por; desde entonces",
-        "objective": "Reuse earlier targets in a different situation"
-      },
-      "lexicon": {
-        "y": {
-          "meaning": "和",
-          "en": "and",
-          "es": "Une palabras o ideas.",
-          "lemma": "y",
-          "pos": "conjunción"
-        },
-        "o": {
-          "lemma": "o",
-          "pos": "conjunción disyuntiva",
-          "meaning": "或者",
-          "en": "or",
-          "es": "Presenta alternativas."
-        },
-        "sin": {
-          "lemma": "sin",
-          "pos": "preposición",
-          "meaning": "没有；不……",
-          "en": "without",
-          "es": "Indica ausencia de algo o de una acción."
-        },
-        "muy": {
-          "lemma": "muy",
-          "pos": "adverbio de grado",
-          "meaning": "很；非常",
-          "en": "very",
-          "es": "Intensifica el significado de un adjetivo o adverbio."
-        },
-        "de": {
-          "lemma": "de",
-          "pos": "preposición",
-          "meaning": "的；从；用于固定搭配",
-          "en": "of; from; in fixed expressions",
-          "es": "Relaciona elementos, indica origen, pertenencia u otras relaciones."
-        },
-        "a": {
-          "lemma": "a",
-          "pos": "preposición",
-          "meaning": "向；到；在（时间）；引出补语",
-          "en": "to; at; marks certain complements",
-          "es": "Indica destino, hora o introduce determinados complementos."
-        },
-        "en": {
-          "lemma": "en",
-          "pos": "preposición",
-          "meaning": "在；用；处于",
-          "en": "in; on; at; by",
-          "es": "Indica lugar, situación, medio u otras relaciones."
-        },
-        "no": {
-          "lemma": "no",
-          "pos": "adverbio de negación",
-          "meaning": "不；没有；不是",
-          "en": "no; not",
-          "es": "Niega una afirmación, acción o idea."
-        },
-        "el": {
-          "lemma": "el",
-          "pos": "artículo determinado masculino singular",
-          "meaning": "阳性单数定冠词",
-          "en": "the",
-          "es": "Determina un nombre masculino singular."
-        },
-        "la": {
-          "lemma": "el / la",
-          "pos": "artículo determinado o pronombre átono femenino",
-          "meaning": "阴性定冠词；她/它（直接宾语代词）",
-          "en": "the; her; it",
-          "es": "Determina un nombre femenino o sustituye un complemento directo femenino."
-        },
-        "las": {
-          "lemma": "el / la",
-          "pos": "artículo determinado o pronombre átono femenino plural",
-          "meaning": "阴性复数定冠词；她们/它们（直接宾语）",
-          "en": "the; them",
-          "es": "Determina nombres femeninos plurales o sustituye un complemento directo femenino plural."
-        },
-        "los": {
-          "lemma": "el",
-          "pos": "artículo determinado o pronombre átono masculino plural",
-          "meaning": "阳性复数定冠词；他们/它们（直接宾语）",
-          "en": "the; them",
-          "es": "Determina nombres masculinos plurales o sustituye un complemento directo masculino plural."
-        },
-        "un": {
-          "lemma": "uno",
-          "pos": "artículo indeterminado masculino singular",
-          "meaning": "一个；某个",
-          "en": "a; one",
-          "es": "Introduce un nombre masculino singular no identificado o indica una unidad."
-        },
-        "una": {
-          "lemma": "uno",
-          "pos": "artículo indeterminado femenino singular",
-          "meaning": "一个；某个（阴性）",
-          "en": "a; one",
-          "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
-        }
-      },
-      "dict": {
-        "y": "和",
-        "o": "或者",
-        "sin": "没有；不……",
-        "muy": "很；非常",
-        "de": "的；从；用于固定搭配",
-        "a": "向；到；在（时间）；引出补语",
-        "en": "在；用；处于",
-        "no": "不；没有；不是",
-        "el": "阳性单数定冠词",
-        "la": "阴性定冠词；她/它（直接宾语代词）",
-        "las": "阴性复数定冠词；她们/它们（直接宾语）",
-        "los": "阳性复数定冠词；他们/它们（直接宾语）",
-        "un": "一个；某个",
-        "una": "一个；某个（阴性）"
-      },
-      "library": "core",
-      "core_key": "B1:4",
-      "_rich_v32": true,
-      "id": "core-b1-05",
-      "source": {
-        "name": "原创固定课程 · CEFR/PCIC分级参考（非新闻）",
-        "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm",
-        "date": "2026-11-26"
-      },
-      "cover": "covers/culture.svg",
-      "quality": {
-        "rubric": "CEFR/PCIC-inspired; ChatGPT-authored and self-edited; not independently certified",
-        "estimated_level": "B1",
-        "authored": true
-      },
-      "_reviewed": true,
-      "_source": {
-        "kind": "original",
-        "name": "原创教学",
-        "title": "Recetas que viajan con las personas",
-        "course": {
-          "level": "B1",
-          "sequence": 4,
-          "unit": 2,
-          "cycle": 1,
-          "phase": "transfer",
-          "unit_title": "Culture and discovery",
-          "grammar": "relative clauses and accessible explanation",
-          "theme": "a cultural tradition explained with sourced facts or labelled fiction",
-          "expressions": "dar a conocer; acercarse a; a diferencia de; servir para",
-          "review_expressions": "darse cuenta; a medida que; acabar por; desde entonces",
-          "objective": "Reuse earlier targets in a different situation"
         }
       },
       "audio": [
@@ -17238,6 +16982,262 @@
         "",
         ""
       ]
+    },
+    {
+      "level": "B1",
+      "genre": "report",
+      "title": "课程 B1-05：一道菜如何连接不同家庭的故事",
+      "esTitle": "Recetas que viajan con las personas",
+      "pairs": [
+        [
+          "En un encuentro cultural ficticio, varias familias que viven en el mismo barrio organizan una comida en la que cada una lleva un plato preparado en casa.",
+          "在一场虚构的文化交流活动里，住在同一街区的几户家庭组织了一次聚餐，每家都带来一道自己做的菜。"
+        ],
+        [
+          "La propuesta inicial consiste en compartir no solo los alimentos, sino también la historia de las recetas y las razones por las que las preparan.",
+          "最初的想法不仅是分享食物，还要分享菜谱背后的故事，以及为什么做这些菜。"
+        ],
+        [
+          "Una mujer presenta una sopa que aprendió de su padre y explica que ahora utiliza verduras diferentes porque no siempre encuentra los ingredientes originales.",
+          "一位女士介绍了一道从父亲那里学来的汤，并解释说，由于不总能找到原来的食材，她现在会使用不同蔬菜。"
+        ],
+        [
+          "Otro participante cuenta que en su familia una misma receta cambia según la época del año y el tiempo disponible para cocinar.",
+          "另一位参加者说，在他家里，同一道菜谱会根据季节和可用的烹饪时间发生变化。"
+        ],
+        [
+          "Durante la comida, algunos vecinos preguntan por los condimentos y descubren que hay sabores parecidos en platos que tienen nombres muy distintos.",
+          "吃饭时，一些邻居询问调味料，发现名字差异很大的菜肴也可能有相似的味道。"
+        ],
+        [
+          "Sin embargo, una de las organizadoras recuerda que probar un plato no significa conocer por completo la cultura de la persona que lo ha preparado.",
+          "然而，一位组织者提醒大家，尝一道菜并不意味着已经完整了解做这道菜的人的文化。"
+        ],
+        [
+          "Cada familia tiene sus propias costumbres y puede seguir una tradición, modificarla o incluso decidir que una receta ya no forma parte de su vida cotidiana.",
+          "每个家庭都有自己的习惯，可以延续一种传统、修改它，甚至决定不再让一道菜属于自己的日常生活。"
+        ],
+        [
+          "Por eso, los participantes deciden escribir pequeñas historias junto a las recetas, en lugar de presentar cada plato como representante de todo un país.",
+          "因此，参加者决定在菜谱旁写一些小故事，而不是把每道菜都当作整个国家的代表。"
+        ],
+        [
+          "La actividad sirve para dar a conocer experiencias personales y, al mismo tiempo, para acercarse a otras formas de entender lo que se come.",
+          "这项活动有助于让他人了解个人经历，同时接触不同的饮食理解方式。"
+        ],
+        [
+          "Al acabar la reunión, las personas se llevan ideas para cocinar y preguntas que pueden seguir comentando en futuros encuentros.",
+          "活动结束时，人们带着新的烹饪点子，也带着能在以后聚会继续讨论的问题离开。"
+        ]
+      ],
+      "grammar": "目标：解释一种文化交流现象并避免概括。① razones por las que… 关系从句；② no solo…, sino también… 表示递进；sin embargo 引入限制。语块：dar a conocer 让人了解；acercarse a 接近、了解；formar parte de 属于；en lugar de 代替。迁移：Explica cómo cambia una receta en tu familia y evita presentarla como la única forma correcta. 本文为模拟文化活动，不将菜肴归属或习俗写成未核实事实。",
+      "questions": [
+        {
+          "q": "¿Por qué cambia los ingredientes de su sopa la primera participante?",
+          "options": [
+            "Porque no le gusta cocinar.",
+            "Porque no siempre encuentra los originales.",
+            "Porque la receta exige verduras nuevas cada día."
+          ],
+          "answer": 1,
+          "evidence": "no siempre encuentra los ingredientes originales"
+        },
+        {
+          "q": "¿Qué matiz introduce la organizadora?",
+          "options": [
+            "Todas las recetas deben conservarse sin cambios.",
+            "Solo se puede compartir comida del mismo país.",
+            "Un plato no representa toda la cultura de quien lo prepara."
+          ],
+          "answer": 2,
+          "evidence": "probar un plato no significa conocer por completo la cultura"
+        },
+        {
+          "q": "¿Qué deciden añadir junto a las recetas?",
+          "options": [
+            "Pequeñas historias personales.",
+            "Una clasificación oficial de países.",
+            "Precios de todos los ingredientes."
+          ],
+          "answer": 0,
+          "evidence": "escribir pequeñas historias junto a las recetas"
+        }
+      ],
+      "course": {
+        "level": "B1",
+        "sequence": 4,
+        "unit": 2,
+        "cycle": 1,
+        "phase": "transfer",
+        "unit_title": "Culture and discovery",
+        "grammar": "relative clauses and accessible explanation",
+        "theme": "a cultural tradition explained with sourced facts or labelled fiction",
+        "expressions": "dar a conocer; acercarse a; a diferencia de; servir para",
+        "review_expressions": "darse cuenta; a medida que; acabar por; desde entonces",
+        "objective": "Reuse earlier targets in a different situation"
+      },
+      "lexicon": {
+        "y": {
+          "meaning": "和",
+          "en": "and",
+          "es": "Une palabras o ideas.",
+          "lemma": "y",
+          "pos": "conjunción"
+        },
+        "o": {
+          "lemma": "o",
+          "pos": "conjunción disyuntiva",
+          "meaning": "或者",
+          "en": "or",
+          "es": "Presenta alternativas."
+        },
+        "sin": {
+          "lemma": "sin",
+          "pos": "preposición",
+          "meaning": "没有；不……",
+          "en": "without",
+          "es": "Indica ausencia de algo o de una acción."
+        },
+        "muy": {
+          "lemma": "muy",
+          "pos": "adverbio de grado",
+          "meaning": "很；非常",
+          "en": "very",
+          "es": "Intensifica el significado de un adjetivo o adverbio."
+        },
+        "de": {
+          "lemma": "de",
+          "pos": "preposición",
+          "meaning": "的；从；用于固定搭配",
+          "en": "of; from; in fixed expressions",
+          "es": "Relaciona elementos, indica origen, pertenencia u otras relaciones."
+        },
+        "a": {
+          "lemma": "a",
+          "pos": "preposición",
+          "meaning": "向；到；在（时间）；引出补语",
+          "en": "to; at; marks certain complements",
+          "es": "Indica destino, hora o introduce determinados complementos."
+        },
+        "en": {
+          "lemma": "en",
+          "pos": "preposición",
+          "meaning": "在；用；处于",
+          "en": "in; on; at; by",
+          "es": "Indica lugar, situación, medio u otras relaciones."
+        },
+        "no": {
+          "lemma": "no",
+          "pos": "adverbio de negación",
+          "meaning": "不；没有；不是",
+          "en": "no; not",
+          "es": "Niega una afirmación, acción o idea."
+        },
+        "el": {
+          "lemma": "el",
+          "pos": "artículo determinado masculino singular",
+          "meaning": "阳性单数定冠词",
+          "en": "the",
+          "es": "Determina un nombre masculino singular."
+        },
+        "la": {
+          "lemma": "el / la",
+          "pos": "artículo determinado o pronombre átono femenino",
+          "meaning": "阴性定冠词；她/它（直接宾语代词）",
+          "en": "the; her; it",
+          "es": "Determina un nombre femenino o sustituye un complemento directo femenino."
+        },
+        "las": {
+          "lemma": "el / la",
+          "pos": "artículo determinado o pronombre átono femenino plural",
+          "meaning": "阴性复数定冠词；她们/它们（直接宾语）",
+          "en": "the; them",
+          "es": "Determina nombres femeninos plurales o sustituye un complemento directo femenino plural."
+        },
+        "los": {
+          "lemma": "el",
+          "pos": "artículo determinado o pronombre átono masculino plural",
+          "meaning": "阳性复数定冠词；他们/它们（直接宾语）",
+          "en": "the; them",
+          "es": "Determina nombres masculinos plurales o sustituye un complemento directo masculino plural."
+        },
+        "un": {
+          "lemma": "uno",
+          "pos": "artículo indeterminado masculino singular",
+          "meaning": "一个；某个",
+          "en": "a; one",
+          "es": "Introduce un nombre masculino singular no identificado o indica una unidad."
+        },
+        "una": {
+          "lemma": "uno",
+          "pos": "artículo indeterminado femenino singular",
+          "meaning": "一个；某个（阴性）",
+          "en": "a; one",
+          "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
+        }
+      },
+      "dict": {
+        "y": "和",
+        "o": "或者",
+        "sin": "没有；不……",
+        "muy": "很；非常",
+        "de": "的；从；用于固定搭配",
+        "a": "向；到；在（时间）；引出补语",
+        "en": "在；用；处于",
+        "no": "不；没有；不是",
+        "el": "阳性单数定冠词",
+        "la": "阴性定冠词；她/它（直接宾语代词）",
+        "las": "阴性复数定冠词；她们/它们（直接宾语）",
+        "los": "阳性复数定冠词；他们/它们（直接宾语）",
+        "un": "一个；某个",
+        "una": "一个；某个（阴性）"
+      },
+      "library": "core",
+      "core_key": "B1:4",
+      "_rich_v32": true,
+      "id": "core-b1-05",
+      "source": {
+        "name": "原创固定课程 · CEFR/PCIC分级参考（非新闻）",
+        "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm",
+        "date": "2026-11-26"
+      },
+      "cover": "covers/culture.svg",
+      "quality": {
+        "rubric": "CEFR/PCIC-inspired; ChatGPT-authored and self-edited; not independently certified",
+        "estimated_level": "B1",
+        "authored": true
+      },
+      "_reviewed": true,
+      "_source": {
+        "kind": "original",
+        "name": "原创教学",
+        "title": "Recetas que viajan con las personas",
+        "course": {
+          "level": "B1",
+          "sequence": 4,
+          "unit": 2,
+          "cycle": 1,
+          "phase": "transfer",
+          "unit_title": "Culture and discovery",
+          "grammar": "relative clauses and accessible explanation",
+          "theme": "a cultural tradition explained with sourced facts or labelled fiction",
+          "expressions": "dar a conocer; acercarse a; a diferencia de; servir para",
+          "review_expressions": "darse cuenta; a medida que; acabar por; desde entonces",
+          "objective": "Reuse earlier targets in a different situation"
+        }
+      },
+      "audio": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
     }
   ],
   "course_progress_v33": {
@@ -17250,8 +17250,8 @@
   "core_rotation_v34": 4,
   "teaching_api": {
     "date": "2026-12-02",
-    "calls": 2,
-    "core": 1,
+    "calls": 3,
+    "core": 2,
     "news": 1
   },
   "course_status_v34": {
@@ -17270,24 +17270,22 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-02T02:29:18.935618+00:00",
-    "new_published": 1,
-    "new_ids": [
-      "core-a2-03"
-    ],
+    "run_at": "2026-12-02T08:16:35.165773+00:00",
+    "new_published": 0,
+    "new_ids": [],
     "pending": 15,
-    "api_remaining": 3,
-    "api_error": "HTTP 503",
-    "next_retry_utc": "2026-12-02T02:59:03.028566+00:00"
+    "api_remaining": 2,
+    "api_error": "ReadTimeout",
+    "next_retry_utc": "2026-12-02T09:16:34.982454+00:00"
   },
   "api_health_v41": {
     "last_model": "gemini-3.8-flash",
-    "last_scope": "news",
-    "last_attempt": "2026-12-02T02:28:59.444934+00:00",
-    "consecutive_failures": 1,
-    "retry_after": 1796180343.028566,
-    "last_error": "HTTP 503",
-    "last_http": 503,
+    "last_scope": "core",
+    "last_attempt": "2026-12-02T08:14:04.877046+00:00",
+    "consecutive_failures": 2,
+    "retry_after": 1796202994.982454,
+    "last_error": "ReadTimeout",
+    "last_http": null,
     "last_success": "2026-12-02T02:28:57.223735+00:00"
   }
 }
