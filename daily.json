@@ -17682,8 +17682,8 @@
   "core_rotation_v34": 4,
   "teaching_api": {
     "date": "2026-12-03",
-    "calls": 2,
-    "core": 1,
+    "calls": 3,
+    "core": 2,
     "news": 1
   },
   "course_status_v34": {
@@ -17702,20 +17702,20 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-03T07:20:02.508458+00:00",
+    "run_at": "2026-12-03T12:53:08.247807+00:00",
     "new_published": 0,
     "new_ids": [],
     "pending": 15,
-    "api_remaining": 3,
+    "api_remaining": 2,
     "api_error": "HTTP 503",
-    "next_retry_utc": "2026-12-03T07:50:02.390406+00:00"
+    "next_retry_utc": "2026-12-03T13:53:08.132010+00:00"
   },
   "api_health_v41": {
     "last_model": "gemini-3.8-flash",
-    "last_scope": "news",
-    "last_attempt": "2026-12-03T07:19:58.621121+00:00",
-    "consecutive_failures": 1,
-    "retry_after": 1796284202.390406,
+    "last_scope": "core",
+    "last_attempt": "2026-12-03T12:52:12.178975+00:00",
+    "consecutive_failures": 2,
+    "retry_after": 1796305988.13201,
     "last_error": "HTTP 503",
     "last_http": 503,
     "last_success": "2026-12-03T07:19:54.767636+00:00"
