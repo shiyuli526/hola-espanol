@@ -13899,6 +13899,342 @@
           "es": "terreno con plantas y flores cultivadas",
           "lemma": "jardín",
           "pos": "sustantivo masculino singular"
+        },
+        "jugábamos": {
+          "word": "jugábamos",
+          "meaning": "玩耍（我们）",
+          "en": "we were playing",
+          "es": "jugábamos juntos o participábamos en juegos",
+          "lemma": "jugar",
+          "pos": "verbo copretérito 1ª persona plural"
+        },
+        "lejos": {
+          "word": "lejos",
+          "meaning": "远",
+          "en": "far away",
+          "es": "a gran distancia de un lugar",
+          "lemma": "lejos",
+          "pos": "adverbio de lugar"
+        },
+        "levantarme": {
+          "word": "levantarme",
+          "meaning": "起床（我）",
+          "en": "to get up (myself)",
+          "es": "incorporarse o levantarse de la cama uno mismo",
+          "lemma": "levantarse",
+          "pos": "verbo infinitivo con pronombre 1ª persona singular"
+        },
+        "leíamos": {
+          "word": "leíamos",
+          "meaning": "读（我们）",
+          "en": "we were reading",
+          "es": "pasábamos la vista por lo escrito comprendiendo los signos",
+          "lemma": "leer",
+          "pos": "verbo copretérito 1ª persona plural"
+        },
+        "llamo": {
+          "word": "llamo",
+          "meaning": "打电话（我）",
+          "en": "I call",
+          "es": "comunicarse con alguien por teléfono",
+          "lemma": "llamar",
+          "pos": "verbo presente 1ª persona singular"
+        },
+        "llena": {
+          "word": "llena",
+          "meaning": "满的",
+          "en": "full",
+          "es": "que contiene todo lo que cabe en su interior",
+          "lemma": "lleno",
+          "pos": "adjetivo femenino singular"
+        },
+        "llevábamos": {
+          "word": "llevábamos",
+          "meaning": "携带（我们）",
+          "en": "we were carrying / taking",
+          "es": "conducir o trasladar algo de un lugar a otro",
+          "lemma": "llevar",
+          "pos": "verbo copretérito 1ª persona plural"
+        },
+        "llover": {
+          "word": "llover",
+          "meaning": "下雨",
+          "en": "to rain",
+          "es": "caer agua de las nubes en gotas",
+          "lemma": "llover",
+          "pos": "verbo infinitivo"
+        },
+        "lo": {
+          "word": "lo",
+          "meaning": "它 / 这",
+          "en": "it / that",
+          "es": "pronombre neutro que se refiere a una idea o situación previa",
+          "lemma": "el",
+          "pos": "pronombre personal átono neutro"
+        },
+        "mayores": {
+          "word": "mayores",
+          "meaning": "长辈 / 大人们",
+          "en": "grown-ups / adults",
+          "es": "personas adultas o de más edad",
+          "lemma": "mayor",
+          "pos": "adjetivo / sustantivo plural"
+        },
+        "mi": {
+          "word": "mi",
+          "meaning": "我的",
+          "en": "my",
+          "es": "que pertenece o concierne a la persona que habla",
+          "lemma": "mi",
+          "pos": "adjetivo posesivo singular"
+        },
+        "mientras": {
+          "word": "mientras",
+          "meaning": "当……的时候",
+          "en": "while",
+          "es": "durante el tiempo en que ocurre otra acción",
+          "lemma": "mientras",
+          "pos": "conjunción temporal"
+        },
+        "mis": {
+          "word": "mis",
+          "meaning": "我的（复数）",
+          "en": "my",
+          "es": "plural del adjetivo posesivo que indica pertenencia",
+          "lemma": "mi",
+          "pos": "adjetivo posesivo plural"
+        },
+        "momentos": {
+          "word": "momentos",
+          "meaning": "时刻",
+          "en": "moments / times",
+          "es": "porciones de tiempo breves o periodos determinados",
+          "lemma": "momento",
+          "pos": "sustantivo masculino plural"
+        },
+        "mucho": {
+          "word": "mucho",
+          "meaning": "非常 / 很多",
+          "en": "much / a lot",
+          "es": "en gran cantidad o grado",
+          "lemma": "mucho",
+          "pos": "adverbio de cantidad"
+        },
+        "más": {
+          "word": "más",
+          "meaning": "更",
+          "en": "more",
+          "es": "indica aumento de cantidad, grado o cualidad",
+          "lemma": "más",
+          "pos": "adverbio de cantidad"
+        },
+        "padre": {
+          "word": "padre",
+          "meaning": "父亲",
+          "en": "father",
+          "es": "hombre que ha engendrado un hijo",
+          "lemma": "padre",
+          "pos": "sustantivo masculino singular"
+        },
+        "para": {
+          "word": "para",
+          "meaning": "为了",
+          "en": "for / in order to",
+          "es": "indica el fin o el propósito de una acción",
+          "lemma": "para",
+          "pos": "preposición"
+        },
+        "partir": {
+          "word": "partir",
+          "meaning": "离开 / 从……起",
+          "en": "to leave / starting from",
+          "es": "romper, dividir o iniciar un punto de partida temporal",
+          "lemma": "partir",
+          "pos": "verbo infinitivo"
+        },
+        "pequeña": {
+          "word": "pequeña",
+          "meaning": "小的（阴性）",
+          "en": "small / little (feminine)",
+          "es": "de tamaño reducido o de corta edad",
+          "lemma": "pequeño",
+          "pos": "adjetivo femenino singular"
+        },
+        "pequeño": {
+          "word": "pequeño",
+          "meaning": "小的（阳性）",
+          "en": "small / little (masculine)",
+          "es": "de tamaño reducido o de corta edad",
+          "lemma": "pequeño",
+          "pos": "adjetivo masculino singular"
+        },
+        "persona": {
+          "word": "persona",
+          "meaning": "人",
+          "en": "person",
+          "es": "individuo de la especie humana",
+          "lemma": "persona",
+          "pos": "sustantivo femenino singular"
+        },
+        "piso": {
+          "word": "piso",
+          "meaning": "公寓 / 楼层",
+          "en": "apartment / floor",
+          "es": "vivienda situada en un edificio de varias plantas",
+          "lemma": "piso",
+          "pos": "sustantivo masculino singular"
+        },
+        "por": {
+          "word": "por",
+          "meaning": "因为 / 经由",
+          "en": "by / for / through",
+          "es": "indica causa, motivo o lugar de paso",
+          "lemma": "por",
+          "pos": "preposición"
+        },
+        "porque": {
+          "word": "porque",
+          "meaning": "因为",
+          "en": "because",
+          "es": "introduce una oración que explica la causa o razón de otra",
+          "lemma": "porque",
+          "pos": "conjunción causal"
+        },
+        "preguntas": {
+          "word": "preguntas",
+          "meaning": "问题",
+          "en": "questions",
+          "es": "interrogaciones que se hacen para obtener información",
+          "lemma": "pregunta",
+          "pos": "sustantivo femenino plural"
+        },
+        "preparaban": {
+          "word": "preparaban",
+          "meaning": "准备（他们）",
+          "en": "they were preparing",
+          "es": "poner algo en condiciones para un fin determinado",
+          "lemma": "preparar",
+          "pos": "verbo copretérito 3ª persona plural"
+        },
+        "previsto": {
+          "word": "previsto",
+          "meaning": "预计的 / 预料的",
+          "en": "foreseen / expected",
+          "es": "conocido o calculado de antemano",
+          "lemma": "previsto",
+          "pos": "participio / adjetivo masculino singular"
+        },
+        "que": {
+          "word": "que",
+          "meaning": "连词 / 引导词",
+          "en": "that / which",
+          "es": "relativo o conjunción que une oraciones o elementos",
+          "lemma": "que",
+          "pos": "conjunción / pronombre relativo"
+        },
+        "recordar": {
+          "word": "recordar",
+          "meaning": "回忆 / 记得",
+          "en": "to remember",
+          "es": "traer a la memoria algo pasado",
+          "lemma": "recordar",
+          "pos": "verbo infinitivo"
+        },
+        "sacó": {
+          "word": "sacó",
+          "meaning": "拿出（他/她）",
+          "en": "took out",
+          "es": "poner algo fuera de donde estaba",
+          "lemma": "sacar",
+          "pos": "verbo pretérito 3ª persona singular"
+        },
+        "también": {
+          "word": "también",
+          "meaning": "也",
+          "en": "also / too",
+          "es": "igualmente, de la misma manera",
+          "lemma": "también",
+          "pos": "adverbio de afirmación"
+        },
+        "temprano": {
+          "word": "temprano",
+          "meaning": "早",
+          "en": "early",
+          "es": "en el principio o antes del tiempo habitual",
+          "lemma": "temprano",
+          "pos": "adverbio de tiempo"
+        },
+        "tenía": {
+          "word": "tenía",
+          "meaning": "有（我/他）",
+          "en": "had / used to have",
+          "es": "poseer algo o tener una edad determinada en el pasado",
+          "lemma": "tener",
+          "pos": "verbo copretérito 1ª/3ª persona singular"
+        },
+        "tenían": {
+          "word": "tenían",
+          "meaning": "有（他们）",
+          "en": "had / used to have",
+          "es": "poseer algo en el pasado (tercera persona plural)",
+          "lemma": "tener",
+          "pos": "verbo copretérito 3ª persona plural"
+        },
+        "todavía": {
+          "word": "todavía",
+          "meaning": "仍然 / 还不曾",
+          "en": "still",
+          "es": "hasta el momento presente o en el tiempo indicado",
+          "lemma": "todavía",
+          "pos": "adverbio de tiempo"
+        },
+        "tuvimos": {
+          "word": "tuvimos",
+          "meaning": "不得不 / 有（我们）",
+          "en": "we had to",
+          "es": "pretérito indefinido de tener u obligación de hacer algo",
+          "lemma": "tener",
+          "pos": "verbo pretérito 1ª persona plural"
+        },
+        "vivió": {
+          "word": "vivió",
+          "meaning": "居住 / 生活（他）",
+          "en": "lived",
+          "es": "habitar o residir en un lugar durante un tiempo",
+          "lemma": "vivir",
+          "pos": "verbo pretérito 3ª persona singular"
+        },
+        "vivo": {
+          "word": "vivo",
+          "meaning": "居住 / 生活（我）",
+          "en": "I live",
+          "es": "habitar o residir en un lugar en el presente",
+          "lemma": "vivir",
+          "pos": "verbo presente 1ª persona singular"
+        },
+        "vivíamos": {
+          "word": "vivíamos",
+          "meaning": "居住（我们）",
+          "en": "we were living / used to live",
+          "es": "compartir residencia o habitar en un sitio en el pasado",
+          "lemma": "vivir",
+          "pos": "verbo copretérito 1ª persona plural"
+        },
+        "yo": {
+          "word": "yo",
+          "meaning": "我",
+          "en": "I",
+          "es": "pronombre personal que designa a la persona que habla",
+          "lemma": "yo",
+          "pos": "pronombre personal tónico 1ª persona singular"
+        },
+        "íbamos": {
+          "word": "íbamos",
+          "meaning": "去（我们）",
+          "en": "we were going",
+          "es": "nos dirigíamos hacia un lugar determinado",
+          "lemma": "ir",
+          "pos": "verbo copretérito 1ª persona plural"
         }
       },
       "dict": {
@@ -13963,7 +14299,49 @@
         "historias": "故事",
         "interesarme": "对我感兴趣",
         "ir": "去",
-        "jardín": "花园"
+        "jardín": "花园",
+        "jugábamos": "玩耍（我们）",
+        "lejos": "远",
+        "levantarme": "起床（我）",
+        "leíamos": "读（我们）",
+        "llamo": "打电话（我）",
+        "llena": "满的",
+        "llevábamos": "携带（我们）",
+        "llover": "下雨",
+        "lo": "它 / 这",
+        "mayores": "长辈 / 大人们",
+        "mi": "我的",
+        "mientras": "当……的时候",
+        "mis": "我的（复数）",
+        "momentos": "时刻",
+        "mucho": "非常 / 很多",
+        "más": "更",
+        "padre": "父亲",
+        "para": "为了",
+        "partir": "离开 / 从……起",
+        "pequeña": "小的（阴性）",
+        "pequeño": "小的（阳性）",
+        "persona": "人",
+        "piso": "公寓 / 楼层",
+        "por": "因为 / 经由",
+        "porque": "因为",
+        "preguntas": "问题",
+        "preparaban": "准备（他们）",
+        "previsto": "预计的 / 预料的",
+        "que": "连词 / 引导词",
+        "recordar": "回忆 / 记得",
+        "sacó": "拿出（他/她）",
+        "también": "也",
+        "temprano": "早",
+        "tenía": "有（我/他）",
+        "tenían": "有（他们）",
+        "todavía": "仍然 / 还不曾",
+        "tuvimos": "不得不 / 有（我们）",
+        "vivió": "居住 / 生活（他）",
+        "vivo": "居住 / 生活（我）",
+        "vivíamos": "居住（我们）",
+        "yo": "我",
+        "íbamos": "去（我们）"
       },
       "library": "core",
       "core_key": "A2:3",
@@ -17681,10 +18059,10 @@
   },
   "core_rotation_v34": 4,
   "teaching_api": {
-    "date": "2026-12-03",
-    "calls": 5,
-    "core": 2,
-    "news": 3
+    "date": "2026-12-04",
+    "calls": 2,
+    "core": 1,
+    "news": 1
   },
   "course_status_v34": {
     "authored_total": 30,
@@ -17702,22 +18080,22 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-03T20:44:55.620850+00:00",
+    "run_at": "2026-12-04T14:53:09.719656+00:00",
     "new_published": 0,
     "new_ids": [],
     "pending": 15,
-    "api_remaining": 0,
-    "api_error": "",
-    "next_retry_utc": null
+    "api_remaining": 3,
+    "api_error": "ReadTimeout",
+    "next_retry_utc": "2026-12-04T15:23:09.599584+00:00"
   },
   "api_health_v41": {
-    "last_model": "gemini-3.6-flash",
+    "last_model": "gemini-3.8-flash",
     "last_scope": "news",
-    "last_attempt": "2026-12-03T20:44:06.580692+00:00",
-    "consecutive_failures": 0,
-    "retry_after": 0,
-    "last_error": "",
-    "last_http": 200,
-    "last_success": "2026-12-03T20:44:55.445179+00:00"
+    "last_attempt": "2026-12-04T14:50:39.520573+00:00",
+    "consecutive_failures": 1,
+    "retry_after": 1796397789.599584,
+    "last_error": "ReadTimeout",
+    "last_http": null,
+    "last_success": "2026-12-04T14:50:36.193872+00:00"
   }
 }
