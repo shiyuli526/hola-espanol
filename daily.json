@@ -13259,6 +13259,1088 @@
       ]
     },
     {
+      "level": "A2",
+      "genre": "email",
+      "title": "课程 A2-05：给朋友写信讲述搬家经历",
+      "esTitle": "Mi primer mes en otro barrio",
+      "pairs": [
+        [
+          "Hola, Sara. Hace un mes que vivo en el nuevo piso y quería contarte cómo me va en el barrio.",
+          "你好，萨拉。我搬到新公寓已经一个月了，想告诉你我在新街区过得怎么样。"
+        ],
+        [
+          "Antes vivía cerca de la universidad, pero compartía una habitación muy pequeña y no tenía espacio para estudiar.",
+          "以前我住在大学附近，但和别人合住一个很小的房间，没有地方学习。"
+        ],
+        [
+          "A finales del mes pasado encontré este piso por casualidad, cuando una compañera me habló de una habitación libre.",
+          "上月底我偶然发现了这套房子，当时一个同学告诉我有个空房间。"
+        ],
+        [
+          "El día de la mudanza fue bastante largo porque tenía muchas cajas y el ascensor no funcionaba.",
+          "搬家那天很漫长，因为我有很多箱子，而电梯坏了。"
+        ],
+        [
+          "Por suerte, los nuevos compañeros de piso me ayudaron a subir las cosas al tercer piso.",
+          "幸好新室友帮我把东西搬上了三楼。"
+        ],
+        [
+          "Al principio no conocía las tiendas de la zona y tardaba mucho en hacer la compra.",
+          "起初我不认识附近的商店，买东西要花很长时间。"
+        ],
+        [
+          "Ahora ya sé dónde comprar fruta barata y tengo una biblioteca a diez minutos de casa.",
+          "现在我已经知道在哪里买便宜水果，离家十分钟还有一家图书馆。"
+        ],
+        [
+          "El trayecto hasta la universidad es un poco más largo, aunque puedo aprovecharlo para escuchar podcasts.",
+          "去大学的路程长了一些，不过我可以利用这段时间听播客。"
+        ],
+        [
+          "Cuando tengas tiempo, ven a conocer mi habitación. Podemos preparar una cena juntas y ponernos al día.",
+          "你有空时，来看看我的房间吧。我们可以一起准备晚餐，聊聊近况。"
+        ]
+      ],
+      "grammar": "目标：书信中对比过去和现在。① Antes vivía/tenía 描写旧状态；encontré、fue、ayudaron 表示已完成事件。② hace un mes que vivo 表示持续到现在的时间。语块：por casualidad 偶然；hacer la compra 采购；aprovechar el trayecto 利用路程；ponerse al día 互相了解近况。Cuando tengas tiempo 是常用未来时间表达，A2以理解为主。迁移：Antes vivía…, pero ahora…",
+      "questions": [
+        {
+          "q": "¿Por qué quería cambiar de habitación?",
+          "options": [
+            "Porque no tenía espacio para estudiar.",
+            "Porque no había tiendas de fruta.",
+            "Porque el nuevo piso tenía un ascensor."
+          ],
+          "answer": 0,
+          "evidence": "no tenía espacio para estudiar"
+        },
+        {
+          "q": "¿Quién le ayudó durante la mudanza?",
+          "options": [
+            "Su profesora.",
+            "Los dueños de la biblioteca.",
+            "Sus nuevos compañeros de piso."
+          ],
+          "answer": 2,
+          "evidence": "los nuevos compañeros de piso me ayudaron"
+        },
+        {
+          "q": "¿Cómo aprovecha ahora el trayecto más largo?",
+          "options": [
+            "Hace la compra en el metro.",
+            "Escucha podcasts.",
+            "Lee cartas de su amiga."
+          ],
+          "answer": 1,
+          "evidence": "puedo aprovecharlo para escuchar podcasts"
+        }
+      ],
+      "course": {
+        "level": "A2",
+        "sequence": 4,
+        "unit": 2,
+        "cycle": 1,
+        "phase": "transfer",
+        "unit_title": "Narrating the past",
+        "grammar": "imperfect for background versus indefinido",
+        "theme": "a move to a new city",
+        "expressions": "antes; mientras; de repente; entonces",
+        "review_expressions": "esta semana; ayer; al final; por suerte",
+        "objective": "Reuse earlier targets in a different situation"
+      },
+      "lexicon": {
+        "y": {
+          "meaning": "和",
+          "en": "and",
+          "es": "Une palabras o ideas.",
+          "lemma": "y",
+          "pos": "conjunción"
+        },
+        "pero": {
+          "lemma": "pero",
+          "pos": "conjunción",
+          "meaning": "但是",
+          "en": "but",
+          "es": "Introduce una idea que contrasta con la anterior."
+        },
+        "hasta": {
+          "lemma": "hasta",
+          "pos": "preposición",
+          "meaning": "直到；到",
+          "en": "until; to",
+          "es": "Indica un límite espacial o temporal."
+        },
+        "muy": {
+          "lemma": "muy",
+          "pos": "adverbio de grado",
+          "meaning": "很；非常",
+          "en": "very",
+          "es": "Intensifica el significado de un adjetivo o adverbio."
+        },
+        "hola": {
+          "lemma": "hola",
+          "pos": "interjección",
+          "meaning": "你好",
+          "en": "hello",
+          "es": "Saludo habitual al encontrarse con alguien."
+        },
+        "de": {
+          "lemma": "de",
+          "pos": "preposición",
+          "meaning": "的；从；用于固定搭配",
+          "en": "of; from; in fixed expressions",
+          "es": "Relaciona elementos, indica origen, pertenencia u otras relaciones."
+        },
+        "a": {
+          "lemma": "a",
+          "pos": "preposición",
+          "meaning": "向；到；在（时间）；引出补语",
+          "en": "to; at; marks certain complements",
+          "es": "Indica destino, hora o introduce determinados complementos."
+        },
+        "en": {
+          "lemma": "en",
+          "pos": "preposición",
+          "meaning": "在；用；处于",
+          "en": "in; on; at; by",
+          "es": "Indica lugar, situación, medio u otras relaciones."
+        },
+        "no": {
+          "lemma": "no",
+          "pos": "adverbio de negación",
+          "meaning": "不；没有；不是",
+          "en": "no; not",
+          "es": "Niega una afirmación, acción o idea."
+        },
+        "el": {
+          "lemma": "el",
+          "pos": "artículo determinado masculino singular",
+          "meaning": "阳性单数定冠词",
+          "en": "the",
+          "es": "Determina un nombre masculino singular."
+        },
+        "la": {
+          "lemma": "el / la",
+          "pos": "artículo determinado o pronombre átono femenino",
+          "meaning": "阴性定冠词；她/它（直接宾语代词）",
+          "en": "the; her; it",
+          "es": "Determina un nombre femenino o sustituye un complemento directo femenino."
+        },
+        "las": {
+          "lemma": "el / la",
+          "pos": "artículo determinado o pronombre átono femenino plural",
+          "meaning": "阴性复数定冠词；她们/它们（直接宾语）",
+          "en": "the; them",
+          "es": "Determina nombres femeninos plurales o sustituye un complemento directo femenino plural."
+        },
+        "los": {
+          "lemma": "el",
+          "pos": "artículo determinado o pronombre átono masculino plural",
+          "meaning": "阳性复数定冠词；他们/它们（直接宾语）",
+          "en": "the; them",
+          "es": "Determina nombres masculinos plurales o sustituye un complemento directo masculino plural."
+        },
+        "un": {
+          "lemma": "uno",
+          "pos": "artículo indeterminado masculino singular",
+          "meaning": "一个；某个",
+          "en": "a; one",
+          "es": "Introduce un nombre masculino singular no identificado o indica una unidad."
+        },
+        "una": {
+          "lemma": "uno",
+          "pos": "artículo indeterminado femenino singular",
+          "meaning": "一个；某个（阴性）",
+          "en": "a; one",
+          "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
+        },
+        "ahora": {
+          "word": "ahora",
+          "meaning": "现在",
+          "en": "now",
+          "es": "en el momento actual",
+          "lemma": "ahora",
+          "pos": "adverbio"
+        },
+        "al": {
+          "word": "al",
+          "meaning": "到...，在...",
+          "en": "to the / at the",
+          "es": "contracción de la preposición a y el artículo el",
+          "lemma": "a",
+          "pos": "contracción"
+        },
+        "antes": {
+          "word": "antes",
+          "meaning": "以前",
+          "en": "before",
+          "es": "en un tiempo anterior",
+          "lemma": "antes",
+          "pos": "adverbio"
+        },
+        "aprovecharlo": {
+          "word": "aprovecharlo",
+          "meaning": "利用它",
+          "en": "to take advantage of it",
+          "es": "emplear útilmente algo en beneficio propio",
+          "lemma": "aprovechar",
+          "pos": "verbo infinitivo con pronombre"
+        },
+        "ascensor": {
+          "word": "ascensor",
+          "meaning": "电梯",
+          "en": "elevator",
+          "es": "aparato mecánico para trasladar personas o cosas a diferentes alturas",
+          "lemma": "ascensor",
+          "pos": "sustantivo masculino singular"
+        },
+        "aunque": {
+          "word": "aunque",
+          "meaning": "虽然",
+          "en": "although",
+          "es": "conector que introduce una objeción o dificultad",
+          "lemma": "aunque",
+          "pos": "conjunción"
+        },
+        "ayudaron": {
+          "word": "ayudaron",
+          "meaning": "帮助了",
+          "en": "helped",
+          "es": "prestaron cooperación o auxilio",
+          "lemma": "ayudar",
+          "pos": "verbo pretérito indefinido 3ª persona plural"
+        },
+        "barata": {
+          "word": "barata",
+          "meaning": "便宜的",
+          "en": "cheap",
+          "es": "que cuesta poco dinero",
+          "lemma": "barato",
+          "pos": "adjetivo femenino singular"
+        },
+        "barrio": {
+          "word": "barrio",
+          "meaning": "街区",
+          "en": "neighborhood",
+          "es": "cada una de las partes en que se dividen los pueblos o ciudades",
+          "lemma": "barrio",
+          "pos": "sustantivo masculino singular"
+        },
+        "bastante": {
+          "word": "bastante",
+          "meaning": "相当",
+          "en": "quite",
+          "es": "en cantidad considerable o suficiente",
+          "lemma": "bastante",
+          "pos": "adverbio"
+        },
+        "biblioteca": {
+          "word": "biblioteca",
+          "meaning": "图书馆",
+          "en": "library",
+          "es": "lugar donde se tienen muchos libros ordenados para la lectura",
+          "lemma": "biblioteca",
+          "pos": "sustantivo femenino singular"
+        },
+        "cajas": {
+          "word": "cajas",
+          "meaning": "箱子",
+          "en": "boxes",
+          "es": "recipientes con tapa para guardar cosas",
+          "lemma": "caja",
+          "pos": "sustantivo femenino plural"
+        },
+        "casa": {
+          "word": "casa",
+          "meaning": "家",
+          "en": "home / house",
+          "es": "edificio o parte de él para habitar",
+          "lemma": "casa",
+          "pos": "sustantivo femenino singular"
+        },
+        "casualidad": {
+          "word": "casualidad",
+          "meaning": "偶然",
+          "en": "chance / coincidence",
+          "es": "combinación de circunstancias fortuitas",
+          "lemma": "casualidad",
+          "pos": "sustantivo femenino singular"
+        },
+        "cena": {
+          "word": "cena",
+          "meaning": "晚餐",
+          "en": "dinner",
+          "es": "comida que se toma por la noche",
+          "lemma": "cena",
+          "pos": "sustantivo femenino singular"
+        },
+        "cerca": {
+          "word": "cerca",
+          "meaning": "附近",
+          "en": "near",
+          "es": "a poca distancia",
+          "lemma": "cerca",
+          "pos": "adverbio"
+        },
+        "compartía": {
+          "word": "compartía",
+          "meaning": "合住，共用",
+          "en": "shared",
+          "es": "usaba alguna cosa en común con otra persona",
+          "lemma": "compartir",
+          "pos": "verbo pretérito imperfecto 1ª/3ª persona singular"
+        },
+        "compañera": {
+          "word": "compañera",
+          "meaning": "同伴，同学",
+          "en": "female companion / classmate",
+          "es": "persona que comparte algo con otra, como la habitación o el estudio",
+          "lemma": "compañero",
+          "pos": "sustantivo femenino singular"
+        },
+        "compañeros": {
+          "word": "compañeros",
+          "meaning": "室友，同伴",
+          "en": "roommates / companions",
+          "es": "personas que viven o trabajan juntas",
+          "lemma": "compañero",
+          "pos": "sustantivo masculino plural"
+        },
+        "compra": {
+          "word": "compra",
+          "meaning": "买东西，购物",
+          "en": "shopping / purchases",
+          "es": "acción de adquirir cosas pagando dinero",
+          "lemma": "compra",
+          "pos": "sustantivo femenino singular"
+        },
+        "comprar": {
+          "word": "comprar",
+          "meaning": "买",
+          "en": "to buy",
+          "es": "adquirir algo por dinero",
+          "lemma": "comprar",
+          "pos": "verbo infinitivo"
+        },
+        "conocer": {
+          "word": "conocer",
+          "meaning": "了解，认识",
+          "en": "to know / to meet",
+          "es": "tener experiencia o información sobre algo o alguien",
+          "lemma": "conocer",
+          "pos": "verbo infinitivo"
+        },
+        "conocía": {
+          "word": "conocía",
+          "meaning": "认识，熟悉",
+          "en": "knew / was familiar with",
+          "es": "tenía conocimiento o trato de algo o alguien",
+          "lemma": "conocer",
+          "pos": "verbo pretérito imperfecto 1ª/3ª persona singular"
+        },
+        "contarte": {
+          "word": "contarte",
+          "meaning": "告诉你",
+          "en": "to tell you",
+          "es": "relatar algo a ti",
+          "lemma": "contar",
+          "pos": "verbo infinitivo con pronombre"
+        },
+        "cosas": {
+          "word": "cosas",
+          "meaning": "东西",
+          "en": "things",
+          "es": "objetos o asuntos en general",
+          "lemma": "cosa",
+          "pos": "sustantivo femenino plural"
+        },
+        "cuando": {
+          "word": "cuando",
+          "meaning": "当...时",
+          "en": "when",
+          "es": "en el tiempo en que",
+          "lemma": "cuando",
+          "pos": "conjuncion"
+        },
+        "cómo": {
+          "word": "cómo",
+          "meaning": "怎么，如何",
+          "en": "how",
+          "es": "de qué manera",
+          "lemma": "cómo",
+          "pos": "adverbio interrogativo"
+        },
+        "del": {
+          "word": "del",
+          "meaning": "的（de+el）",
+          "en": "of the",
+          "es": "contracción de la preposición de y el artículo el",
+          "lemma": "de",
+          "pos": "contracción"
+        },
+        "diez": {
+          "word": "diez",
+          "meaning": "十",
+          "en": "ten",
+          "es": "número cardinal equivalente a 10",
+          "lemma": "diez",
+          "pos": "adjetivo numeral"
+        },
+        "día": {
+          "word": "día",
+          "meaning": "天",
+          "en": "day",
+          "es": "periodo de veinticuatro horas",
+          "lemma": "día",
+          "pos": "sustantivo masculino singular"
+        },
+        "dónde": {
+          "word": "dónde",
+          "meaning": "哪里",
+          "en": "where",
+          "es": "en qué lugar",
+          "lemma": "dónde",
+          "pos": "adverbio interrogativo"
+        },
+        "encontré": {
+          "word": "encontré",
+          "meaning": "找到",
+          "en": "found",
+          "es": "hallé algo que se buscaba",
+          "lemma": "encontrar",
+          "pos": "verbo pretérito indefinido 1ª persona singular"
+        },
+        "es": {
+          "word": "es",
+          "meaning": "是",
+          "en": "is",
+          "es": "tercera persona del singular del presente de indicativo del verbo ser",
+          "lemma": "ser",
+          "pos": "verbo presente 3ª persona singular"
+        },
+        "escuchar": {
+          "word": "escuchar",
+          "meaning": "听",
+          "en": "to listen",
+          "es": "prestar atención a lo que se oye",
+          "lemma": "escuchar",
+          "pos": "verbo infinitivo"
+        },
+        "espacio": {
+          "word": "espacio",
+          "meaning": "空间",
+          "en": "space",
+          "es": "capacidad de un lugar",
+          "lemma": "espacio",
+          "pos": "sustantivo masculino singular"
+        },
+        "este": {
+          "word": "este",
+          "meaning": "这个",
+          "en": "this",
+          "es": "señala algo cercano al que habla",
+          "lemma": "este",
+          "pos": "adjetivo demostrativo masculino singular"
+        },
+        "estudiar": {
+          "word": "estudiar",
+          "meaning": "学习",
+          "en": "to study",
+          "es": "ejercitar el entendimiento para comprender algo",
+          "lemma": "estudiar",
+          "pos": "verbo infinitivo"
+        },
+        "finales": {
+          "word": "finales",
+          "meaning": "末，月底",
+          "en": "end (of the month)",
+          "es": "última parte de un periodo de tiempo",
+          "lemma": "final",
+          "pos": "sustantivo masculino plural"
+        },
+        "fruta": {
+          "word": "fruta",
+          "meaning": "水果",
+          "en": "fruit",
+          "es": "fruto comestible de las plantas",
+          "lemma": "fruta",
+          "pos": "sustantivo femenino singular"
+        },
+        "fue": {
+          "word": "fue",
+          "meaning": "是 / 去",
+          "en": "was / went",
+          "es": "pretérito indefinido de ser o ir",
+          "lemma": "ser / ir",
+          "pos": "verbo pretérito indefinido 3ª persona singular"
+        },
+        "funcionaba": {
+          "word": "funcionaba",
+          "meaning": "运转，工作",
+          "en": "worked / functioned",
+          "es": "ejecutaba correctamente su función",
+          "lemma": "funcionar",
+          "pos": "verbo pretérito imperfecto 1ª/3ª persona singular"
+        },
+        "habitación": {
+          "word": "habitación",
+          "meaning": "房间",
+          "en": "room",
+          "es": "cada uno de los aposentos de una vivienda",
+          "lemma": "habitación",
+          "pos": "sustantivo femenino singular"
+        },
+        "habló": {
+          "word": "habló",
+          "meaning": "说了，谈到",
+          "en": "spoke / talked about",
+          "es": "se comunicó mediante palabras",
+          "lemma": "hablar",
+          "pos": "verbo pretérito indefinido 3ª persona singular"
+        },
+        "hace": {
+          "word": "hace",
+          "meaning": "...前（表示时间）",
+          "en": "ago",
+          "es": "indica un tiempo pasado en relación con el presente",
+          "lemma": "hacer",
+          "pos": "verbo presente 3ª persona singular"
+        },
+        "hacer": {
+          "word": "hacer",
+          "meaning": "做",
+          "en": "to do / to make",
+          "es": "realizar o ejecutar una acción",
+          "lemma": "hacer",
+          "pos": "verbo infinitivo"
+        },
+        "juntas": {
+          "word": "juntas",
+          "meaning": "一起（女性复数）",
+          "en": "together",
+          "es": "agrupadas o unidas para realizar una acción",
+          "lemma": "junto",
+          "pos": "adjetivo femenino plural"
+        },
+        "largo": {
+          "word": "largo",
+          "meaning": "长的",
+          "en": "long",
+          "es": "que tiene mucha longitud o duración",
+          "lemma": "largo",
+          "pos": "adjetivo masculino singular"
+        },
+        "libre": {
+          "word": "libre",
+          "meaning": "空闲的，自由的",
+          "en": "free / vacant",
+          "es": "desocupado o disponible",
+          "lemma": "libre",
+          "pos": "adjetivo singular"
+        },
+        "me": {
+          "word": "me",
+          "meaning": "我（宾格/与格代词）",
+          "en": "me / to me / myself",
+          "es": "pronombre personal átono de primera persona singular",
+          "lemma": "yo",
+          "pos": "pronombre átono"
+        },
+        "mes": {
+          "word": "mes",
+          "meaning": "个月",
+          "en": "month",
+          "es": "cada uno de los doce períodos en que se divide el año",
+          "lemma": "mes",
+          "pos": "sustantivo masculino singular"
+        },
+        "mi": {
+          "word": "mi",
+          "meaning": "我的",
+          "en": "my",
+          "es": "adjetivo posesivo que indica pertenencia del emisor",
+          "lemma": "mi",
+          "pos": "adjetivo posesivo singular"
+        },
+        "minutos": {
+          "word": "minutos",
+          "meaning": "分钟",
+          "en": "minutes",
+          "es": "unidad de tiempo equivalente a sesenta segundos",
+          "lemma": "minuto",
+          "pos": "sustantivo masculino plural"
+        },
+        "muchas": {
+          "word": "muchas",
+          "meaning": "许多的（阴性复数）",
+          "en": "many / a lot of",
+          "es": "que es muy abundante en número",
+          "lemma": "mucho",
+          "pos": "adjetivo indefinido femenino plural"
+        },
+        "mucho": {
+          "word": "mucho",
+          "meaning": "非常 / 很久",
+          "en": "a lot / much",
+          "es": "en gran cantidad o por un largo espacio",
+          "lemma": "mucho",
+          "pos": "adverbio"
+        },
+        "mudanza": {
+          "word": "mudanza",
+          "meaning": "搬家",
+          "en": "move / moving",
+          "es": "acción de mudar de casa o habitación",
+          "lemma": "mudanza",
+          "pos": "sustantivo femenino singular"
+        },
+        "más": {
+          "word": "más",
+          "meaning": "更",
+          "en": "more",
+          "es": "adverbio que indica cantidad superior o grado mayor",
+          "lemma": "más",
+          "pos": "adverbio"
+        },
+        "nuevo": {
+          "word": "nuevo",
+          "meaning": "新的",
+          "en": "new",
+          "es": "recientemente hecho o adquirido",
+          "lemma": "nuevo",
+          "pos": "adjetivo masculino singular"
+        },
+        "nuevos": {
+          "word": "nuevos",
+          "meaning": "新的（阳性复数）",
+          "en": "new",
+          "es": "recientemente hechos o adquiridos",
+          "lemma": "nuevo",
+          "pos": "adjetivo masculino plural"
+        },
+        "para": {
+          "word": "para",
+          "meaning": "为了 / 到",
+          "en": "for / to",
+          "es": "preposición que denota el fin o destino de una acción",
+          "lemma": "para",
+          "pos": "preposición"
+        },
+        "pasado": {
+          "word": "pasado",
+          "meaning": "过去的",
+          "en": "past / last",
+          "es": "que antecede al presente",
+          "lemma": "pasado",
+          "pos": "adjetivo masculino singular"
+        },
+        "pequeña": {
+          "word": "pequeña",
+          "meaning": "小的",
+          "en": "small",
+          "es": "de tamaño inferior a lo normal o común",
+          "lemma": "pequeño",
+          "pos": "adjetivo femenino singular"
+        },
+        "piso": {
+          "word": "piso",
+          "meaning": "公寓 / 地板",
+          "en": "apartment / floor",
+          "es": "vivienda que ocupa todo o parte de un edificio",
+          "lemma": "piso",
+          "pos": "sustantivo masculino singular"
+        },
+        "poco": {
+          "word": "poco",
+          "meaning": "一点 / 稍微",
+          "en": "little / slightly",
+          "es": "en escasa cantidad o grado",
+          "lemma": "poco",
+          "pos": "adverbio"
+        },
+        "podcasts": {
+          "word": "podcasts",
+          "meaning": "播客",
+          "en": "podcasts",
+          "es": "programas de radio o grabaciones en internet",
+          "lemma": "podcast",
+          "pos": "sustantivo masculino plural"
+        },
+        "podemos": {
+          "word": "podemos",
+          "meaning": "我们能够",
+          "en": "we can",
+          "es": "primera persona del plural del presente de indicativo del verbo poder",
+          "lemma": "poder",
+          "pos": "verbo anómalo 1ª persona plural presente"
+        },
+        "ponernos": {
+          "word": "ponernos",
+          "meaning": "我们变得 / 我们开始（代动词）",
+          "en": "to get / to put ourselves",
+          "es": "forma pronominal de infinitivo del verbo poner",
+          "lemma": "ponerse",
+          "pos": "verbo pronominal en infinitivo"
+        },
+        "por": {
+          "word": "por",
+          "meaning": "通过 / 因为",
+          "en": "through / by / because of",
+          "es": "preposición que indica causa, medio o lugar",
+          "lemma": "por",
+          "pos": "preposición"
+        },
+        "porque": {
+          "word": "porque",
+          "meaning": "因为",
+          "en": "because",
+          "es": "conjunción causal que introduce una explicación",
+          "lemma": "porque",
+          "pos": "conjunción subordinante"
+        },
+        "preparar": {
+          "word": "preparar",
+          "meaning": "准备",
+          "en": "to prepare",
+          "es": "hacer algo necesario para un fin",
+          "lemma": "preparar",
+          "pos": "verbo en infinitivo"
+        },
+        "principio": {
+          "word": "principio",
+          "meaning": "开始",
+          "en": "beginning / start",
+          "es": "primer momento o parte de algo",
+          "lemma": "principio",
+          "pos": "sustantivo masculino singular"
+        },
+        "puedo": {
+          "word": "puedo",
+          "meaning": "我能够",
+          "en": "I can",
+          "es": "primera persona del singular del presente de indicativo del verbo poder",
+          "lemma": "poder",
+          "pos": "verbo 1ª persona singular presente"
+        },
+        "que": {
+          "word": "que",
+          "meaning": "引导从句的连词 / 关系代词",
+          "en": "that / which",
+          "es": "conjunción o pronombre relativo",
+          "lemma": "que",
+          "pos": "conjunción / pronombre"
+        },
+        "quería": {
+          "word": "quería",
+          "meaning": "我想 / 过去未完成时",
+          "en": "I wanted / you wanted",
+          "es": "primera o tercera persona del singular del pretérito imperfecto de querer",
+          "lemma": "querer",
+          "pos": "verbo 1ª/3ª persona singular imperfecto"
+        },
+        "sara": {
+          "word": "sara",
+          "meaning": "萨拉（人名）",
+          "en": "Sara",
+          "es": "nombre propio de persona",
+          "lemma": "Sara",
+          "pos": "nombre propio femenino"
+        },
+        "subir": {
+          "word": "subir",
+          "meaning": "上去 / 搬上去",
+          "en": "to go up / to carry up",
+          "es": "ir de un lugar inferior a otro superior",
+          "lemma": "subir",
+          "pos": "verbo en infinitivo"
+        },
+        "suerte": {
+          "word": "suerte",
+          "meaning": "运气",
+          "en": "luck",
+          "es": "circunstancia favorable o desfavorable",
+          "lemma": "suerte",
+          "pos": "sustantivo femenino singular"
+        },
+        "sé": {
+          "word": "sé",
+          "meaning": "我知道",
+          "en": "I know",
+          "es": "primera persona del singular del presente de indicativo del verbo saber",
+          "lemma": "saber",
+          "pos": "verbo 1ª persona singular presente"
+        },
+        "tardaba": {
+          "word": "tardaba",
+          "meaning": "花费时间（过去未完成）",
+          "en": "it took (time) / I took (time)",
+          "es": "primera o tercera persona del singular del pretérito imperfecto de tardar",
+          "lemma": "tardar",
+          "pos": "verbo 1ª/3ª persona singular imperfecto"
+        },
+        "tengas": {
+          "word": "tengas",
+          "meaning": "你有（虚拟式现在时）",
+          "en": "you have (subjunctive)",
+          "es": "segunda persona del singular del presente de subjuntivo de tener",
+          "lemma": "tener",
+          "pos": "verbo 2ª persona singular presente subjuntivo"
+        },
+        "tengo": {
+          "word": "tengo",
+          "meaning": "我有",
+          "en": "I have",
+          "es": "primera persona del singular del presente de indicativo del verbo tener",
+          "lemma": "tener",
+          "pos": "verbo 1ª persona singular presente"
+        },
+        "tenía": {
+          "word": "tenía",
+          "meaning": "我有 / 过去未完成",
+          "en": "I had / it had",
+          "es": "primera o tercera persona del singular del pretérito imperfecto de tener",
+          "lemma": "tener",
+          "pos": "verbo 1ª/3ª persona singular imperfecto"
+        },
+        "tercer": {
+          "word": "tercer",
+          "meaning": "第三",
+          "en": "third",
+          "es": "que ocupa el puesto número tres",
+          "lemma": "tercero",
+          "pos": "adjetivo masculino singular apocopado"
+        },
+        "tiempo": {
+          "word": "tiempo",
+          "meaning": "时间",
+          "en": "time",
+          "es": "duración de las cosas suceptibles de cambio",
+          "lemma": "tiempo",
+          "pos": "sustantivo masculino singular"
+        },
+        "tiendas": {
+          "word": "tiendas",
+          "meaning": "商店",
+          "en": "shops / stores",
+          "es": "establecimientos comerciales donde se venden cosas",
+          "lemma": "tienda",
+          "pos": "sustantivo femenino plural"
+        },
+        "trayecto": {
+          "word": "trayecto",
+          "meaning": "路程",
+          "en": "journey / route",
+          "es": "camino o espacio que se recorre de un punto a otro",
+          "lemma": "trayecto",
+          "pos": "sustantivo masculino singular"
+        },
+        "universidad": {
+          "word": "universidad",
+          "meaning": "大学",
+          "en": "university",
+          "es": "institución de enseñanza superior",
+          "lemma": "universidad",
+          "pos": "sustantivo femenino singular"
+        },
+        "va": {
+          "word": "va",
+          "meaning": "进展 / 去",
+          "en": "goes / is going",
+          "es": "tercera persona del singular del presente de indicativo del verbo ir",
+          "lemma": "ir",
+          "pos": "verbo 3ª persona singular presente"
+        },
+        "ven": {
+          "word": "ven",
+          "meaning": "来（命令式）",
+          "en": "come",
+          "es": "segunda persona del singular del imperativo del verbo venir",
+          "lemma": "venir",
+          "pos": "verbo imperativo 2ª persona singular"
+        },
+        "vivo": {
+          "word": "vivo",
+          "meaning": "我居住",
+          "en": "I live",
+          "es": "primera persona del singular del presente de indicativo del verbo vivir",
+          "lemma": "vivir",
+          "pos": "verbo 1ª persona singular presente"
+        },
+        "vivía": {
+          "word": "vivía",
+          "meaning": "我居住（过去未完成）",
+          "en": "I used to live",
+          "es": "primera o tercera persona del singular del pretérito imperfecto de vivir",
+          "lemma": "vivir",
+          "pos": "verbo 1ª/3ª persona singular imperfecto"
+        },
+        "ya": {
+          "word": "ya",
+          "meaning": "已经",
+          "en": "already",
+          "es": "adverbio que indica en este momento o en el pasado",
+          "lemma": "ya",
+          "pos": "adverbio"
+        },
+        "zona": {
+          "word": "zona",
+          "meaning": "地区",
+          "en": "area / zone",
+          "es": "territorio o espacio determinado",
+          "lemma": "zona",
+          "pos": "sustantivo femenino singular"
+        }
+      },
+      "dict": {
+        "y": "和",
+        "pero": "但是",
+        "hasta": "直到；到",
+        "muy": "很；非常",
+        "hola": "你好",
+        "de": "的；从；用于固定搭配",
+        "a": "向；到；在（时间）；引出补语",
+        "en": "在；用；处于",
+        "no": "不；没有；不是",
+        "el": "阳性单数定冠词",
+        "la": "阴性定冠词；她/它（直接宾语代词）",
+        "las": "阴性复数定冠词；她们/它们（直接宾语）",
+        "los": "阳性复数定冠词；他们/它们（直接宾语）",
+        "un": "一个；某个",
+        "una": "一个；某个（阴性）",
+        "ahora": "现在",
+        "al": "到...，在...",
+        "antes": "以前",
+        "aprovecharlo": "利用它",
+        "ascensor": "电梯",
+        "aunque": "虽然",
+        "ayudaron": "帮助了",
+        "barata": "便宜的",
+        "barrio": "街区",
+        "bastante": "相当",
+        "biblioteca": "图书馆",
+        "cajas": "箱子",
+        "casa": "家",
+        "casualidad": "偶然",
+        "cena": "晚餐",
+        "cerca": "附近",
+        "compartía": "合住，共用",
+        "compañera": "同伴，同学",
+        "compañeros": "室友，同伴",
+        "compra": "买东西，购物",
+        "comprar": "买",
+        "conocer": "了解，认识",
+        "conocía": "认识，熟悉",
+        "contarte": "告诉你",
+        "cosas": "东西",
+        "cuando": "当...时",
+        "cómo": "怎么，如何",
+        "del": "的（de+el）",
+        "diez": "十",
+        "día": "天",
+        "dónde": "哪里",
+        "encontré": "找到",
+        "es": "是",
+        "escuchar": "听",
+        "espacio": "空间",
+        "este": "这个",
+        "estudiar": "学习",
+        "finales": "末，月底",
+        "fruta": "水果",
+        "fue": "是 / 去",
+        "funcionaba": "运转，工作",
+        "habitación": "房间",
+        "habló": "说了，谈到",
+        "hace": "...前（表示时间）",
+        "hacer": "做",
+        "juntas": "一起（女性复数）",
+        "largo": "长的",
+        "libre": "空闲的，自由的",
+        "me": "我（宾格/与格代词）",
+        "mes": "个月",
+        "mi": "我的",
+        "minutos": "分钟",
+        "muchas": "许多的（阴性复数）",
+        "mucho": "非常 / 很久",
+        "mudanza": "搬家",
+        "más": "更",
+        "nuevo": "新的",
+        "nuevos": "新的（阳性复数）",
+        "para": "为了 / 到",
+        "pasado": "过去的",
+        "pequeña": "小的",
+        "piso": "公寓 / 地板",
+        "poco": "一点 / 稍微",
+        "podcasts": "播客",
+        "podemos": "我们能够",
+        "ponernos": "我们变得 / 我们开始（代动词）",
+        "por": "通过 / 因为",
+        "porque": "因为",
+        "preparar": "准备",
+        "principio": "开始",
+        "puedo": "我能够",
+        "que": "引导从句的连词 / 关系代词",
+        "quería": "我想 / 过去未完成时",
+        "sara": "萨拉（人名）",
+        "subir": "上去 / 搬上去",
+        "suerte": "运气",
+        "sé": "我知道",
+        "tardaba": "花费时间（过去未完成）",
+        "tengas": "你有（虚拟式现在时）",
+        "tengo": "我有",
+        "tenía": "我有 / 过去未完成",
+        "tercer": "第三",
+        "tiempo": "时间",
+        "tiendas": "商店",
+        "trayecto": "路程",
+        "universidad": "大学",
+        "va": "进展 / 去",
+        "ven": "来（命令式）",
+        "vivo": "我居住",
+        "vivía": "我居住（过去未完成）",
+        "ya": "已经",
+        "zona": "地区"
+      },
+      "library": "core",
+      "core_key": "A2:4",
+      "id": "core-a2-05",
+      "source": {
+        "name": "原创固定课程 · CEFR/PCIC分级参考（非新闻）",
+        "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm",
+        "date": "2026-11-26"
+      },
+      "cover": "covers/general.svg",
+      "quality": {
+        "rubric": "CEFR/PCIC-inspired; ChatGPT-authored and self-edited; not independently certified",
+        "estimated_level": "A2",
+        "authored": true
+      },
+      "audio": [
+        "audio/core-a2-05/ece404f63c10e547.mp3",
+        "audio/core-a2-05/5340147ca7312e09.mp3",
+        "audio/core-a2-05/57bd36d5a4497611.mp3",
+        "audio/core-a2-05/dcf5be59edf4ff4f.mp3",
+        "audio/core-a2-05/3b6dc3a62b02cdf0.mp3",
+        "audio/core-a2-05/928e8360c9235102.mp3",
+        "audio/core-a2-05/3cae6fead1939b9c.mp3",
+        "audio/core-a2-05/a0ad9a7e012b79c8.mp3",
+        "audio/core-a2-05/dd91f516f5bd8388.mp3"
+      ],
+      "curriculum_version": "4.1",
+      "generated_on": "2026-12-06",
+      "date": "2026-12-06",
+      "published_at": "2026-12-06T01:54:00.967662+00:00",
+      "audio_text_sha256": [
+        "d7b2a0e82c4740a856f8a598ed4f9fc57e654aa6f1dfe80e3ae557416b31ffca",
+        "7b9c0a2a6daf10fdfaedc5c87db8e443c1d70df6ba2e41db5715f61c86ed5d9b",
+        "fcafaa72abc7f38100fe27526bbb2cd1bc94ac6d8d4adf08f800f1ea3f3ba2e4",
+        "b7c14fde5f00532ea959d90acc81bbc2f8c30126bcceb1becc7f2bf191d91cfa",
+        "28ce218ae9574fe685b81d9a395e99404cdea52c0570725ad60b92da479a94c3",
+        "e7838cb8df47363b08fd9f3a96cd360fa02ef8deb2473f66df74d15fea392771",
+        "48ca412592221ab622fd8e7ecc2a1eb5e971c8d4badaf84f0507822638a1bf33",
+        "3ed6cfbeb1dfb15e473365450b8957f442000b5838fd7e2c434037263ce21511",
+        "7e199f0b2f68be824b6576ee2490156698d3edaec427f11a8cffff793d14a458"
+      ]
+    },
+    {
       "id": "bne-2026",
       "title": "西班牙国家图书馆的宝藏",
       "esTitle": "Los tesoros de la Biblioteca Nacional",
@@ -14312,7 +15394,36 @@
       "tuvimos": "audio/shared/words/37dd46356ef49a24.mp3",
       "vivió": "audio/shared/words/0ba2ade10759c3f0.mp3",
       "vivíamos": "audio/shared/words/326308a1380d0a17.mp3",
-      "íbamos": "audio/shared/words/b6dfa8864fd9ce54.mp3"
+      "íbamos": "audio/shared/words/b6dfa8864fd9ce54.mp3",
+      "aprovecharlo": "audio/shared/words/4a691ee2bb8bb1e7.mp3",
+      "ayudaron": "audio/shared/words/2309d5c655b89e32.mp3",
+      "barata": "audio/shared/words/397737c5fe37020c.mp3",
+      "casualidad": "audio/shared/words/4ac6376a70828eff.mp3",
+      "cajas": "audio/shared/words/b10c0821716a6986.mp3",
+      "compartía": "audio/shared/words/0b7a280d8c78e9e5.mp3",
+      "compañera": "audio/shared/words/6ba12de3956012a3.mp3",
+      "compañeros": "audio/shared/words/15793cf6c83ba63f.mp3",
+      "contarte": "audio/shared/words/784746d1fbc345d9.mp3",
+      "espacio": "audio/shared/words/8f557ad09cfa3a28.mp3",
+      "finales": "audio/shared/words/bb86547cad93d91d.mp3",
+      "funcionaba": "audio/shared/words/82055a8d45bd314a.mp3",
+      "habló": "audio/shared/words/87d25bdc6bb10a68.mp3",
+      "juntas": "audio/shared/words/d41bd6647eb402f3.mp3",
+      "mudanza": "audio/shared/words/e5f8b232860a82d5.mp3",
+      "largo": "audio/shared/words/2a0a132ef29ecdc4.mp3",
+      "podcasts": "audio/shared/words/0f978aa6fe6cda39.mp3",
+      "ponernos": "audio/shared/words/a334e877b21d1a5a.mp3",
+      "sara": "audio/shared/words/3a6d64c24cf80b69.mp3",
+      "sé": "audio/shared/words/08c2e548dcbb43ee.mp3",
+      "tercer": "audio/shared/words/9468eddb44ed5a2f.mp3",
+      "tengas": "audio/shared/words/c23370ad702a0ee3.mp3",
+      "tardaba": "audio/shared/words/b02813e2fc1139ac.mp3",
+      "tiendas": "audio/shared/words/8dca3193a23748f9.mp3",
+      "va": "audio/shared/words/198dea392afc21d0.mp3",
+      "trayecto": "audio/shared/words/22b39f3fd5c8f664.mp3",
+      "ven": "audio/shared/words/f734ad4e842854d4.mp3",
+      "zona": "audio/shared/words/3120efeb39ee61f0.mp3",
+      "vivía": "audio/shared/words/ddc4005dd7bb1bdc.mp3"
     },
     "sentences": {
       "Después voy a una cafetería cerca de la universidad.": "audio/shared/sentences/159a2c64ac779bab.mp3",
@@ -14434,697 +15545,6 @@
   },
   "audio_recovery_v29": true,
   "teaching_pending": [
-    {
-      "level": "A2",
-      "genre": "email",
-      "title": "课程 A2-05：给朋友写信讲述搬家经历",
-      "esTitle": "Mi primer mes en otro barrio",
-      "pairs": [
-        [
-          "Hola, Sara. Hace un mes que vivo en el nuevo piso y quería contarte cómo me va en el barrio.",
-          "你好，萨拉。我搬到新公寓已经一个月了，想告诉你我在新街区过得怎么样。"
-        ],
-        [
-          "Antes vivía cerca de la universidad, pero compartía una habitación muy pequeña y no tenía espacio para estudiar.",
-          "以前我住在大学附近，但和别人合住一个很小的房间，没有地方学习。"
-        ],
-        [
-          "A finales del mes pasado encontré este piso por casualidad, cuando una compañera me habló de una habitación libre.",
-          "上月底我偶然发现了这套房子，当时一个同学告诉我有个空房间。"
-        ],
-        [
-          "El día de la mudanza fue bastante largo porque tenía muchas cajas y el ascensor no funcionaba.",
-          "搬家那天很漫长，因为我有很多箱子，而电梯坏了。"
-        ],
-        [
-          "Por suerte, los nuevos compañeros de piso me ayudaron a subir las cosas al tercer piso.",
-          "幸好新室友帮我把东西搬上了三楼。"
-        ],
-        [
-          "Al principio no conocía las tiendas de la zona y tardaba mucho en hacer la compra.",
-          "起初我不认识附近的商店，买东西要花很长时间。"
-        ],
-        [
-          "Ahora ya sé dónde comprar fruta barata y tengo una biblioteca a diez minutos de casa.",
-          "现在我已经知道在哪里买便宜水果，离家十分钟还有一家图书馆。"
-        ],
-        [
-          "El trayecto hasta la universidad es un poco más largo, aunque puedo aprovecharlo para escuchar podcasts.",
-          "去大学的路程长了一些，不过我可以利用这段时间听播客。"
-        ],
-        [
-          "Cuando tengas tiempo, ven a conocer mi habitación. Podemos preparar una cena juntas y ponernos al día.",
-          "你有空时，来看看我的房间吧。我们可以一起准备晚餐，聊聊近况。"
-        ]
-      ],
-      "grammar": "目标：书信中对比过去和现在。① Antes vivía/tenía 描写旧状态；encontré、fue、ayudaron 表示已完成事件。② hace un mes que vivo 表示持续到现在的时间。语块：por casualidad 偶然；hacer la compra 采购；aprovechar el trayecto 利用路程；ponerse al día 互相了解近况。Cuando tengas tiempo 是常用未来时间表达，A2以理解为主。迁移：Antes vivía…, pero ahora…",
-      "questions": [
-        {
-          "q": "¿Por qué quería cambiar de habitación?",
-          "options": [
-            "Porque no tenía espacio para estudiar.",
-            "Porque no había tiendas de fruta.",
-            "Porque el nuevo piso tenía un ascensor."
-          ],
-          "answer": 0,
-          "evidence": "no tenía espacio para estudiar"
-        },
-        {
-          "q": "¿Quién le ayudó durante la mudanza?",
-          "options": [
-            "Su profesora.",
-            "Los dueños de la biblioteca.",
-            "Sus nuevos compañeros de piso."
-          ],
-          "answer": 2,
-          "evidence": "los nuevos compañeros de piso me ayudaron"
-        },
-        {
-          "q": "¿Cómo aprovecha ahora el trayecto más largo?",
-          "options": [
-            "Hace la compra en el metro.",
-            "Escucha podcasts.",
-            "Lee cartas de su amiga."
-          ],
-          "answer": 1,
-          "evidence": "puedo aprovecharlo para escuchar podcasts"
-        }
-      ],
-      "course": {
-        "level": "A2",
-        "sequence": 4,
-        "unit": 2,
-        "cycle": 1,
-        "phase": "transfer",
-        "unit_title": "Narrating the past",
-        "grammar": "imperfect for background versus indefinido",
-        "theme": "a move to a new city",
-        "expressions": "antes; mientras; de repente; entonces",
-        "review_expressions": "esta semana; ayer; al final; por suerte",
-        "objective": "Reuse earlier targets in a different situation"
-      },
-      "lexicon": {
-        "y": {
-          "meaning": "和",
-          "en": "and",
-          "es": "Une palabras o ideas.",
-          "lemma": "y",
-          "pos": "conjunción"
-        },
-        "pero": {
-          "lemma": "pero",
-          "pos": "conjunción",
-          "meaning": "但是",
-          "en": "but",
-          "es": "Introduce una idea que contrasta con la anterior."
-        },
-        "hasta": {
-          "lemma": "hasta",
-          "pos": "preposición",
-          "meaning": "直到；到",
-          "en": "until; to",
-          "es": "Indica un límite espacial o temporal."
-        },
-        "muy": {
-          "lemma": "muy",
-          "pos": "adverbio de grado",
-          "meaning": "很；非常",
-          "en": "very",
-          "es": "Intensifica el significado de un adjetivo o adverbio."
-        },
-        "hola": {
-          "lemma": "hola",
-          "pos": "interjección",
-          "meaning": "你好",
-          "en": "hello",
-          "es": "Saludo habitual al encontrarse con alguien."
-        },
-        "de": {
-          "lemma": "de",
-          "pos": "preposición",
-          "meaning": "的；从；用于固定搭配",
-          "en": "of; from; in fixed expressions",
-          "es": "Relaciona elementos, indica origen, pertenencia u otras relaciones."
-        },
-        "a": {
-          "lemma": "a",
-          "pos": "preposición",
-          "meaning": "向；到；在（时间）；引出补语",
-          "en": "to; at; marks certain complements",
-          "es": "Indica destino, hora o introduce determinados complementos."
-        },
-        "en": {
-          "lemma": "en",
-          "pos": "preposición",
-          "meaning": "在；用；处于",
-          "en": "in; on; at; by",
-          "es": "Indica lugar, situación, medio u otras relaciones."
-        },
-        "no": {
-          "lemma": "no",
-          "pos": "adverbio de negación",
-          "meaning": "不；没有；不是",
-          "en": "no; not",
-          "es": "Niega una afirmación, acción o idea."
-        },
-        "el": {
-          "lemma": "el",
-          "pos": "artículo determinado masculino singular",
-          "meaning": "阳性单数定冠词",
-          "en": "the",
-          "es": "Determina un nombre masculino singular."
-        },
-        "la": {
-          "lemma": "el / la",
-          "pos": "artículo determinado o pronombre átono femenino",
-          "meaning": "阴性定冠词；她/它（直接宾语代词）",
-          "en": "the; her; it",
-          "es": "Determina un nombre femenino o sustituye un complemento directo femenino."
-        },
-        "las": {
-          "lemma": "el / la",
-          "pos": "artículo determinado o pronombre átono femenino plural",
-          "meaning": "阴性复数定冠词；她们/它们（直接宾语）",
-          "en": "the; them",
-          "es": "Determina nombres femeninos plurales o sustituye un complemento directo femenino plural."
-        },
-        "los": {
-          "lemma": "el",
-          "pos": "artículo determinado o pronombre átono masculino plural",
-          "meaning": "阳性复数定冠词；他们/它们（直接宾语）",
-          "en": "the; them",
-          "es": "Determina nombres masculinos plurales o sustituye un complemento directo masculino plural."
-        },
-        "un": {
-          "lemma": "uno",
-          "pos": "artículo indeterminado masculino singular",
-          "meaning": "一个；某个",
-          "en": "a; one",
-          "es": "Introduce un nombre masculino singular no identificado o indica una unidad."
-        },
-        "una": {
-          "lemma": "uno",
-          "pos": "artículo indeterminado femenino singular",
-          "meaning": "一个；某个（阴性）",
-          "en": "a; one",
-          "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
-        },
-        "ahora": {
-          "word": "ahora",
-          "meaning": "现在",
-          "en": "now",
-          "es": "en el momento actual",
-          "lemma": "ahora",
-          "pos": "adverbio"
-        },
-        "al": {
-          "word": "al",
-          "meaning": "到...，在...",
-          "en": "to the / at the",
-          "es": "contracción de la preposición a y el artículo el",
-          "lemma": "a",
-          "pos": "contracción"
-        },
-        "antes": {
-          "word": "antes",
-          "meaning": "以前",
-          "en": "before",
-          "es": "en un tiempo anterior",
-          "lemma": "antes",
-          "pos": "adverbio"
-        },
-        "aprovecharlo": {
-          "word": "aprovecharlo",
-          "meaning": "利用它",
-          "en": "to take advantage of it",
-          "es": "emplear útilmente algo en beneficio propio",
-          "lemma": "aprovechar",
-          "pos": "verbo infinitivo con pronombre"
-        },
-        "ascensor": {
-          "word": "ascensor",
-          "meaning": "电梯",
-          "en": "elevator",
-          "es": "aparato mecánico para trasladar personas o cosas a diferentes alturas",
-          "lemma": "ascensor",
-          "pos": "sustantivo masculino singular"
-        },
-        "aunque": {
-          "word": "aunque",
-          "meaning": "虽然",
-          "en": "although",
-          "es": "conector que introduce una objeción o dificultad",
-          "lemma": "aunque",
-          "pos": "conjunción"
-        },
-        "ayudaron": {
-          "word": "ayudaron",
-          "meaning": "帮助了",
-          "en": "helped",
-          "es": "prestaron cooperación o auxilio",
-          "lemma": "ayudar",
-          "pos": "verbo pretérito indefinido 3ª persona plural"
-        },
-        "barata": {
-          "word": "barata",
-          "meaning": "便宜的",
-          "en": "cheap",
-          "es": "que cuesta poco dinero",
-          "lemma": "barato",
-          "pos": "adjetivo femenino singular"
-        },
-        "barrio": {
-          "word": "barrio",
-          "meaning": "街区",
-          "en": "neighborhood",
-          "es": "cada una de las partes en que se dividen los pueblos o ciudades",
-          "lemma": "barrio",
-          "pos": "sustantivo masculino singular"
-        },
-        "bastante": {
-          "word": "bastante",
-          "meaning": "相当",
-          "en": "quite",
-          "es": "en cantidad considerable o suficiente",
-          "lemma": "bastante",
-          "pos": "adverbio"
-        },
-        "biblioteca": {
-          "word": "biblioteca",
-          "meaning": "图书馆",
-          "en": "library",
-          "es": "lugar donde se tienen muchos libros ordenados para la lectura",
-          "lemma": "biblioteca",
-          "pos": "sustantivo femenino singular"
-        },
-        "cajas": {
-          "word": "cajas",
-          "meaning": "箱子",
-          "en": "boxes",
-          "es": "recipientes con tapa para guardar cosas",
-          "lemma": "caja",
-          "pos": "sustantivo femenino plural"
-        },
-        "casa": {
-          "word": "casa",
-          "meaning": "家",
-          "en": "home / house",
-          "es": "edificio o parte de él para habitar",
-          "lemma": "casa",
-          "pos": "sustantivo femenino singular"
-        },
-        "casualidad": {
-          "word": "casualidad",
-          "meaning": "偶然",
-          "en": "chance / coincidence",
-          "es": "combinación de circunstancias fortuitas",
-          "lemma": "casualidad",
-          "pos": "sustantivo femenino singular"
-        },
-        "cena": {
-          "word": "cena",
-          "meaning": "晚餐",
-          "en": "dinner",
-          "es": "comida que se toma por la noche",
-          "lemma": "cena",
-          "pos": "sustantivo femenino singular"
-        },
-        "cerca": {
-          "word": "cerca",
-          "meaning": "附近",
-          "en": "near",
-          "es": "a poca distancia",
-          "lemma": "cerca",
-          "pos": "adverbio"
-        },
-        "compartía": {
-          "word": "compartía",
-          "meaning": "合住，共用",
-          "en": "shared",
-          "es": "usaba alguna cosa en común con otra persona",
-          "lemma": "compartir",
-          "pos": "verbo pretérito imperfecto 1ª/3ª persona singular"
-        },
-        "compañera": {
-          "word": "compañera",
-          "meaning": "同伴，同学",
-          "en": "female companion / classmate",
-          "es": "persona que comparte algo con otra, como la habitación o el estudio",
-          "lemma": "compañero",
-          "pos": "sustantivo femenino singular"
-        },
-        "compañeros": {
-          "word": "compañeros",
-          "meaning": "室友，同伴",
-          "en": "roommates / companions",
-          "es": "personas que viven o trabajan juntas",
-          "lemma": "compañero",
-          "pos": "sustantivo masculino plural"
-        },
-        "compra": {
-          "word": "compra",
-          "meaning": "买东西，购物",
-          "en": "shopping / purchases",
-          "es": "acción de adquirir cosas pagando dinero",
-          "lemma": "compra",
-          "pos": "sustantivo femenino singular"
-        },
-        "comprar": {
-          "word": "comprar",
-          "meaning": "买",
-          "en": "to buy",
-          "es": "adquirir algo por dinero",
-          "lemma": "comprar",
-          "pos": "verbo infinitivo"
-        },
-        "conocer": {
-          "word": "conocer",
-          "meaning": "了解，认识",
-          "en": "to know / to meet",
-          "es": "tener experiencia o información sobre algo o alguien",
-          "lemma": "conocer",
-          "pos": "verbo infinitivo"
-        },
-        "conocía": {
-          "word": "conocía",
-          "meaning": "认识，熟悉",
-          "en": "knew / was familiar with",
-          "es": "tenía conocimiento o trato de algo o alguien",
-          "lemma": "conocer",
-          "pos": "verbo pretérito imperfecto 1ª/3ª persona singular"
-        },
-        "contarte": {
-          "word": "contarte",
-          "meaning": "告诉你",
-          "en": "to tell you",
-          "es": "relatar algo a ti",
-          "lemma": "contar",
-          "pos": "verbo infinitivo con pronombre"
-        },
-        "cosas": {
-          "word": "cosas",
-          "meaning": "东西",
-          "en": "things",
-          "es": "objetos o asuntos en general",
-          "lemma": "cosa",
-          "pos": "sustantivo femenino plural"
-        },
-        "cuando": {
-          "word": "cuando",
-          "meaning": "当...时",
-          "en": "when",
-          "es": "en el tiempo en que",
-          "lemma": "cuando",
-          "pos": "conjuncion"
-        },
-        "cómo": {
-          "word": "cómo",
-          "meaning": "怎么，如何",
-          "en": "how",
-          "es": "de qué manera",
-          "lemma": "cómo",
-          "pos": "adverbio interrogativo"
-        },
-        "del": {
-          "word": "del",
-          "meaning": "的（de+el）",
-          "en": "of the",
-          "es": "contracción de la preposición de y el artículo el",
-          "lemma": "de",
-          "pos": "contracción"
-        },
-        "diez": {
-          "word": "diez",
-          "meaning": "十",
-          "en": "ten",
-          "es": "número cardinal equivalente a 10",
-          "lemma": "diez",
-          "pos": "adjetivo numeral"
-        },
-        "día": {
-          "word": "día",
-          "meaning": "天",
-          "en": "day",
-          "es": "periodo de veinticuatro horas",
-          "lemma": "día",
-          "pos": "sustantivo masculino singular"
-        },
-        "dónde": {
-          "word": "dónde",
-          "meaning": "哪里",
-          "en": "where",
-          "es": "en qué lugar",
-          "lemma": "dónde",
-          "pos": "adverbio interrogativo"
-        },
-        "encontré": {
-          "word": "encontré",
-          "meaning": "找到",
-          "en": "found",
-          "es": "hallé algo que se buscaba",
-          "lemma": "encontrar",
-          "pos": "verbo pretérito indefinido 1ª persona singular"
-        },
-        "es": {
-          "word": "es",
-          "meaning": "是",
-          "en": "is",
-          "es": "tercera persona del singular del presente de indicativo del verbo ser",
-          "lemma": "ser",
-          "pos": "verbo presente 3ª persona singular"
-        },
-        "escuchar": {
-          "word": "escuchar",
-          "meaning": "听",
-          "en": "to listen",
-          "es": "prestar atención a lo que se oye",
-          "lemma": "escuchar",
-          "pos": "verbo infinitivo"
-        },
-        "espacio": {
-          "word": "espacio",
-          "meaning": "空间",
-          "en": "space",
-          "es": "capacidad de un lugar",
-          "lemma": "espacio",
-          "pos": "sustantivo masculino singular"
-        },
-        "este": {
-          "word": "este",
-          "meaning": "这个",
-          "en": "this",
-          "es": "señala algo cercano al que habla",
-          "lemma": "este",
-          "pos": "adjetivo demostrativo masculino singular"
-        },
-        "estudiar": {
-          "word": "estudiar",
-          "meaning": "学习",
-          "en": "to study",
-          "es": "ejercitar el entendimiento para comprender algo",
-          "lemma": "estudiar",
-          "pos": "verbo infinitivo"
-        },
-        "finales": {
-          "word": "finales",
-          "meaning": "末，月底",
-          "en": "end (of the month)",
-          "es": "última parte de un periodo de tiempo",
-          "lemma": "final",
-          "pos": "sustantivo masculino plural"
-        },
-        "fruta": {
-          "word": "fruta",
-          "meaning": "水果",
-          "en": "fruit",
-          "es": "fruto comestible de las plantas",
-          "lemma": "fruta",
-          "pos": "sustantivo femenino singular"
-        },
-        "fue": {
-          "word": "fue",
-          "meaning": "是 / 去",
-          "en": "was / went",
-          "es": "pretérito indefinido de ser o ir",
-          "lemma": "ser / ir",
-          "pos": "verbo pretérito indefinido 3ª persona singular"
-        },
-        "funcionaba": {
-          "word": "funcionaba",
-          "meaning": "运转，工作",
-          "en": "worked / functioned",
-          "es": "ejecutaba correctamente su función",
-          "lemma": "funcionar",
-          "pos": "verbo pretérito imperfecto 1ª/3ª persona singular"
-        },
-        "habitación": {
-          "word": "habitación",
-          "meaning": "房间",
-          "en": "room",
-          "es": "cada uno de los aposentos de una vivienda",
-          "lemma": "habitación",
-          "pos": "sustantivo femenino singular"
-        },
-        "habló": {
-          "word": "habló",
-          "meaning": "说了，谈到",
-          "en": "spoke / talked about",
-          "es": "se comunicó mediante palabras",
-          "lemma": "hablar",
-          "pos": "verbo pretérito indefinido 3ª persona singular"
-        },
-        "hace": {
-          "word": "hace",
-          "meaning": "...前（表示时间）",
-          "en": "ago",
-          "es": "indica un tiempo pasado en relación con el presente",
-          "lemma": "hacer",
-          "pos": "verbo presente 3ª persona singular"
-        },
-        "hacer": {
-          "word": "hacer",
-          "meaning": "做",
-          "en": "to do / to make",
-          "es": "realizar o ejecutar una acción",
-          "lemma": "hacer",
-          "pos": "verbo infinitivo"
-        },
-        "juntas": {
-          "word": "juntas",
-          "meaning": "一起（女性复数）",
-          "en": "together",
-          "es": "agrupadas o unidas para realizar una acción",
-          "lemma": "junto",
-          "pos": "adjetivo femenino plural"
-        },
-        "largo": {
-          "word": "largo",
-          "meaning": "长的",
-          "en": "long",
-          "es": "que tiene mucha longitud o duración",
-          "lemma": "largo",
-          "pos": "adjetivo masculino singular"
-        },
-        "libre": {
-          "word": "libre",
-          "meaning": "空闲的，自由的",
-          "en": "free / vacant",
-          "es": "desocupado o disponible",
-          "lemma": "libre",
-          "pos": "adjetivo singular"
-        }
-      },
-      "dict": {
-        "y": "和",
-        "pero": "但是",
-        "hasta": "直到；到",
-        "muy": "很；非常",
-        "hola": "你好",
-        "de": "的；从；用于固定搭配",
-        "a": "向；到；在（时间）；引出补语",
-        "en": "在；用；处于",
-        "no": "不；没有；不是",
-        "el": "阳性单数定冠词",
-        "la": "阴性定冠词；她/它（直接宾语代词）",
-        "las": "阴性复数定冠词；她们/它们（直接宾语）",
-        "los": "阳性复数定冠词；他们/它们（直接宾语）",
-        "un": "一个；某个",
-        "una": "一个；某个（阴性）",
-        "ahora": "现在",
-        "al": "到...，在...",
-        "antes": "以前",
-        "aprovecharlo": "利用它",
-        "ascensor": "电梯",
-        "aunque": "虽然",
-        "ayudaron": "帮助了",
-        "barata": "便宜的",
-        "barrio": "街区",
-        "bastante": "相当",
-        "biblioteca": "图书馆",
-        "cajas": "箱子",
-        "casa": "家",
-        "casualidad": "偶然",
-        "cena": "晚餐",
-        "cerca": "附近",
-        "compartía": "合住，共用",
-        "compañera": "同伴，同学",
-        "compañeros": "室友，同伴",
-        "compra": "买东西，购物",
-        "comprar": "买",
-        "conocer": "了解，认识",
-        "conocía": "认识，熟悉",
-        "contarte": "告诉你",
-        "cosas": "东西",
-        "cuando": "当...时",
-        "cómo": "怎么，如何",
-        "del": "的（de+el）",
-        "diez": "十",
-        "día": "天",
-        "dónde": "哪里",
-        "encontré": "找到",
-        "es": "是",
-        "escuchar": "听",
-        "espacio": "空间",
-        "este": "这个",
-        "estudiar": "学习",
-        "finales": "末，月底",
-        "fruta": "水果",
-        "fue": "是 / 去",
-        "funcionaba": "运转，工作",
-        "habitación": "房间",
-        "habló": "说了，谈到",
-        "hace": "...前（表示时间）",
-        "hacer": "做",
-        "juntas": "一起（女性复数）",
-        "largo": "长的",
-        "libre": "空闲的，自由的"
-      },
-      "library": "core",
-      "core_key": "A2:4",
-      "_rich_v32": true,
-      "id": "core-a2-05",
-      "source": {
-        "name": "原创固定课程 · CEFR/PCIC分级参考（非新闻）",
-        "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm",
-        "date": "2026-11-26"
-      },
-      "cover": "covers/general.svg",
-      "quality": {
-        "rubric": "CEFR/PCIC-inspired; ChatGPT-authored and self-edited; not independently certified",
-        "estimated_level": "A2",
-        "authored": true
-      },
-      "_reviewed": true,
-      "_source": {
-        "kind": "original",
-        "name": "原创教学",
-        "title": "Mi primer mes en otro barrio",
-        "course": {
-          "level": "A2",
-          "sequence": 4,
-          "unit": 2,
-          "cycle": 1,
-          "phase": "transfer",
-          "unit_title": "Narrating the past",
-          "grammar": "imperfect for background versus indefinido",
-          "theme": "a move to a new city",
-          "expressions": "antes; mientras; de repente; entonces",
-          "review_expressions": "esta semana; ayer; al final; por suerte",
-          "objective": "Reuse earlier targets in a different situation"
-        }
-      },
-      "audio": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
     {
       "level": "B1",
       "genre": "account",
@@ -18529,27 +18949,27 @@
   ],
   "course_progress_v33": {
     "A1": 12,
-    "A2": 4,
+    "A2": 5,
     "B1": 0,
     "B2": 0,
     "C1": 0
   },
   "core_rotation_v34": 4,
   "teaching_api": {
-    "date": "2026-12-05",
-    "calls": 5,
-    "core": 2,
-    "news": 3
+    "date": "2026-12-06",
+    "calls": 2,
+    "core": 1,
+    "news": 1
   },
   "course_status_v34": {
     "authored_total": 30,
     "fixed_target": 96,
-    "authored_published": 16,
-    "fixed_published": 16,
+    "authored_published": 17,
+    "fixed_published": 17,
     "daily_retained": 2,
     "per_level": {
       "A1": 12,
-      "A2": 4,
+      "A2": 5,
       "B1": 0,
       "B2": 0,
       "C1": 0
@@ -18557,22 +18977,24 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-05T22:22:26.613536+00:00",
-    "new_published": 0,
-    "new_ids": [],
-    "pending": 14,
-    "api_remaining": 0,
+    "run_at": "2026-12-06T01:54:01.007543+00:00",
+    "new_published": 1,
+    "new_ids": [
+      "core-a2-05"
+    ],
+    "pending": 13,
+    "api_remaining": 3,
     "api_error": "",
     "next_retry_utc": null
   },
   "api_health_v41": {
     "last_model": "gemini-3.8-flash",
     "last_scope": "news",
-    "last_attempt": "2026-12-05T18:56:16.108811+00:00",
+    "last_attempt": "2026-12-06T01:53:43.849523+00:00",
     "consecutive_failures": 0,
     "retry_after": 0,
     "last_error": "",
     "last_http": 200,
-    "last_success": "2026-12-05T18:57:27.248473+00:00"
+    "last_success": "2026-12-06T01:53:53.749985+00:00"
   }
 }
