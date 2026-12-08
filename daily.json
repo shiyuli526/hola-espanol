@@ -16700,6 +16700,689 @@
   "audio_recovery_v29": true,
   "teaching_pending": [
     {
+      "level": "A2",
+      "genre": "account",
+      "title": "课程 A2-07：怎样组织一次语言交换",
+      "esTitle": "Una tarde para practicar de verdad",
+      "pairs": [
+        [
+          "Hace unas semanas decidí organizar un pequeño intercambio de idiomas con varios compañeros de la universidad, porque todos queríamos practicar más.",
+          "几周前，我决定和几位大学同学组织一次小型语言交换，因为大家都想多练习。"
+        ],
+        [
+          "Primero les pregunté qué días tenían libres y qué lenguas podían ofrecer a los demás.",
+          "首先我问他们哪些天有空，以及可以帮助其他人练习什么语言。"
+        ],
+        [
+          "Una compañera podía venir los martes, mientras que otro compañero solo estaba libre los jueves después de trabajar.",
+          "一位女同学周二可以来，另一位男同学只有周四下班后有空。"
+        ],
+        [
+          "Al final encontramos una hora que nos venía bien a todos: el jueves a las siete.",
+          "最后我们找到了一个大家都方便的时间：周四七点。"
+        ],
+        [
+          "Quedamos en una cafetería tranquila, pero antes les envié un mensaje con tres temas sencillos para preparar la conversación.",
+          "我们约在一家安静的咖啡馆，不过之前我发了消息，提供三个简单话题让大家准备。"
+        ],
+        [
+          "Durante la primera media hora hablamos en español y después cambiamos al inglés y así todos tenían tiempo para participar.",
+          "前半小时我们用西语交流，然后换成英语，这样大家都有时间参与。"
+        ],
+        [
+          "Cuando alguien no entendía una expresión, intentábamos explicarla con otras palabras en vez de traducirla inmediatamente.",
+          "有人不懂一个表达时，我们试着用其他词解释，而不是马上翻译。"
+        ],
+        [
+          "La próxima semana me gustaría llevar un juego de preguntas y contar con dos participantes más.",
+          "下周我想带一个问答游戏，再邀请两位参加者。"
+        ],
+        [
+          "Si alguien no puede venir, tiene que avisarnos con tiempo así podemos organizar mejor la actividad.",
+          "如果有人来不了，需要提前通知我们，好让我们更好地组织活动。"
+        ]
+      ],
+      "grammar": "目标：协调时间、安排活动及表达计划。① me gustaría + 原形 表示礼貌愿望；quedamos en… 表示约定地点。② pronombres les、nos 表示间接对象。语块：venir bien 方便；contar con 有……参与；avisar con tiempo 提前通知；en vez de 代替。así 引出结果。迁移：Me gustaría quedar el miércoles. Si no puedes, avísame con tiempo.",
+      "questions": [
+        {
+          "q": "¿Qué horario encontraron al final?",
+          "options": [
+            "El jueves a las siete.",
+            "El martes por la mañana.",
+            "El sábado a las dos."
+          ],
+          "answer": 0,
+          "evidence": "el jueves a las siete"
+        },
+        {
+          "q": "¿Cómo ayudaban a quien no entendía una expresión?",
+          "options": [
+            "Terminaban la conversación.",
+            "La explicaban con otras palabras.",
+            "Le enviaban una traducción inmediatamente."
+          ],
+          "answer": 1,
+          "evidence": "intentábamos explicarla con otras palabras"
+        },
+        {
+          "q": "¿Qué quiere llevar la próxima semana?",
+          "options": [
+            "Un examen oficial.",
+            "Una lista de cafeterías.",
+            "Un juego de preguntas."
+          ],
+          "answer": 2,
+          "evidence": "me gustaría llevar un juego de preguntas"
+        }
+      ],
+      "course": {
+        "level": "A2",
+        "sequence": 6,
+        "unit": 3,
+        "cycle": 1,
+        "phase": "introduce",
+        "unit_title": "Plans and arrangements",
+        "grammar": "future plans, conditional polite formulas, pronouns",
+        "theme": "organising a language exchange",
+        "expressions": "me gustaría; quedar en; contar con; avisar",
+        "review_expressions": "antes; mientras; de repente; entonces",
+        "objective": "Introduce target expressions naturally"
+      },
+      "lexicon": {
+        "y": {
+          "meaning": "和",
+          "en": "and",
+          "es": "Une palabras o ideas.",
+          "lemma": "y",
+          "pos": "conjunción"
+        },
+        "pero": {
+          "lemma": "pero",
+          "pos": "conjunción",
+          "meaning": "但是",
+          "en": "but",
+          "es": "Introduce una idea que contrasta con la anterior."
+        },
+        "después": {
+          "lemma": "después",
+          "pos": "adverbio",
+          "meaning": "之后；然后",
+          "en": "afterwards; later",
+          "es": "En un momento posterior."
+        },
+        "dos": {
+          "lemma": "dos",
+          "pos": "numeral cardinal",
+          "meaning": "二；两个",
+          "en": "two",
+          "es": "Número que sigue al uno."
+        },
+        "de": {
+          "lemma": "de",
+          "pos": "preposición",
+          "meaning": "的；从；用于固定搭配",
+          "en": "of; from; in fixed expressions",
+          "es": "Relaciona elementos, indica origen, pertenencia u otras relaciones."
+        },
+        "a": {
+          "lemma": "a",
+          "pos": "preposición",
+          "meaning": "向；到；在（时间）；引出补语",
+          "en": "to; at; marks certain complements",
+          "es": "Indica destino, hora o introduce determinados complementos."
+        },
+        "en": {
+          "lemma": "en",
+          "pos": "preposición",
+          "meaning": "在；用；处于",
+          "en": "in; on; at; by",
+          "es": "Indica lugar, situación, medio u otras relaciones."
+        },
+        "no": {
+          "lemma": "no",
+          "pos": "adverbio de negación",
+          "meaning": "不；没有；不是",
+          "en": "no; not",
+          "es": "Niega una afirmación, acción o idea."
+        },
+        "el": {
+          "lemma": "el",
+          "pos": "artículo determinado masculino singular",
+          "meaning": "阳性单数定冠词",
+          "en": "the",
+          "es": "Determina un nombre masculino singular."
+        },
+        "la": {
+          "lemma": "el / la",
+          "pos": "artículo determinado o pronombre átono femenino",
+          "meaning": "阴性定冠词；她/它（直接宾语代词）",
+          "en": "the; her; it",
+          "es": "Determina un nombre femenino o sustituye un complemento directo femenino."
+        },
+        "las": {
+          "lemma": "el / la",
+          "pos": "artículo determinado o pronombre átono femenino plural",
+          "meaning": "阴性复数定冠词；她们/它们（直接宾语）",
+          "en": "the; them",
+          "es": "Determina nombres femeninos plurales o sustituye un complemento directo femenino plural."
+        },
+        "los": {
+          "lemma": "el",
+          "pos": "artículo determinado o pronombre átono masculino plural",
+          "meaning": "阳性复数定冠词；他们/它们（直接宾语）",
+          "en": "the; them",
+          "es": "Determina nombres masculinos plurales o sustituye un complemento directo masculino plural."
+        },
+        "un": {
+          "lemma": "uno",
+          "pos": "artículo indeterminado masculino singular",
+          "meaning": "一个；某个",
+          "en": "a; one",
+          "es": "Introduce un nombre masculino singular no identificado o indica una unidad."
+        },
+        "una": {
+          "lemma": "uno",
+          "pos": "artículo indeterminado femenino singular",
+          "meaning": "一个；某个（阴性）",
+          "en": "a; one",
+          "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
+        },
+        "actividad": {
+          "word": "actividad",
+          "meaning": "活动",
+          "en": "activity",
+          "es": "facultad de obrar o conjunto de operaciones propias de una persona o entidad",
+          "lemma": "actividad",
+          "pos": "sustantivo femenino singular"
+        },
+        "al": {
+          "word": "al",
+          "meaning": "到……，向……（a + el）",
+          "en": "to the / at the",
+          "es": "contracción de la preposición a y el artículo el",
+          "lemma": "al",
+          "pos": "contracción masculina singular"
+        },
+        "alguien": {
+          "word": "alguien",
+          "meaning": "某人",
+          "en": "someone / anybody",
+          "es": "alguna persona",
+          "lemma": "alguien",
+          "pos": "pronombre indefinido masculino singular"
+        },
+        "antes": {
+          "word": "antes",
+          "meaning": "之前，以前",
+          "en": "before",
+          "es": "con anterioridad en el tiempo",
+          "lemma": "antes",
+          "pos": "adverbio de tiempo"
+        },
+        "así": {
+          "word": "así",
+          "meaning": "这样，因此",
+          "en": "so / thus / like this",
+          "es": "de este modo o de esta manera",
+          "lemma": "así",
+          "pos": "adverbio de modo"
+        },
+        "avisarnos": {
+          "word": "avisarnos",
+          "meaning": "通知我们",
+          "en": "to notify us",
+          "es": "informar o advertir a nosotros",
+          "lemma": "avisar",
+          "pos": "verbo infinitivo con pronombre enclítico"
+        },
+        "bien": {
+          "word": "bien",
+          "meaning": "好，合适",
+          "en": "well / good",
+          "es": "de manera favorable o correcta",
+          "lemma": "bien",
+          "pos": "adverbio de modo"
+        },
+        "cafetería": {
+          "word": "cafetería",
+          "meaning": "咖啡馆",
+          "en": "cafeteria / cafe",
+          "es": "establecimiento donde se sirven café y otras consumiciones",
+          "lemma": "cafetería",
+          "pos": "sustantivo femenino singular"
+        },
+        "cambiamos": {
+          "word": "cambiamos",
+          "meaning": "我们交换，我们改变",
+          "en": "we change / we switch",
+          "es": "hacer que algo sea distinto de lo que era, o pasar de una cosa a otra",
+          "lemma": "cambiar",
+          "pos": "verbo presente de indicativo primera persona del plural"
+        },
+        "compañera": {
+          "word": "compañera",
+          "meaning": "女同学，女伴",
+          "en": "female classmate / companion",
+          "es": "persona que se junta con otra para formar compañía, especialmente en el estudio o trabajo",
+          "lemma": "compañero",
+          "pos": "sustantivo femenino singular"
+        },
+        "compañero": {
+          "word": "compañero",
+          "meaning": "男同学，男伴",
+          "en": "male classmate / companion",
+          "es": "persona que se junta con otra para formar compañía, especialmente en el estudio o trabajo",
+          "lemma": "compañero",
+          "pos": "sustantivo masculino singular"
+        },
+        "compañeros": {
+          "word": "compañeros",
+          "meaning": "同学们，同伴们",
+          "en": "classmates / companions",
+          "es": "plural de compañero, personas que comparten un estudio, trabajo o actividad",
+          "lemma": "compañero",
+          "pos": "sustantivo masculino plural"
+        },
+        "con": {
+          "word": "con",
+          "meaning": "和……，用……",
+          "en": "with",
+          "es": "indica el medio, instrumento o compañía con que se hace algo",
+          "lemma": "con",
+          "pos": "preposición"
+        },
+        "contar": {
+          "word": "contar",
+          "meaning": "依靠，数数，讲述",
+          "en": "to count / to rely / to tell",
+          "es": "tener en cuenta a alguien o disponer de algo",
+          "lemma": "contar",
+          "pos": "verbo infinitivo"
+        },
+        "conversación": {
+          "word": "conversación",
+          "meaning": "对话，谈话",
+          "en": "conversation",
+          "es": "conversación o trato familiar entre dos o más personas",
+          "lemma": "conversación",
+          "pos": "sustantivo femenino singular"
+        },
+        "cuando": {
+          "word": "cuando",
+          "meaning": "当……时，如果",
+          "en": "when",
+          "es": "en el tiempo en que o en el momento en que",
+          "lemma": "cuando",
+          "pos": "adverbio relativo o conjunción temporal"
+        },
+        "decidí": {
+          "word": "decidí",
+          "meaning": "我决定",
+          "en": "I decided",
+          "es": "tomar una determinación definitiva",
+          "lemma": "decidir",
+          "pos": "verbo pretérito indefinido de indicativo primera persona del singular"
+        },
+        "demás": {
+          "word": "demás",
+          "meaning": "其他人，其余的",
+          "en": "others / the rest",
+          "es": "lo que resta o los otros",
+          "lemma": "demás",
+          "pos": "pronombre indefinido plural"
+        },
+        "durante": {
+          "word": "durante",
+          "meaning": "在……期间",
+          "en": "during",
+          "es": "en el transcurso de un tiempo",
+          "lemma": "durante",
+          "pos": "preposición"
+        },
+        "días": {
+          "word": "días",
+          "meaning": "天，日子",
+          "en": "days",
+          "es": "cada uno de los periodos de veinticuatro horas",
+          "lemma": "día",
+          "pos": "sustantivo masculino plural"
+        },
+        "encontramos": {
+          "word": "encontramos",
+          "meaning": "我们找到，我们发现",
+          "en": "we found",
+          "es": "dar con alguien o algo que se busca",
+          "lemma": "encontrar",
+          "pos": "verbo presente o pretérito perfecto simple de indicativo primera persona del plural"
+        },
+        "entendía": {
+          "word": "entendía",
+          "meaning": "我（他/她）明白，理解",
+          "en": "I (he/she) understood",
+          "es": "comprender el sentido de algo",
+          "lemma": "entender",
+          "pos": "verbo pretérito imperfecto de indicativo primera o tercera persona del singular"
+        },
+        "envié": {
+          "word": "envié",
+          "meaning": "我发送，我寄",
+          "en": "I sent",
+          "es": "mandar algo a un lugar o a una persona",
+          "lemma": "enviar",
+          "pos": "verbo pretérito indefinido de indicativo primera persona del singular"
+        },
+        "español": {
+          "word": "español",
+          "meaning": "西班牙语，西班牙的",
+          "en": "Spanish",
+          "es": "lengua hablada en España y en gran parte de América",
+          "lemma": "español",
+          "pos": "sustantivo masculino singular"
+        },
+        "estaba": {
+          "word": "estaba",
+          "meaning": "我（他/她）当时处于（某种状态）",
+          "en": "I (he/she) was",
+          "es": "hallarse en determinado lugar o condición temporal",
+          "lemma": "estar",
+          "pos": "verbo pretérito imperfecto de indicativo primera o tercera persona del singular"
+        },
+        "explicarla": {
+          "word": "explicarla",
+          "meaning": "解释它（阴性）",
+          "en": "to explain it",
+          "es": "declarar o manifestar el sentido de algo a alguien",
+          "lemma": "explicar",
+          "pos": "verbo infinitivo con pronombre enclítico"
+        },
+        "expresión": {
+          "word": "expresión",
+          "meaning": "表达，词语",
+          "en": "expression",
+          "es": "palabra o locución con que se expresa algo",
+          "lemma": "expresión",
+          "pos": "sustantivo femenino singular"
+        },
+        "final": {
+          "word": "final",
+          "meaning": "最后，末尾",
+          "en": "end / final",
+          "es": "término o conclusión de algo",
+          "lemma": "final",
+          "pos": "sustantivo masculino singular"
+        },
+        "gustaría": {
+          "word": "gustaría",
+          "meaning": "（我/他）愿意，喜欢",
+          "en": "would like",
+          "es": "agradar, causar gusto o deseo",
+          "lemma": "gustar",
+          "pos": "verbo condicional simple primera o tercera persona del singular"
+        },
+        "hablamos": {
+          "word": "hablamos",
+          "meaning": "我们说话，我们交谈",
+          "en": "we spoke / we talk",
+          "es": "comunicarse mediante la palabra",
+          "lemma": "hablar",
+          "pos": "verbo presente o pretérito indefinido de indicativo primera persona del plural"
+        },
+        "hace": {
+          "word": "hace",
+          "meaning": "……前（表示时间段），做",
+          "en": "ago / makes / does",
+          "es": "indica un tiempo transcurrido desde que ocurrió algo",
+          "lemma": "hacer",
+          "pos": "verbo presente de indicativo tercera persona del singular"
+        },
+        "hora": {
+          "word": "hora",
+          "meaning": "小时，时间",
+          "en": "hour / time",
+          "es": "periodo de sesenta minutos",
+          "lemma": "hora",
+          "pos": "sustantivo femenino singular"
+        },
+        "idiomas": {
+          "word": "idiomas",
+          "meaning": "语言",
+          "en": "languages",
+          "es": "lenguas o sistemas de comunicación verbal",
+          "lemma": "idioma",
+          "pos": "sustantivo masculino plural"
+        },
+        "inglés": {
+          "word": "inglés",
+          "meaning": "英语，英国的",
+          "en": "English",
+          "es": "lengua hablada en Inglaterra y muchos otros países",
+          "lemma": "inglés",
+          "pos": "sustantivo masculino singular"
+        },
+        "inmediatamente": {
+          "word": "inmediatamente",
+          "meaning": "立即，马上",
+          "en": "immediately",
+          "es": "al instante, sin demora",
+          "lemma": "inmediatamente",
+          "pos": "adverbio de modo"
+        },
+        "intentábamos": {
+          "word": "intentábamos",
+          "meaning": "我们试图，我们尝试",
+          "en": "we tried",
+          "es": "procurar o pretender hacer algo",
+          "lemma": "intentar",
+          "pos": "verbo pretérito imperfecto de indicativo primera persona del plural"
+        },
+        "intercambio": {
+          "word": "intercambio",
+          "meaning": "交流，互换",
+          "en": "exchange",
+          "es": "acción y efecto de intercambiar o cambiar recíprocamente algo",
+          "lemma": "intercambio",
+          "pos": "sustantivo masculino singular"
+        },
+        "juego": {
+          "word": "juego",
+          "meaning": "游戏，比赛",
+          "en": "game",
+          "es": "actividad que se realiza con fines de recreación o diversión",
+          "lemma": "juego",
+          "pos": "sustantivo masculino singular"
+        },
+        "jueves": {
+          "word": "jueves",
+          "meaning": "星期四",
+          "en": "Thursday",
+          "es": "cuarto día de la semana laboral",
+          "lemma": "jueves",
+          "pos": "sustantivo masculino invariable"
+        },
+        "lenguas": {
+          "word": "lenguas",
+          "meaning": "语言，舌头",
+          "en": "languages",
+          "es": "sistemas de comunicación humana",
+          "lemma": "lengua",
+          "pos": "sustantivo femenino plural"
+        },
+        "les": {
+          "word": "les",
+          "meaning": "向他们，给他们",
+          "en": "to them",
+          "es": "pronombre personal que representa el objeto indirecto plural",
+          "lemma": "él/ella",
+          "pos": "pronombre personal átono de tercer persona plural"
+        },
+        "libre": {
+          "word": "libre",
+          "meaning": "有空的，自由的",
+          "en": "free",
+          "es": "que no está ocupado o que tiene tiempo disponible",
+          "lemma": "libre",
+          "pos": "adjetivo de una terminación singular"
+        },
+        "libres": {
+          "word": "libres",
+          "meaning": "有空的，自由的（复数）",
+          "en": "free (plural)",
+          "es": "plural de libre, sin ocupación o disponibles",
+          "lemma": "libre",
+          "pos": "adjetivo de una terminación plural"
+        },
+        "llevar": {
+          "word": "llevar",
+          "meaning": "带，携带",
+          "en": "to take / to carry",
+          "es": "conducir algo de un lugar a otro",
+          "lemma": "llevar",
+          "pos": "verbo infinitivo"
+        },
+        "martes": {
+          "word": "martes",
+          "meaning": "星期二",
+          "en": "Tuesday",
+          "es": "segundo día de la semana laboral",
+          "lemma": "martes",
+          "pos": "sustantivo masculino invariable"
+        },
+        "me": {
+          "word": "me",
+          "meaning": "我（宾格/与格）",
+          "en": "me / to me",
+          "es": "pronombre personal átono que designa a la persona que habla",
+          "lemma": "yo",
+          "pos": "pronombre personal átono de primera persona singular"
+        },
+        "media": {
+          "word": "media",
+          "meaning": "一半的，中等的",
+          "en": "half / middle",
+          "es": "que está en el centro o divide algo en dos partes iguales",
+          "lemma": "medio",
+          "pos": "adjetivo femenino singular"
+        },
+        "mejor": {
+          "word": "mejor",
+          "meaning": "更好的，更好地",
+          "en": "better",
+          "es": "que supera en cualidad a otra cosa, o de manera más excelente",
+          "lemma": "mejor",
+          "pos": "adjetivo o adverbio comparativo singular"
+        }
+      },
+      "dict": {
+        "y": "和",
+        "pero": "但是",
+        "después": "之后；然后",
+        "dos": "二；两个",
+        "de": "的；从；用于固定搭配",
+        "a": "向；到；在（时间）；引出补语",
+        "en": "在；用；处于",
+        "no": "不；没有；不是",
+        "el": "阳性单数定冠词",
+        "la": "阴性定冠词；她/它（直接宾语代词）",
+        "las": "阴性复数定冠词；她们/它们（直接宾语）",
+        "los": "阳性复数定冠词；他们/它们（直接宾语）",
+        "un": "一个；某个",
+        "una": "一个；某个（阴性）",
+        "actividad": "活动",
+        "al": "到……，向……（a + el）",
+        "alguien": "某人",
+        "antes": "之前，以前",
+        "así": "这样，因此",
+        "avisarnos": "通知我们",
+        "bien": "好，合适",
+        "cafetería": "咖啡馆",
+        "cambiamos": "我们交换，我们改变",
+        "compañera": "女同学，女伴",
+        "compañero": "男同学，男伴",
+        "compañeros": "同学们，同伴们",
+        "con": "和……，用……",
+        "contar": "依靠，数数，讲述",
+        "conversación": "对话，谈话",
+        "cuando": "当……时，如果",
+        "decidí": "我决定",
+        "demás": "其他人，其余的",
+        "durante": "在……期间",
+        "días": "天，日子",
+        "encontramos": "我们找到，我们发现",
+        "entendía": "我（他/她）明白，理解",
+        "envié": "我发送，我寄",
+        "español": "西班牙语，西班牙的",
+        "estaba": "我（他/她）当时处于（某种状态）",
+        "explicarla": "解释它（阴性）",
+        "expresión": "表达，词语",
+        "final": "最后，末尾",
+        "gustaría": "（我/他）愿意，喜欢",
+        "hablamos": "我们说话，我们交谈",
+        "hace": "……前（表示时间段），做",
+        "hora": "小时，时间",
+        "idiomas": "语言",
+        "inglés": "英语，英国的",
+        "inmediatamente": "立即，马上",
+        "intentábamos": "我们试图，我们尝试",
+        "intercambio": "交流，互换",
+        "juego": "游戏，比赛",
+        "jueves": "星期四",
+        "lenguas": "语言，舌头",
+        "les": "向他们，给他们",
+        "libre": "有空的，自由的",
+        "libres": "有空的，自由的（复数）",
+        "llevar": "带，携带",
+        "martes": "星期二",
+        "me": "我（宾格/与格）",
+        "media": "一半的，中等的",
+        "mejor": "更好的，更好地"
+      },
+      "library": "core",
+      "core_key": "A2:6",
+      "_rich_v32": true,
+      "id": "core-a2-07",
+      "source": {
+        "name": "原创固定课程 · CEFR/PCIC分级参考（非新闻）",
+        "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm",
+        "date": "2026-11-26"
+      },
+      "cover": "covers/general.svg",
+      "quality": {
+        "rubric": "CEFR/PCIC-inspired; ChatGPT-authored and self-edited; not independently certified",
+        "estimated_level": "A2",
+        "authored": true
+      },
+      "_reviewed": true,
+      "_source": {
+        "kind": "original",
+        "name": "原创教学",
+        "title": "Una tarde para practicar de verdad",
+        "course": {
+          "level": "A2",
+          "sequence": 6,
+          "unit": 3,
+          "cycle": 1,
+          "phase": "introduce",
+          "unit_title": "Plans and arrangements",
+          "grammar": "future plans, conditional polite formulas, pronouns",
+          "theme": "organising a language exchange",
+          "expressions": "me gustaría; quedar en; contar con; avisar",
+          "review_expressions": "antes; mientras; de repente; entonces",
+          "objective": "Introduce target expressions naturally"
+        }
+      },
+      "audio": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
       "level": "B1",
       "genre": "account",
       "title": "课程 B1-01：搬到新城市后如何找到归属感",
@@ -17916,92 +18599,92 @@
     },
     {
       "level": "A2",
-      "genre": "account",
-      "title": "课程 A2-07：怎样组织一次语言交换",
-      "esTitle": "Una tarde para practicar de verdad",
+      "genre": "email",
+      "title": "课程 A2-08：邮件请求更改预订",
+      "esTitle": "Un cambio en la reserva",
       "pairs": [
         [
-          "Hace unas semanas decidí organizar un pequeño intercambio de idiomas con varios compañeros de la universidad, porque todos queríamos practicar más.",
-          "几周前，我决定和几位大学同学组织一次小型语言交换，因为大家都想多练习。"
+          "Buenos días. Me pongo en contacto con ustedes por una reserva para cuatro personas que hice la semana pasada para el próximo sábado.",
+          "早上好。我联系您是因为上周预订了下周六四个人的位置。"
         ],
         [
-          "Primero les pregunté qué días tenían libres y qué lenguas podían ofrecer a los demás.",
-          "首先我问他们哪些天有空，以及可以帮助其他人练习什么语言。"
+          "En principio íbamos a llegar a las ocho, pero dos de mis amigos tienen que trabajar hasta más tarde.",
+          "原本我们打算八点到，但有两个朋友必须工作到更晚。"
         ],
         [
-          "Una compañera podía venir los martes, mientras que otro compañero solo estaba libre los jueves después de trabajar.",
-          "一位女同学周二可以来，另一位男同学只有周四下班后有空。"
+          "Por eso quería preguntar si sería posible cambiar la reserva a las nueve y mantener la misma mesa.",
+          "因此，我想问能否将预订改到九点，并保留同一张桌子。"
         ],
         [
-          "Al final encontramos una hora que nos venía bien a todos: el jueves a las siete.",
-          "最后我们找到了一个大家都方便的时间：周四七点。"
+          "Si no tienen sitio a esa hora, también podríamos ir el domingo a mediodía, aunque preferimos el sábado.",
+          "如果那个时间没有位置，我们也可以周日中午去，不过更喜欢周六。"
         ],
         [
-          "Quedamos en una cafetería tranquila, pero antes les envié un mensaje con tres temas sencillos para preparar la conversación.",
-          "我们约在一家安静的咖啡馆，不过之前我发了消息，提供三个简单话题让大家准备。"
+          "Además, una de las personas no toma leche y necesita saber si hay platos sin productos lácteos.",
+          "另外，其中一位不喝牛奶，需要知道是否有不含乳制品的菜。"
         ],
         [
-          "Durante la primera media hora hablamos en español y después cambiamos al inglés y así todos tenían tiempo para participar.",
-          "前半小时我们用西语交流，然后换成英语，这样大家都有时间参与。"
+          "He mirado la carta en su página web, pero no encuentro información sobre los ingredientes de algunos platos.",
+          "我看了您网站上的菜单，但没找到一些菜的配料信息。"
         ],
         [
-          "Cuando alguien no entendía una expresión, intentábamos explicarla con otras palabras en vez de traducirla inmediatamente.",
-          "有人不懂一个表达时，我们试着用其他词解释，而不是马上翻译。"
+          "No hace falta preparar nada especial por ahora. Solo queremos conocer las opciones antes de confirmar la reserva.",
+          "目前不需要特别准备任何东西。我们只想在确认预订前了解有哪些选择。"
         ],
         [
-          "La próxima semana me gustaría llevar un juego de preguntas y contar con dos participantes más.",
-          "下周我想带一个问答游戏，再邀请两位参加者。"
+          "¿Pueden confirmarme el nuevo horario por correo electrónico? Así puedo avisar a mis amigos.",
+          "可以通过电子邮件确认新时间吗？这样我就能通知朋友们。"
         ],
         [
-          "Si alguien no puede venir, tiene que avisarnos con tiempo así podemos organizar mejor la actividad.",
-          "如果有人来不了，需要提前通知我们，好让我们更好地组织活动。"
+          "Muchas gracias por su atención. Quedo pendiente de su respuesta. Un saludo, Ana.",
+          "非常感谢您的关注。我等待您的回复。祝好，安娜。"
         ]
       ],
-      "grammar": "目标：协调时间、安排活动及表达计划。① me gustaría + 原形 表示礼貌愿望；quedamos en… 表示约定地点。② pronombres les、nos 表示间接对象。语块：venir bien 方便；contar con 有……参与；avisar con tiempo 提前通知；en vez de 代替。así 引出结果。迁移：Me gustaría quedar el miércoles. Si no puedes, avísame con tiempo.",
+      "grammar": "目标：礼貌更改预约并提出实际需求。① quería preguntar / sería posible / podríamos 是弱化请求的常用表达。② 如果没有位置：Si no tienen sitio…；条件与备选方案。语块：ponerse en contacto con 联系；en principio 原本；mantener la reserva 保留预订；quedar pendiente 等待消息。¿Pueden confirmarme…? 是正式邮件中的礼貌请求。迁移：¿Sería posible cambiar la reserva al viernes? 使用正式语体。",
       "questions": [
         {
-          "q": "¿Qué horario encontraron al final?",
+          "q": "¿Por qué quiere cambiar la hora de la reserva?",
           "options": [
-            "El jueves a las siete.",
-            "El martes por la mañana.",
-            "El sábado a las dos."
-          ],
-          "answer": 0,
-          "evidence": "el jueves a las siete"
-        },
-        {
-          "q": "¿Cómo ayudaban a quien no entendía una expresión?",
-          "options": [
-            "Terminaban la conversación.",
-            "La explicaban con otras palabras.",
-            "Le enviaban una traducción inmediatamente."
-          ],
-          "answer": 1,
-          "evidence": "intentábamos explicarla con otras palabras"
-        },
-        {
-          "q": "¿Qué quiere llevar la próxima semana?",
-          "options": [
-            "Un examen oficial.",
-            "Una lista de cafeterías.",
-            "Un juego de preguntas."
+            "Porque el restaurante está lejos.",
+            "Porque el sábado no puede ir nadie.",
+            "Porque dos amigos trabajan hasta más tarde."
           ],
           "answer": 2,
-          "evidence": "me gustaría llevar un juego de preguntas"
+          "evidence": "dos de mis amigos tienen que trabajar hasta más tarde"
+        },
+        {
+          "q": "¿Qué alternativa propone?",
+          "options": [
+            "Ir el domingo a mediodía.",
+            "Ir el lunes por la noche.",
+            "Reservar una mesa para dos."
+          ],
+          "answer": 0,
+          "evidence": "también podríamos ir el domingo a mediodía"
+        },
+        {
+          "q": "¿Qué información necesita sobre algunos platos?",
+          "options": [
+            "El precio del café.",
+            "Sus ingredientes y si hay opciones sin lácteos.",
+            "El número de empleados."
+          ],
+          "answer": 1,
+          "evidence": "necesita saber si hay platos sin productos lácteos"
         }
       ],
       "course": {
         "level": "A2",
-        "sequence": 6,
+        "sequence": 7,
         "unit": 3,
         "cycle": 1,
-        "phase": "introduce",
+        "phase": "transfer",
         "unit_title": "Plans and arrangements",
         "grammar": "future plans, conditional polite formulas, pronouns",
-        "theme": "organising a language exchange",
+        "theme": "writing an email to change a reservation",
         "expressions": "me gustaría; quedar en; contar con; avisar",
         "review_expressions": "antes; mientras; de repente; entonces",
-        "objective": "Introduce target expressions naturally"
+        "objective": "Reuse earlier targets in a different situation"
       },
       "lexicon": {
         "y": {
@@ -18018,12 +18701,19 @@
           "en": "but",
           "es": "Introduce una idea que contrasta con la anterior."
         },
-        "después": {
-          "lemma": "después",
-          "pos": "adverbio",
-          "meaning": "之后；然后",
-          "en": "afterwards; later",
-          "es": "En un momento posterior."
+        "sin": {
+          "lemma": "sin",
+          "pos": "preposición",
+          "meaning": "没有；不……",
+          "en": "without",
+          "es": "Indica ausencia de algo o de una acción."
+        },
+        "hasta": {
+          "lemma": "hasta",
+          "pos": "preposición",
+          "meaning": "直到；到",
+          "en": "until; to",
+          "es": "Indica un límite espacial o temporal."
         },
         "dos": {
           "lemma": "dos",
@@ -18031,6 +18721,13 @@
           "meaning": "二；两个",
           "en": "two",
           "es": "Número que sigue al uno."
+        },
+        "ocho": {
+          "lemma": "ocho",
+          "pos": "numeral cardinal",
+          "meaning": "八",
+          "en": "eight",
+          "es": "Número que sigue al siete."
         },
         "de": {
           "lemma": "de",
@@ -18106,8 +18803,10 @@
       "dict": {
         "y": "和",
         "pero": "但是",
-        "después": "之后；然后",
+        "sin": "没有；不……",
+        "hasta": "直到；到",
         "dos": "二；两个",
+        "ocho": "八",
         "de": "的；从；用于固定搭配",
         "a": "向；到；在（时间）；引出补语",
         "en": "在；用；处于",
@@ -18120,9 +18819,9 @@
         "una": "一个；某个（阴性）"
       },
       "library": "core",
-      "core_key": "A2:6",
+      "core_key": "A2:7",
       "_rich_v32": true,
-      "id": "core-a2-07",
+      "id": "core-a2-08",
       "source": {
         "name": "原创固定课程 · CEFR/PCIC分级参考（非新闻）",
         "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm",
@@ -18138,19 +18837,19 @@
       "_source": {
         "kind": "original",
         "name": "原创教学",
-        "title": "Una tarde para practicar de verdad",
+        "title": "Un cambio en la reserva",
         "course": {
           "level": "A2",
-          "sequence": 6,
+          "sequence": 7,
           "unit": 3,
           "cycle": 1,
-          "phase": "introduce",
+          "phase": "transfer",
           "unit_title": "Plans and arrangements",
           "grammar": "future plans, conditional polite formulas, pronouns",
-          "theme": "organising a language exchange",
+          "theme": "writing an email to change a reservation",
           "expressions": "me gustaría; quedar en; contar con; avisar",
           "review_expressions": "antes; mientras; de repente; entonces",
-          "objective": "Introduce target expressions naturally"
+          "objective": "Reuse earlier targets in a different situation"
         }
       },
       "audio": [
@@ -18953,273 +19652,6 @@
         "",
         "",
         "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
-      "level": "A2",
-      "genre": "email",
-      "title": "课程 A2-08：邮件请求更改预订",
-      "esTitle": "Un cambio en la reserva",
-      "pairs": [
-        [
-          "Buenos días. Me pongo en contacto con ustedes por una reserva para cuatro personas que hice la semana pasada para el próximo sábado.",
-          "早上好。我联系您是因为上周预订了下周六四个人的位置。"
-        ],
-        [
-          "En principio íbamos a llegar a las ocho, pero dos de mis amigos tienen que trabajar hasta más tarde.",
-          "原本我们打算八点到，但有两个朋友必须工作到更晚。"
-        ],
-        [
-          "Por eso quería preguntar si sería posible cambiar la reserva a las nueve y mantener la misma mesa.",
-          "因此，我想问能否将预订改到九点，并保留同一张桌子。"
-        ],
-        [
-          "Si no tienen sitio a esa hora, también podríamos ir el domingo a mediodía, aunque preferimos el sábado.",
-          "如果那个时间没有位置，我们也可以周日中午去，不过更喜欢周六。"
-        ],
-        [
-          "Además, una de las personas no toma leche y necesita saber si hay platos sin productos lácteos.",
-          "另外，其中一位不喝牛奶，需要知道是否有不含乳制品的菜。"
-        ],
-        [
-          "He mirado la carta en su página web, pero no encuentro información sobre los ingredientes de algunos platos.",
-          "我看了您网站上的菜单，但没找到一些菜的配料信息。"
-        ],
-        [
-          "No hace falta preparar nada especial por ahora. Solo queremos conocer las opciones antes de confirmar la reserva.",
-          "目前不需要特别准备任何东西。我们只想在确认预订前了解有哪些选择。"
-        ],
-        [
-          "¿Pueden confirmarme el nuevo horario por correo electrónico? Así puedo avisar a mis amigos.",
-          "可以通过电子邮件确认新时间吗？这样我就能通知朋友们。"
-        ],
-        [
-          "Muchas gracias por su atención. Quedo pendiente de su respuesta. Un saludo, Ana.",
-          "非常感谢您的关注。我等待您的回复。祝好，安娜。"
-        ]
-      ],
-      "grammar": "目标：礼貌更改预约并提出实际需求。① quería preguntar / sería posible / podríamos 是弱化请求的常用表达。② 如果没有位置：Si no tienen sitio…；条件与备选方案。语块：ponerse en contacto con 联系；en principio 原本；mantener la reserva 保留预订；quedar pendiente 等待消息。¿Pueden confirmarme…? 是正式邮件中的礼貌请求。迁移：¿Sería posible cambiar la reserva al viernes? 使用正式语体。",
-      "questions": [
-        {
-          "q": "¿Por qué quiere cambiar la hora de la reserva?",
-          "options": [
-            "Porque el restaurante está lejos.",
-            "Porque el sábado no puede ir nadie.",
-            "Porque dos amigos trabajan hasta más tarde."
-          ],
-          "answer": 2,
-          "evidence": "dos de mis amigos tienen que trabajar hasta más tarde"
-        },
-        {
-          "q": "¿Qué alternativa propone?",
-          "options": [
-            "Ir el domingo a mediodía.",
-            "Ir el lunes por la noche.",
-            "Reservar una mesa para dos."
-          ],
-          "answer": 0,
-          "evidence": "también podríamos ir el domingo a mediodía"
-        },
-        {
-          "q": "¿Qué información necesita sobre algunos platos?",
-          "options": [
-            "El precio del café.",
-            "Sus ingredientes y si hay opciones sin lácteos.",
-            "El número de empleados."
-          ],
-          "answer": 1,
-          "evidence": "necesita saber si hay platos sin productos lácteos"
-        }
-      ],
-      "course": {
-        "level": "A2",
-        "sequence": 7,
-        "unit": 3,
-        "cycle": 1,
-        "phase": "transfer",
-        "unit_title": "Plans and arrangements",
-        "grammar": "future plans, conditional polite formulas, pronouns",
-        "theme": "writing an email to change a reservation",
-        "expressions": "me gustaría; quedar en; contar con; avisar",
-        "review_expressions": "antes; mientras; de repente; entonces",
-        "objective": "Reuse earlier targets in a different situation"
-      },
-      "lexicon": {
-        "y": {
-          "meaning": "和",
-          "en": "and",
-          "es": "Une palabras o ideas.",
-          "lemma": "y",
-          "pos": "conjunción"
-        },
-        "pero": {
-          "lemma": "pero",
-          "pos": "conjunción",
-          "meaning": "但是",
-          "en": "but",
-          "es": "Introduce una idea que contrasta con la anterior."
-        },
-        "sin": {
-          "lemma": "sin",
-          "pos": "preposición",
-          "meaning": "没有；不……",
-          "en": "without",
-          "es": "Indica ausencia de algo o de una acción."
-        },
-        "hasta": {
-          "lemma": "hasta",
-          "pos": "preposición",
-          "meaning": "直到；到",
-          "en": "until; to",
-          "es": "Indica un límite espacial o temporal."
-        },
-        "dos": {
-          "lemma": "dos",
-          "pos": "numeral cardinal",
-          "meaning": "二；两个",
-          "en": "two",
-          "es": "Número que sigue al uno."
-        },
-        "ocho": {
-          "lemma": "ocho",
-          "pos": "numeral cardinal",
-          "meaning": "八",
-          "en": "eight",
-          "es": "Número que sigue al siete."
-        },
-        "de": {
-          "lemma": "de",
-          "pos": "preposición",
-          "meaning": "的；从；用于固定搭配",
-          "en": "of; from; in fixed expressions",
-          "es": "Relaciona elementos, indica origen, pertenencia u otras relaciones."
-        },
-        "a": {
-          "lemma": "a",
-          "pos": "preposición",
-          "meaning": "向；到；在（时间）；引出补语",
-          "en": "to; at; marks certain complements",
-          "es": "Indica destino, hora o introduce determinados complementos."
-        },
-        "en": {
-          "lemma": "en",
-          "pos": "preposición",
-          "meaning": "在；用；处于",
-          "en": "in; on; at; by",
-          "es": "Indica lugar, situación, medio u otras relaciones."
-        },
-        "no": {
-          "lemma": "no",
-          "pos": "adverbio de negación",
-          "meaning": "不；没有；不是",
-          "en": "no; not",
-          "es": "Niega una afirmación, acción o idea."
-        },
-        "el": {
-          "lemma": "el",
-          "pos": "artículo determinado masculino singular",
-          "meaning": "阳性单数定冠词",
-          "en": "the",
-          "es": "Determina un nombre masculino singular."
-        },
-        "la": {
-          "lemma": "el / la",
-          "pos": "artículo determinado o pronombre átono femenino",
-          "meaning": "阴性定冠词；她/它（直接宾语代词）",
-          "en": "the; her; it",
-          "es": "Determina un nombre femenino o sustituye un complemento directo femenino."
-        },
-        "las": {
-          "lemma": "el / la",
-          "pos": "artículo determinado o pronombre átono femenino plural",
-          "meaning": "阴性复数定冠词；她们/它们（直接宾语）",
-          "en": "the; them",
-          "es": "Determina nombres femeninos plurales o sustituye un complemento directo femenino plural."
-        },
-        "los": {
-          "lemma": "el",
-          "pos": "artículo determinado o pronombre átono masculino plural",
-          "meaning": "阳性复数定冠词；他们/它们（直接宾语）",
-          "en": "the; them",
-          "es": "Determina nombres masculinos plurales o sustituye un complemento directo masculino plural."
-        },
-        "un": {
-          "lemma": "uno",
-          "pos": "artículo indeterminado masculino singular",
-          "meaning": "一个；某个",
-          "en": "a; one",
-          "es": "Introduce un nombre masculino singular no identificado o indica una unidad."
-        },
-        "una": {
-          "lemma": "uno",
-          "pos": "artículo indeterminado femenino singular",
-          "meaning": "一个；某个（阴性）",
-          "en": "a; one",
-          "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
-        }
-      },
-      "dict": {
-        "y": "和",
-        "pero": "但是",
-        "sin": "没有；不……",
-        "hasta": "直到；到",
-        "dos": "二；两个",
-        "ocho": "八",
-        "de": "的；从；用于固定搭配",
-        "a": "向；到；在（时间）；引出补语",
-        "en": "在；用；处于",
-        "no": "不；没有；不是",
-        "el": "阳性单数定冠词",
-        "la": "阴性定冠词；她/它（直接宾语代词）",
-        "las": "阴性复数定冠词；她们/它们（直接宾语）",
-        "los": "阳性复数定冠词；他们/它们（直接宾语）",
-        "un": "一个；某个",
-        "una": "一个；某个（阴性）"
-      },
-      "library": "core",
-      "core_key": "A2:7",
-      "_rich_v32": true,
-      "id": "core-a2-08",
-      "source": {
-        "name": "原创固定课程 · CEFR/PCIC分级参考（非新闻）",
-        "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm",
-        "date": "2026-11-26"
-      },
-      "cover": "covers/general.svg",
-      "quality": {
-        "rubric": "CEFR/PCIC-inspired; ChatGPT-authored and self-edited; not independently certified",
-        "estimated_level": "A2",
-        "authored": true
-      },
-      "_reviewed": true,
-      "_source": {
-        "kind": "original",
-        "name": "原创教学",
-        "title": "Un cambio en la reserva",
-        "course": {
-          "level": "A2",
-          "sequence": 7,
-          "unit": 3,
-          "cycle": 1,
-          "phase": "transfer",
-          "unit_title": "Plans and arrangements",
-          "grammar": "future plans, conditional polite formulas, pronouns",
-          "theme": "writing an email to change a reservation",
-          "expressions": "me gustaría; quedar en; contar con; avisar",
-          "review_expressions": "antes; mientras; de repente; entonces",
-          "objective": "Reuse earlier targets in a different situation"
-        }
-      },
-      "audio": [
         "",
         "",
         "",
@@ -20270,9 +20702,10 @@
   },
   "core_rotation_v34": 4,
   "teaching_api": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "calls": 2,
-    "core": 2
+    "core": 1,
+    "news": 1
   },
   "course_status_v34": {
     "authored_total": 30,
@@ -20290,24 +20723,22 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-07T02:03:51.378252+00:00",
-    "new_published": 1,
-    "new_ids": [
-      "core-a2-06"
-    ],
+    "run_at": "2026-12-08T00:03:02.968649+00:00",
+    "new_published": 0,
+    "new_ids": [],
     "pending": 12,
     "api_remaining": 3,
-    "api_error": "",
-    "next_retry_utc": null
+    "api_error": "ReadTimeout",
+    "next_retry_utc": "2026-12-08T00:33:02.781298+00:00"
   },
   "api_health_v41": {
-    "last_model": "gemini-3.5-flash-lite",
-    "last_scope": "core",
-    "last_attempt": "2026-12-07T02:03:39.688576+00:00",
-    "consecutive_failures": 0,
-    "retry_after": 0,
-    "last_error": "",
-    "last_http": 200,
-    "last_success": "2026-12-07T02:03:45.191473+00:00"
+    "last_model": "gemini-3.8-flash",
+    "last_scope": "news",
+    "last_attempt": "2026-12-08T00:00:32.708551+00:00",
+    "consecutive_failures": 1,
+    "retry_after": 1796689982.781298,
+    "last_error": "ReadTimeout",
+    "last_http": null,
+    "last_success": "2026-12-08T00:00:25.795651+00:00"
   }
 }
