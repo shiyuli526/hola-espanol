@@ -20703,9 +20703,9 @@
   "core_rotation_v34": 4,
   "teaching_api": {
     "date": "2026-12-08",
-    "calls": 3,
+    "calls": 4,
     "core": 2,
-    "news": 1
+    "news": 2
   },
   "course_status_v34": {
     "authored_total": 30,
@@ -20723,22 +20723,22 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-08T04:28:29.672181+00:00",
+    "run_at": "2026-12-08T06:56:04.176322+00:00",
     "new_published": 0,
     "new_ids": [],
     "pending": 12,
-    "api_remaining": 2,
-    "api_error": "HTTP 503",
-    "next_retry_utc": "2026-12-08T05:28:29.569050+00:00"
+    "api_remaining": 1,
+    "api_error": "ReadTimeout",
+    "next_retry_utc": "2026-12-08T08:56:03.998167+00:00"
   },
   "api_health_v41": {
     "last_model": "gemini-3.8-flash",
-    "last_scope": "core",
-    "last_attempt": "2026-12-08T04:28:29.239022+00:00",
-    "consecutive_failures": 2,
-    "retry_after": 1796707709.56905,
-    "last_error": "HTTP 503",
-    "last_http": 503,
+    "last_scope": "news",
+    "last_attempt": "2026-12-08T06:53:33.823636+00:00",
+    "consecutive_failures": 3,
+    "retry_after": 1796720163.998167,
+    "last_error": "ReadTimeout",
+    "last_http": null,
     "last_success": "2026-12-08T00:00:25.795651+00:00"
   }
 }
