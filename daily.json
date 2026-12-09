@@ -17270,6 +17270,390 @@
           "es": "que supera en cualidad a otra cosa, o de manera más excelente",
           "lemma": "mejor",
           "pos": "adjetivo o adverbio comparativo singular"
+        },
+        "mensaje": {
+          "word": "mensaje",
+          "meaning": "消息",
+          "en": "message",
+          "es": "recado o comunicacion que se envia a alguien",
+          "lemma": "mensaje",
+          "pos": "sustantivo masculino singular"
+        },
+        "mientras": {
+          "word": "mientras",
+          "meaning": "同时；而",
+          "en": "while",
+          "es": "al mismo tiempo que o en tanto que",
+          "lemma": "mientras",
+          "pos": "conjuncion"
+        },
+        "más": {
+          "word": "más",
+          "meaning": "更；多",
+          "en": "more",
+          "es": "en mayor cantidad o grado",
+          "lemma": "más",
+          "pos": "adverbio"
+        },
+        "nos": {
+          "word": "nos",
+          "meaning": "我们（宾格/与格）",
+          "en": "us",
+          "es": "pronombre personal de primera persona plural",
+          "lemma": "nos",
+          "pos": "pronombre personal"
+        },
+        "ofrecer": {
+          "word": "ofrecer",
+          "meaning": "提供",
+          "en": "to offer",
+          "es": "proponer o dar algo a alguien",
+          "lemma": "ofrecer",
+          "pos": "verbo infinitivo"
+        },
+        "organizar": {
+          "word": "organizar",
+          "meaning": "组织",
+          "en": "to organize",
+          "es": ":coordinar elementos para una finalidad",
+          "lemma": "organizar",
+          "pos": "verbo infinitivo"
+        },
+        "otras": {
+          "word": "otras",
+          "meaning": "其他（阴性复数）",
+          "en": "other",
+          "es": "feminino plural de otro indicando cosa distinta",
+          "lemma": "otro",
+          "pos": "adjetivo femenino plural"
+        },
+        "otro": {
+          "word": "otro",
+          "meaning": "其他（阳性单数）",
+          "en": "other",
+          "es": "masculino singular que denota algo diferente",
+          "lemma": "otro",
+          "pos": "adjetivo masculino singular"
+        },
+        "palabras": {
+          "word": "palabras",
+          "meaning": "话；词",
+          "en": "words",
+          "es": "unidades de lenguaje articulado plurales",
+          "lemma": "palabra",
+          "pos": "sustantivo femenino plural"
+        },
+        "para": {
+          "word": "para",
+          "meaning": "为了；对于",
+          "en": "for",
+          "es": "preposicion que indica finalidad o destino",
+          "lemma": "para",
+          "pos": "preposicion"
+        },
+        "participantes": {
+          "word": "participantes",
+          "meaning": "参加者",
+          "en": "participants",
+          "es": "personas que toman parte en algo",
+          "lemma": "participante",
+          "pos": "sustantivo comun plural"
+        },
+        "participar": {
+          "word": "participar",
+          "meaning": "参与",
+          "en": "to participate",
+          "es": "tomar parte en un suceso o actividad",
+          "lemma": "participar",
+          "pos": "verbo infinitivo"
+        },
+        "pequeño": {
+          "word": "pequeño",
+          "meaning": "小的",
+          "en": "small",
+          "es": "de tamaño reducido",
+          "lemma": "pequeño",
+          "pos": "adjetivo masculino singular"
+        },
+        "podemos": {
+          "word": "podemos",
+          "meaning": "我们可以",
+          "en": "we can",
+          "es": "primera persona plural del presente de indicativo de poder",
+          "lemma": "poder",
+          "pos": "verbo presente indicativo primera persona plural"
+        },
+        "podía": {
+          "word": "podía",
+          "meaning": "能够（过去未完成时）",
+          "en": "could / was able to",
+          "es": "primera o tercera persona singular del pretérito imperfecto de poder",
+          "lemma": "poder",
+          "pos": "verbo pretérito imperfecto primera y tercera persona singular"
+        },
+        "podían": {
+          "word": "podían",
+          "meaning": "能够（第三人称复数过去未完成时）",
+          "en": "could / were able to",
+          "es": "tercera persona plural del pretérito imperfecto de poder",
+          "lemma": "poder",
+          "pos": "verbo pretérito imperfecto tercera persona plural"
+        },
+        "porque": {
+          "word": "porque",
+          "meaning": "因为",
+          "en": "because",
+          "es": "conjunción causal que introduce justificación",
+          "lemma": "porque",
+          "pos": "conjuncion"
+        },
+        "practicar": {
+          "word": "practicar",
+          "meaning": "练习",
+          "en": "to practice",
+          "es": "ejercitar una actividad para mejorar",
+          "lemma": "practicar",
+          "pos": "verbo infinitivo"
+        },
+        "preguntas": {
+          "word": "preguntas",
+          "meaning": "问题",
+          "en": "questions",
+          "es": "oraciones interrogativas para obtener informacion",
+          "lemma": "pregunta",
+          "pos": "sustantivo femenino plural"
+        },
+        "pregunté": {
+          "word": "pregunté",
+          "meaning": "我问了",
+          "en": "I asked",
+          "es": "primera persona singular del pretérito indefinido de preguntar",
+          "lemma": "preguntar",
+          "pos": "verbo pretérito indefinido primera persona singular"
+        },
+        "preparar": {
+          "word": "preparar",
+          "meaning": "准备",
+          "en": "to prepare",
+          "es": "disponer algo con anticipacion para un fin",
+          "lemma": "preparar",
+          "pos": "verbo infinitivo"
+        },
+        "primera": {
+          "word": "primera",
+          "meaning": "第一（阴性）",
+          "en": "first",
+          "es": "femenino singular que precede a otras en orden",
+          "lemma": "primero",
+          "pos": "adjetivo femenino singular"
+        },
+        "primero": {
+          "word": "primero",
+          "meaning": "首先；第一",
+          "en": "first",
+          "es": "en el primer lugar o antes de nada",
+          "lemma": "primero",
+          "pos": "adverbio"
+        },
+        "próxima": {
+          "word": "próxima",
+          "meaning": "接下来的；下个（阴性）",
+          "en": "next",
+          "es": "femenino singular cercano en el tiempo futuro",
+          "lemma": "próximo",
+          "pos": "adjetivo femenino singular"
+        },
+        "puede": {
+          "word": "puede",
+          "meaning": "能够",
+          "en": "can",
+          "es": "tercera persona singular del presente de indicativo de poder",
+          "lemma": "poder",
+          "pos": "verbo presente indicativo tercera persona singular"
+        },
+        "que": {
+          "word": "que",
+          "meaning": "连接词/代词：……的，那个",
+          "en": "that / which / who",
+          "es": "conjunción o pronombre relativo frecuente",
+          "lemma": "que",
+          "pos": "conjunción"
+        },
+        "quedamos": {
+          "word": "quedamos",
+          "meaning": "我们约好；我们留下",
+          "en": "we agreed / we stayed",
+          "es": "primera persona plural del presente o pretérito perfecto simple de quedar",
+          "lemma": "quedar",
+          "pos": "verbo presente o pretérito perfecto simple primera persona plural"
+        },
+        "queríamos": {
+          "word": "queríamos",
+          "meaning": "我们想要（过去未完成时）",
+          "en": "we wanted",
+          "es": "primera persona plural del pretérito imperfecto de querer",
+          "lemma": "querer",
+          "pos": "verbo pretérito imperfecto primera persona plural"
+        },
+        "qué": {
+          "word": "qué",
+          "meaning": "什么（疑问）",
+          "en": "what",
+          "es": "pronombre o adjetivo interrogativo",
+          "lemma": "qué",
+          "pos": "pronombre interrogativo"
+        },
+        "semana": {
+          "word": "semana",
+          "meaning": "星期；周",
+          "en": "week",
+          "es": "periodo de siete dias consecutivos",
+          "lemma": "semana",
+          "pos": "sustantivo femenino singular"
+        },
+        "semanas": {
+          "word": "semanas",
+          "meaning": "周（复数）",
+          "en": "weeks",
+          "es": "periodos de siete dias plurales",
+          "lemma": "semana",
+          "pos": "sustantivo femenino plural"
+        },
+        "sencillos": {
+          "word": "sencillos",
+          "meaning": "简单的",
+          "en": "simple",
+          "es": "fáciles de comprender o hacer, masculino plural",
+          "lemma": "sencillo",
+          "pos": "adjetivo masculino plural"
+        },
+        "si": {
+          "word": "si",
+          "meaning": "如果",
+          "en": "if",
+          "es": "conjunción condicional",
+          "lemma": "si",
+          "pos": "conjuncion"
+        },
+        "siete": {
+          "word": "siete",
+          "meaning": "七",
+          "en": "seven",
+          "es": "numero cardinal que equivale a 7",
+          "lemma": "siete",
+          "pos": "adjetivo numeral"
+        },
+        "solo": {
+          "word": "solo",
+          "meaning": "仅仅；独自",
+          "en": "only / alone",
+          "es": "solamente o sin compañia",
+          "lemma": "solo",
+          "pos": "adverbio"
+        },
+        "temas": {
+          "word": "temas",
+          "meaning": "主题",
+          "en": "topics / themes",
+          "es": "asuntos o materias sobre las que se habla",
+          "lemma": "tema",
+          "pos": "sustantivo masculino plural"
+        },
+        "tenían": {
+          "word": "tenían",
+          "meaning": "他们有（过去未完成时）",
+          "en": "they had",
+          "es": "tercera persona plural del pretérito imperfecto de tener",
+          "lemma": "tener",
+          "pos": "verbo pretérito imperfecto tercera persona plural"
+        },
+        "tiempo": {
+          "word": "tiempo",
+          "meaning": "时间",
+          "en": "time",
+          "es": "duracion de las cosas o periodo",
+          "lemma": "tiempo",
+          "pos": "sustantivo masculino singular"
+        },
+        "tiene": {
+          "word": "tiene",
+          "meaning": "有",
+          "en": "has",
+          "es": "tercera persona singular del presente de indicativo de tener",
+          "lemma": "tener",
+          "pos": "verbo presente indicativo tercera persona singular"
+        },
+        "todos": {
+          "word": "todos",
+          "meaning": "所有人；全部",
+          "en": "all / everyone",
+          "es": "la totalidad de las personas o cosas masculinas",
+          "lemma": "todo",
+          "pos": "pronómbre indefinido masculino plural"
+        },
+        "trabajar": {
+          "word": "trabajar",
+          "meaning": "工作",
+          "en": "to work",
+          "es": "ejercer una actividad laboral",
+          "lemma": "trabajar",
+          "pos": "verbo infinitivo"
+        },
+        "traducirla": {
+          "word": "traducirla",
+          "meaning": "把它翻译（动词+代词）",
+          "en": "to translate it",
+          "es": "infinitivo de traducir con el pronombre lo o la añadido",
+          "lemma": "traducir",
+          "pos": "verbo infinitivo con pronombre enclítico"
+        },
+        "tranquila": {
+          "word": "tranquila",
+          "meaning": "安静的（阴性）",
+          "en": "quiet / calm",
+          "es": "femenino singular libre de agitacion o ruido",
+          "lemma": "tranquilo",
+          "pos": "adjetivo femenino singular"
+        },
+        "tres": {
+          "word": "tres",
+          "meaning": "三",
+          "en": "three",
+          "es": "numero cardinal que equivale a 3",
+          "lemma": "tres",
+          "pos": "adjetivo numeral"
+        },
+        "unas": {
+          "word": "unas",
+          "meaning": "一些（阴性复数冠词）",
+          "en": "some",
+          "es": "artículo indefinido femenino plural",
+          "lemma": "uno",
+          "pos": "artículo indefinido femenino plural"
+        },
+        "universidad": {
+          "word": "universidad",
+          "meaning": "大学",
+          "en": "university",
+          "es": "institucion de ensenanza superior",
+          "lemma": "universidad",
+          "pos": "sustantivo femenino singular"
+        },
+        "varios": {
+          "word": "varios",
+          "meaning": "几个；数个",
+          "en": "several",
+          "es": "masculino plural que denota cantidad indefinida",
+          "lemma": "vario",
+          "pos": "adjetivo indefinido masculino plural"
+        },
+        "venir": {
+          "word": "venir",
+          "meaning": "来",
+          "en": "to come",
+          "es": "moverse hacia el lugar donde esta el hablante",
+          "lemma": "venir",
+          "pos": "verbo infinitivo"
         }
       },
       "dict": {
@@ -17334,7 +17718,55 @@
         "martes": "星期二",
         "me": "我（宾格/与格）",
         "media": "一半的，中等的",
-        "mejor": "更好的，更好地"
+        "mejor": "更好的，更好地",
+        "mensaje": "消息",
+        "mientras": "同时；而",
+        "más": "更；多",
+        "nos": "我们（宾格/与格）",
+        "ofrecer": "提供",
+        "organizar": "组织",
+        "otras": "其他（阴性复数）",
+        "otro": "其他（阳性单数）",
+        "palabras": "话；词",
+        "para": "为了；对于",
+        "participantes": "参加者",
+        "participar": "参与",
+        "pequeño": "小的",
+        "podemos": "我们可以",
+        "podía": "能够（过去未完成时）",
+        "podían": "能够（第三人称复数过去未完成时）",
+        "porque": "因为",
+        "practicar": "练习",
+        "preguntas": "问题",
+        "pregunté": "我问了",
+        "preparar": "准备",
+        "primera": "第一（阴性）",
+        "primero": "首先；第一",
+        "próxima": "接下来的；下个（阴性）",
+        "puede": "能够",
+        "que": "连接词/代词：……的，那个",
+        "quedamos": "我们约好；我们留下",
+        "queríamos": "我们想要（过去未完成时）",
+        "qué": "什么（疑问）",
+        "semana": "星期；周",
+        "semanas": "周（复数）",
+        "sencillos": "简单的",
+        "si": "如果",
+        "siete": "七",
+        "solo": "仅仅；独自",
+        "temas": "主题",
+        "tenían": "他们有（过去未完成时）",
+        "tiempo": "时间",
+        "tiene": "有",
+        "todos": "所有人；全部",
+        "trabajar": "工作",
+        "traducirla": "把它翻译（动词+代词）",
+        "tranquila": "安静的（阴性）",
+        "tres": "三",
+        "unas": "一些（阴性复数冠词）",
+        "universidad": "大学",
+        "varios": "几个；数个",
+        "venir": "来"
       },
       "library": "core",
       "core_key": "A2:6",
@@ -20702,10 +21134,10 @@
   },
   "core_rotation_v34": 4,
   "teaching_api": {
-    "date": "2026-12-08",
-    "calls": 5,
-    "core": 2,
-    "news": 3
+    "date": "2026-12-09",
+    "calls": 2,
+    "core": 1,
+    "news": 1
   },
   "course_status_v34": {
     "authored_total": 30,
@@ -20723,22 +21155,22 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-08T22:03:43.406119+00:00",
+    "run_at": "2026-12-09T01:22:04.261063+00:00",
     "new_published": 0,
     "new_ids": [],
     "pending": 12,
-    "api_remaining": 0,
-    "api_error": "HTTP 503",
-    "next_retry_utc": "2026-12-08T22:25:46.511888+00:00"
+    "api_remaining": 3,
+    "api_error": "",
+    "next_retry_utc": null
   },
   "api_health_v41": {
-    "last_model": "gemini-3.6-flash",
+    "last_model": "gemini-3.8-flash",
     "last_scope": "news",
-    "last_attempt": "2026-12-08T18:25:18.953441+00:00",
-    "consecutive_failures": 4,
-    "retry_after": 1796768746.511888,
-    "last_error": "HTTP 503",
-    "last_http": 503,
-    "last_success": "2026-12-08T00:00:25.795651+00:00"
+    "last_attempt": "2026-12-09T01:21:01.921484+00:00",
+    "consecutive_failures": 0,
+    "retry_after": 0,
+    "last_error": "",
+    "last_http": 200,
+    "last_success": "2026-12-09T01:22:04.147748+00:00"
   }
 }
