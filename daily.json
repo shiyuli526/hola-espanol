@@ -17851,6 +17851,273 @@
   "audio_recovery_v29": true,
   "teaching_pending": [
     {
+      "level": "A2",
+      "genre": "email",
+      "title": "课程 A2-08：邮件请求更改预订",
+      "esTitle": "Un cambio en la reserva",
+      "pairs": [
+        [
+          "Buenos días. Me pongo en contacto con ustedes por una reserva para cuatro personas que hice la semana pasada para el próximo sábado.",
+          "早上好。我联系您是因为上周预订了下周六四个人的位置。"
+        ],
+        [
+          "En principio íbamos a llegar a las ocho, pero dos de mis amigos tienen que trabajar hasta más tarde.",
+          "原本我们打算八点到，但有两个朋友必须工作到更晚。"
+        ],
+        [
+          "Por eso quería preguntar si sería posible cambiar la reserva a las nueve y mantener la misma mesa.",
+          "因此，我想问能否将预订改到九点，并保留同一张桌子。"
+        ],
+        [
+          "Si no tienen sitio a esa hora, también podríamos ir el domingo a mediodía, aunque preferimos el sábado.",
+          "如果那个时间没有位置，我们也可以周日中午去，不过更喜欢周六。"
+        ],
+        [
+          "Además, una de las personas no toma leche y necesita saber si hay platos sin productos lácteos.",
+          "另外，其中一位不喝牛奶，需要知道是否有不含乳制品的菜。"
+        ],
+        [
+          "He mirado la carta en su página web, pero no encuentro información sobre los ingredientes de algunos platos.",
+          "我看了您网站上的菜单，但没找到一些菜的配料信息。"
+        ],
+        [
+          "No hace falta preparar nada especial por ahora. Solo queremos conocer las opciones antes de confirmar la reserva.",
+          "目前不需要特别准备任何东西。我们只想在确认预订前了解有哪些选择。"
+        ],
+        [
+          "¿Pueden confirmarme el nuevo horario por correo electrónico? Así puedo avisar a mis amigos.",
+          "可以通过电子邮件确认新时间吗？这样我就能通知朋友们。"
+        ],
+        [
+          "Muchas gracias por su atención. Quedo pendiente de su respuesta. Un saludo, Ana.",
+          "非常感谢您的关注。我等待您的回复。祝好，安娜。"
+        ]
+      ],
+      "grammar": "目标：礼貌更改预约并提出实际需求。① quería preguntar / sería posible / podríamos 是弱化请求的常用表达。② 如果没有位置：Si no tienen sitio…；条件与备选方案。语块：ponerse en contacto con 联系；en principio 原本；mantener la reserva 保留预订；quedar pendiente 等待消息。¿Pueden confirmarme…? 是正式邮件中的礼貌请求。迁移：¿Sería posible cambiar la reserva al viernes? 使用正式语体。",
+      "questions": [
+        {
+          "q": "¿Por qué quiere cambiar la hora de la reserva?",
+          "options": [
+            "Porque el restaurante está lejos.",
+            "Porque el sábado no puede ir nadie.",
+            "Porque dos amigos trabajan hasta más tarde."
+          ],
+          "answer": 2,
+          "evidence": "dos de mis amigos tienen que trabajar hasta más tarde"
+        },
+        {
+          "q": "¿Qué alternativa propone?",
+          "options": [
+            "Ir el domingo a mediodía.",
+            "Ir el lunes por la noche.",
+            "Reservar una mesa para dos."
+          ],
+          "answer": 0,
+          "evidence": "también podríamos ir el domingo a mediodía"
+        },
+        {
+          "q": "¿Qué información necesita sobre algunos platos?",
+          "options": [
+            "El precio del café.",
+            "Sus ingredientes y si hay opciones sin lácteos.",
+            "El número de empleados."
+          ],
+          "answer": 1,
+          "evidence": "necesita saber si hay platos sin productos lácteos"
+        }
+      ],
+      "course": {
+        "level": "A2",
+        "sequence": 7,
+        "unit": 3,
+        "cycle": 1,
+        "phase": "transfer",
+        "unit_title": "Plans and arrangements",
+        "grammar": "future plans, conditional polite formulas, pronouns",
+        "theme": "writing an email to change a reservation",
+        "expressions": "me gustaría; quedar en; contar con; avisar",
+        "review_expressions": "antes; mientras; de repente; entonces",
+        "objective": "Reuse earlier targets in a different situation"
+      },
+      "lexicon": {
+        "y": {
+          "meaning": "和",
+          "en": "and",
+          "es": "Une palabras o ideas.",
+          "lemma": "y",
+          "pos": "conjunción"
+        },
+        "pero": {
+          "lemma": "pero",
+          "pos": "conjunción",
+          "meaning": "但是",
+          "en": "but",
+          "es": "Introduce una idea que contrasta con la anterior."
+        },
+        "sin": {
+          "lemma": "sin",
+          "pos": "preposición",
+          "meaning": "没有；不……",
+          "en": "without",
+          "es": "Indica ausencia de algo o de una acción."
+        },
+        "hasta": {
+          "lemma": "hasta",
+          "pos": "preposición",
+          "meaning": "直到；到",
+          "en": "until; to",
+          "es": "Indica un límite espacial o temporal."
+        },
+        "dos": {
+          "lemma": "dos",
+          "pos": "numeral cardinal",
+          "meaning": "二；两个",
+          "en": "two",
+          "es": "Número que sigue al uno."
+        },
+        "ocho": {
+          "lemma": "ocho",
+          "pos": "numeral cardinal",
+          "meaning": "八",
+          "en": "eight",
+          "es": "Número que sigue al siete."
+        },
+        "de": {
+          "lemma": "de",
+          "pos": "preposición",
+          "meaning": "的；从；用于固定搭配",
+          "en": "of; from; in fixed expressions",
+          "es": "Relaciona elementos, indica origen, pertenencia u otras relaciones."
+        },
+        "a": {
+          "lemma": "a",
+          "pos": "preposición",
+          "meaning": "向；到；在（时间）；引出补语",
+          "en": "to; at; marks certain complements",
+          "es": "Indica destino, hora o introduce determinados complementos."
+        },
+        "en": {
+          "lemma": "en",
+          "pos": "preposición",
+          "meaning": "在；用；处于",
+          "en": "in; on; at; by",
+          "es": "Indica lugar, situación, medio u otras relaciones."
+        },
+        "no": {
+          "lemma": "no",
+          "pos": "adverbio de negación",
+          "meaning": "不；没有；不是",
+          "en": "no; not",
+          "es": "Niega una afirmación, acción o idea."
+        },
+        "el": {
+          "lemma": "el",
+          "pos": "artículo determinado masculino singular",
+          "meaning": "阳性单数定冠词",
+          "en": "the",
+          "es": "Determina un nombre masculino singular."
+        },
+        "la": {
+          "lemma": "el / la",
+          "pos": "artículo determinado o pronombre átono femenino",
+          "meaning": "阴性定冠词；她/它（直接宾语代词）",
+          "en": "the; her; it",
+          "es": "Determina un nombre femenino o sustituye un complemento directo femenino."
+        },
+        "las": {
+          "lemma": "el / la",
+          "pos": "artículo determinado o pronombre átono femenino plural",
+          "meaning": "阴性复数定冠词；她们/它们（直接宾语）",
+          "en": "the; them",
+          "es": "Determina nombres femeninos plurales o sustituye un complemento directo femenino plural."
+        },
+        "los": {
+          "lemma": "el",
+          "pos": "artículo determinado o pronombre átono masculino plural",
+          "meaning": "阳性复数定冠词；他们/它们（直接宾语）",
+          "en": "the; them",
+          "es": "Determina nombres masculinos plurales o sustituye un complemento directo masculino plural."
+        },
+        "un": {
+          "lemma": "uno",
+          "pos": "artículo indeterminado masculino singular",
+          "meaning": "一个；某个",
+          "en": "a; one",
+          "es": "Introduce un nombre masculino singular no identificado o indica una unidad."
+        },
+        "una": {
+          "lemma": "uno",
+          "pos": "artículo indeterminado femenino singular",
+          "meaning": "一个；某个（阴性）",
+          "en": "a; one",
+          "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
+        }
+      },
+      "dict": {
+        "y": "和",
+        "pero": "但是",
+        "sin": "没有；不……",
+        "hasta": "直到；到",
+        "dos": "二；两个",
+        "ocho": "八",
+        "de": "的；从；用于固定搭配",
+        "a": "向；到；在（时间）；引出补语",
+        "en": "在；用；处于",
+        "no": "不；没有；不是",
+        "el": "阳性单数定冠词",
+        "la": "阴性定冠词；她/它（直接宾语代词）",
+        "las": "阴性复数定冠词；她们/它们（直接宾语）",
+        "los": "阳性复数定冠词；他们/它们（直接宾语）",
+        "un": "一个；某个",
+        "una": "一个；某个（阴性）"
+      },
+      "library": "core",
+      "core_key": "A2:7",
+      "_rich_v32": true,
+      "id": "core-a2-08",
+      "source": {
+        "name": "原创固定课程 · CEFR/PCIC分级参考（非新闻）",
+        "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm",
+        "date": "2026-11-26"
+      },
+      "cover": "covers/general.svg",
+      "quality": {
+        "rubric": "CEFR/PCIC-inspired; ChatGPT-authored and self-edited; not independently certified",
+        "estimated_level": "A2",
+        "authored": true
+      },
+      "_reviewed": true,
+      "_source": {
+        "kind": "original",
+        "name": "原创教学",
+        "title": "Un cambio en la reserva",
+        "course": {
+          "level": "A2",
+          "sequence": 7,
+          "unit": 3,
+          "cycle": 1,
+          "phase": "transfer",
+          "unit_title": "Plans and arrangements",
+          "grammar": "future plans, conditional polite formulas, pronouns",
+          "theme": "writing an email to change a reservation",
+          "expressions": "me gustaría; quedar en; contar con; avisar",
+          "review_expressions": "antes; mientras; de repente; entonces",
+          "objective": "Reuse earlier targets in a different situation"
+        }
+      },
+      "audio": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
       "level": "B1",
       "genre": "account",
       "title": "课程 B1-01：搬到新城市后如何找到归属感",
@@ -19054,273 +19321,6 @@
         "",
         "",
         "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
-      "level": "A2",
-      "genre": "email",
-      "title": "课程 A2-08：邮件请求更改预订",
-      "esTitle": "Un cambio en la reserva",
-      "pairs": [
-        [
-          "Buenos días. Me pongo en contacto con ustedes por una reserva para cuatro personas que hice la semana pasada para el próximo sábado.",
-          "早上好。我联系您是因为上周预订了下周六四个人的位置。"
-        ],
-        [
-          "En principio íbamos a llegar a las ocho, pero dos de mis amigos tienen que trabajar hasta más tarde.",
-          "原本我们打算八点到，但有两个朋友必须工作到更晚。"
-        ],
-        [
-          "Por eso quería preguntar si sería posible cambiar la reserva a las nueve y mantener la misma mesa.",
-          "因此，我想问能否将预订改到九点，并保留同一张桌子。"
-        ],
-        [
-          "Si no tienen sitio a esa hora, también podríamos ir el domingo a mediodía, aunque preferimos el sábado.",
-          "如果那个时间没有位置，我们也可以周日中午去，不过更喜欢周六。"
-        ],
-        [
-          "Además, una de las personas no toma leche y necesita saber si hay platos sin productos lácteos.",
-          "另外，其中一位不喝牛奶，需要知道是否有不含乳制品的菜。"
-        ],
-        [
-          "He mirado la carta en su página web, pero no encuentro información sobre los ingredientes de algunos platos.",
-          "我看了您网站上的菜单，但没找到一些菜的配料信息。"
-        ],
-        [
-          "No hace falta preparar nada especial por ahora. Solo queremos conocer las opciones antes de confirmar la reserva.",
-          "目前不需要特别准备任何东西。我们只想在确认预订前了解有哪些选择。"
-        ],
-        [
-          "¿Pueden confirmarme el nuevo horario por correo electrónico? Así puedo avisar a mis amigos.",
-          "可以通过电子邮件确认新时间吗？这样我就能通知朋友们。"
-        ],
-        [
-          "Muchas gracias por su atención. Quedo pendiente de su respuesta. Un saludo, Ana.",
-          "非常感谢您的关注。我等待您的回复。祝好，安娜。"
-        ]
-      ],
-      "grammar": "目标：礼貌更改预约并提出实际需求。① quería preguntar / sería posible / podríamos 是弱化请求的常用表达。② 如果没有位置：Si no tienen sitio…；条件与备选方案。语块：ponerse en contacto con 联系；en principio 原本；mantener la reserva 保留预订；quedar pendiente 等待消息。¿Pueden confirmarme…? 是正式邮件中的礼貌请求。迁移：¿Sería posible cambiar la reserva al viernes? 使用正式语体。",
-      "questions": [
-        {
-          "q": "¿Por qué quiere cambiar la hora de la reserva?",
-          "options": [
-            "Porque el restaurante está lejos.",
-            "Porque el sábado no puede ir nadie.",
-            "Porque dos amigos trabajan hasta más tarde."
-          ],
-          "answer": 2,
-          "evidence": "dos de mis amigos tienen que trabajar hasta más tarde"
-        },
-        {
-          "q": "¿Qué alternativa propone?",
-          "options": [
-            "Ir el domingo a mediodía.",
-            "Ir el lunes por la noche.",
-            "Reservar una mesa para dos."
-          ],
-          "answer": 0,
-          "evidence": "también podríamos ir el domingo a mediodía"
-        },
-        {
-          "q": "¿Qué información necesita sobre algunos platos?",
-          "options": [
-            "El precio del café.",
-            "Sus ingredientes y si hay opciones sin lácteos.",
-            "El número de empleados."
-          ],
-          "answer": 1,
-          "evidence": "necesita saber si hay platos sin productos lácteos"
-        }
-      ],
-      "course": {
-        "level": "A2",
-        "sequence": 7,
-        "unit": 3,
-        "cycle": 1,
-        "phase": "transfer",
-        "unit_title": "Plans and arrangements",
-        "grammar": "future plans, conditional polite formulas, pronouns",
-        "theme": "writing an email to change a reservation",
-        "expressions": "me gustaría; quedar en; contar con; avisar",
-        "review_expressions": "antes; mientras; de repente; entonces",
-        "objective": "Reuse earlier targets in a different situation"
-      },
-      "lexicon": {
-        "y": {
-          "meaning": "和",
-          "en": "and",
-          "es": "Une palabras o ideas.",
-          "lemma": "y",
-          "pos": "conjunción"
-        },
-        "pero": {
-          "lemma": "pero",
-          "pos": "conjunción",
-          "meaning": "但是",
-          "en": "but",
-          "es": "Introduce una idea que contrasta con la anterior."
-        },
-        "sin": {
-          "lemma": "sin",
-          "pos": "preposición",
-          "meaning": "没有；不……",
-          "en": "without",
-          "es": "Indica ausencia de algo o de una acción."
-        },
-        "hasta": {
-          "lemma": "hasta",
-          "pos": "preposición",
-          "meaning": "直到；到",
-          "en": "until; to",
-          "es": "Indica un límite espacial o temporal."
-        },
-        "dos": {
-          "lemma": "dos",
-          "pos": "numeral cardinal",
-          "meaning": "二；两个",
-          "en": "two",
-          "es": "Número que sigue al uno."
-        },
-        "ocho": {
-          "lemma": "ocho",
-          "pos": "numeral cardinal",
-          "meaning": "八",
-          "en": "eight",
-          "es": "Número que sigue al siete."
-        },
-        "de": {
-          "lemma": "de",
-          "pos": "preposición",
-          "meaning": "的；从；用于固定搭配",
-          "en": "of; from; in fixed expressions",
-          "es": "Relaciona elementos, indica origen, pertenencia u otras relaciones."
-        },
-        "a": {
-          "lemma": "a",
-          "pos": "preposición",
-          "meaning": "向；到；在（时间）；引出补语",
-          "en": "to; at; marks certain complements",
-          "es": "Indica destino, hora o introduce determinados complementos."
-        },
-        "en": {
-          "lemma": "en",
-          "pos": "preposición",
-          "meaning": "在；用；处于",
-          "en": "in; on; at; by",
-          "es": "Indica lugar, situación, medio u otras relaciones."
-        },
-        "no": {
-          "lemma": "no",
-          "pos": "adverbio de negación",
-          "meaning": "不；没有；不是",
-          "en": "no; not",
-          "es": "Niega una afirmación, acción o idea."
-        },
-        "el": {
-          "lemma": "el",
-          "pos": "artículo determinado masculino singular",
-          "meaning": "阳性单数定冠词",
-          "en": "the",
-          "es": "Determina un nombre masculino singular."
-        },
-        "la": {
-          "lemma": "el / la",
-          "pos": "artículo determinado o pronombre átono femenino",
-          "meaning": "阴性定冠词；她/它（直接宾语代词）",
-          "en": "the; her; it",
-          "es": "Determina un nombre femenino o sustituye un complemento directo femenino."
-        },
-        "las": {
-          "lemma": "el / la",
-          "pos": "artículo determinado o pronombre átono femenino plural",
-          "meaning": "阴性复数定冠词；她们/它们（直接宾语）",
-          "en": "the; them",
-          "es": "Determina nombres femeninos plurales o sustituye un complemento directo femenino plural."
-        },
-        "los": {
-          "lemma": "el",
-          "pos": "artículo determinado o pronombre átono masculino plural",
-          "meaning": "阳性复数定冠词；他们/它们（直接宾语）",
-          "en": "the; them",
-          "es": "Determina nombres masculinos plurales o sustituye un complemento directo masculino plural."
-        },
-        "un": {
-          "lemma": "uno",
-          "pos": "artículo indeterminado masculino singular",
-          "meaning": "一个；某个",
-          "en": "a; one",
-          "es": "Introduce un nombre masculino singular no identificado o indica una unidad."
-        },
-        "una": {
-          "lemma": "uno",
-          "pos": "artículo indeterminado femenino singular",
-          "meaning": "一个；某个（阴性）",
-          "en": "a; one",
-          "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
-        }
-      },
-      "dict": {
-        "y": "和",
-        "pero": "但是",
-        "sin": "没有；不……",
-        "hasta": "直到；到",
-        "dos": "二；两个",
-        "ocho": "八",
-        "de": "的；从；用于固定搭配",
-        "a": "向；到；在（时间）；引出补语",
-        "en": "在；用；处于",
-        "no": "不；没有；不是",
-        "el": "阳性单数定冠词",
-        "la": "阴性定冠词；她/它（直接宾语代词）",
-        "las": "阴性复数定冠词；她们/它们（直接宾语）",
-        "los": "阳性复数定冠词；他们/它们（直接宾语）",
-        "un": "一个；某个",
-        "una": "一个；某个（阴性）"
-      },
-      "library": "core",
-      "core_key": "A2:7",
-      "_rich_v32": true,
-      "id": "core-a2-08",
-      "source": {
-        "name": "原创固定课程 · CEFR/PCIC分级参考（非新闻）",
-        "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm",
-        "date": "2026-11-26"
-      },
-      "cover": "covers/general.svg",
-      "quality": {
-        "rubric": "CEFR/PCIC-inspired; ChatGPT-authored and self-edited; not independently certified",
-        "estimated_level": "A2",
-        "authored": true
-      },
-      "_reviewed": true,
-      "_source": {
-        "kind": "original",
-        "name": "原创教学",
-        "title": "Un cambio en la reserva",
-        "course": {
-          "level": "A2",
-          "sequence": 7,
-          "unit": 3,
-          "cycle": 1,
-          "phase": "transfer",
-          "unit_title": "Plans and arrangements",
-          "grammar": "future plans, conditional polite formulas, pronouns",
-          "theme": "writing an email to change a reservation",
-          "expressions": "me gustaría; quedar en; contar con; avisar",
-          "review_expressions": "antes; mientras; de repente; entonces",
-          "objective": "Reuse earlier targets in a different situation"
-        }
-      },
-      "audio": [
         "",
         "",
         "",
@@ -21171,9 +21171,9 @@
   "core_rotation_v34": 4,
   "teaching_api": {
     "date": "2026-12-09",
-    "calls": 4,
+    "calls": 5,
     "core": 2,
-    "news": 2
+    "news": 3
   },
   "course_status_v34": {
     "authored_total": 30,
@@ -21191,24 +21191,22 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-09T05:03:03.800488+00:00",
-    "new_published": 1,
-    "new_ids": [
-      "core-a2-07"
-    ],
+    "run_at": "2026-12-09T21:00:31.530000+00:00",
+    "new_published": 0,
+    "new_ids": [],
     "pending": 11,
-    "api_remaining": 1,
+    "api_remaining": 0,
     "api_error": "",
     "next_retry_utc": null
   },
   "api_health_v41": {
     "last_model": "gemini-3.8-flash",
     "last_scope": "news",
-    "last_attempt": "2026-12-09T05:00:55.764997+00:00",
+    "last_attempt": "2026-12-09T20:58:26.505913+00:00",
     "consecutive_failures": 0,
     "retry_after": 0,
     "last_error": "",
     "last_http": 200,
-    "last_success": "2026-12-09T05:02:54.415988+00:00"
+    "last_success": "2026-12-09T21:00:31.369507+00:00"
   }
 }
