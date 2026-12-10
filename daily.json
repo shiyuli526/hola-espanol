@@ -18435,6 +18435,390 @@
           "es": "que no es otro u otra, idéntico",
           "lemma": "mismo",
           "pos": "adjetivo demostrativo femenino singular"
+        },
+        "muchas": {
+          "word": "muchas",
+          "meaning": "许多，非常",
+          "en": "many",
+          "es": "Gran cantidad o número de cosas o personas.",
+          "lemma": "mucho",
+          "pos": "adjetivo determinativo indefinido femenino plural"
+        },
+        "más": {
+          "word": "más",
+          "meaning": "更",
+          "en": "more, later",
+          "es": "Denota aumento, ampliación o superioridad en grado, tiempo o cantidad.",
+          "lemma": "más",
+          "pos": "adverbio de cantidad"
+        },
+        "nada": {
+          "word": "nada",
+          "meaning": "任何东西，什么都不",
+          "en": "anything, nothing",
+          "es": "Ninguna cosa; inexistencia total o carencia absoluta de algo.",
+          "lemma": "nada",
+          "pos": "pronombre indefinido neutro"
+        },
+        "necesita": {
+          "word": "necesita",
+          "meaning": "需要",
+          "en": "needs",
+          "es": "Tener necesidad de alguien o algo.",
+          "lemma": "necesitar",
+          "pos": "verbo transitivo presente de indicativo 3ª persona singular"
+        },
+        "nueve": {
+          "word": "nueve",
+          "meaning": "九点",
+          "en": "nine",
+          "es": "Signo o cifra con que se representa el número que sigue al ocho; hora en punto.",
+          "lemma": "nueve",
+          "pos": "sustantivo masculino singular"
+        },
+        "nuevo": {
+          "word": "nuevo",
+          "meaning": "新的",
+          "en": "new",
+          "es": "Distinto o diferente de lo que antes había o se conocía.",
+          "lemma": "nuevo",
+          "pos": "adjetivo calificativo masculino singular"
+        },
+        "opciones": {
+          "word": "opciones",
+          "meaning": "选项，选择",
+          "en": "options",
+          "es": "Posibilidades o alternativas entre las cuales se puede elegir.",
+          "lemma": "opción",
+          "pos": "sustantivo femenino plural"
+        },
+        "para": {
+          "word": "para",
+          "meaning": "为了；给；面向",
+          "en": "for",
+          "es": "Preposición que denota el fin, destino, término o propósito de una acción.",
+          "lemma": "para",
+          "pos": "preposición"
+        },
+        "pasada": {
+          "word": "pasada",
+          "meaning": "过去的，上一个的",
+          "en": "last, past",
+          "es": "Que ha precedido inmediatamente a la presente situación o tiempo.",
+          "lemma": "pasado",
+          "pos": "adjetivo calificativo femenino singular"
+        },
+        "pendiente": {
+          "word": "pendiente",
+          "meaning": "等待着，关注着",
+          "en": "waiting for, expectant",
+          "es": "Atento o a la espera del desenlace o resultado de algo.",
+          "lemma": "pendiente",
+          "pos": "adjetivo de una sola terminación singular"
+        },
+        "personas": {
+          "word": "personas",
+          "meaning": "人",
+          "en": "people, persons",
+          "es": "Individuos de la especie humana.",
+          "lemma": "persona",
+          "pos": "sustantivo femenino plural"
+        },
+        "platos": {
+          "word": "platos",
+          "meaning": "菜肴，菜品",
+          "en": "dishes",
+          "es": "Comidas preparadas que se sirven en una mesa.",
+          "lemma": "plato",
+          "pos": "sustantivo masculino plural"
+        },
+        "podríamos": {
+          "word": "podríamos",
+          "meaning": "我们（也）可以",
+          "en": "we could",
+          "es": "Tener la facultad, oportunidad o posibilidad de realizar una acción.",
+          "lemma": "poder",
+          "pos": "verbo transitivo condicional simple 1ª persona plural"
+        },
+        "pongo": {
+          "word": "pongo",
+          "meaning": "使自己处于（联系状态）",
+          "en": "put (myself in contact)",
+          "es": "Disponer o disponerse en un estado, situación o relación determinada.",
+          "lemma": "poner",
+          "pos": "verbo transitivo/pronominal presente de indicativo 1ª persona singular"
+        },
+        "por": {
+          "word": "por",
+          "meaning": "因为；通过；由",
+          "en": "because of, through, by",
+          "es": "Preposición que denota causa, motivo, medio o modo.",
+          "lemma": "por",
+          "pos": "preposición"
+        },
+        "posible": {
+          "word": "posible",
+          "meaning": "可能的",
+          "en": "possible",
+          "es": "Que puede ser o suceder de manera factible.",
+          "lemma": "posible",
+          "pos": "adjetivo de una sola terminación singular"
+        },
+        "preferimos": {
+          "word": "preferimos",
+          "meaning": "更喜欢，更倾向于",
+          "en": "we prefer",
+          "es": "Dar preferencia o prioridad a alguien o algo sobre otros.",
+          "lemma": "preferir",
+          "pos": "verbo transitivo presente de indicativo 1ª persona plural"
+        },
+        "preguntar": {
+          "word": "preguntar",
+          "meaning": "询问",
+          "en": "to ask",
+          "es": "Hacer preguntas a alguien para informarse sobre un asunto.",
+          "lemma": "preguntar",
+          "pos": "verbo transitivo infinitivo"
+        },
+        "preparar": {
+          "word": "preparar",
+          "meaning": "准备",
+          "en": "to prepare",
+          "es": "Disponer o elaborar con antelación las cosas necesarias para un fin.",
+          "lemma": "preparar",
+          "pos": "verbo transitivo infinitivo"
+        },
+        "principio": {
+          "word": "principio",
+          "meaning": "原则，起初（en principio: 原本）",
+          "en": "beginning, principle",
+          "es": "Punto de partida o primera etapa de una acción, estado o suceso.",
+          "lemma": "principio",
+          "pos": "sustantivo masculino singular"
+        },
+        "productos": {
+          "word": "productos",
+          "meaning": "制品，产品",
+          "en": "products",
+          "es": "Cosas producidas de forma natural o por el trabajo humano.",
+          "lemma": "producto",
+          "pos": "sustantivo masculino plural"
+        },
+        "próximo": {
+          "word": "próximo",
+          "meaning": "接下来的，下（周六）",
+          "en": "next",
+          "es": "Inmediatamente posterior en el tiempo.",
+          "lemma": "próximo",
+          "pos": "adjetivo calificativo masculino singular"
+        },
+        "pueden": {
+          "word": "pueden",
+          "meaning": "能够（您们/他们）",
+          "en": "can (you/they)",
+          "es": "Tener capacidad, facultad o permiso para hacer algo.",
+          "lemma": "poder",
+          "pos": "verbo transitivo presente de indicativo 3ª persona plural"
+        },
+        "puedo": {
+          "word": "puedo",
+          "meaning": "能够（我）",
+          "en": "I can",
+          "es": "Tener capacidad o posibilidad de ejecutar una acción.",
+          "lemma": "poder",
+          "pos": "verbo transitivo presente de indicativo 1ª persona singular"
+        },
+        "página": {
+          "word": "página",
+          "meaning": "（网页）页面",
+          "en": "page",
+          "es": "Documento o conjunto de información accesible en una red informática o internet.",
+          "lemma": "página",
+          "pos": "sustantivo femenino singular"
+        },
+        "que": {
+          "word": "que",
+          "meaning": "（关系代词）…的；（连词）表连接/必须",
+          "en": "that, which, who",
+          "es": "Pronombre relativo o conjunción subordinante que introduce cláusulas.",
+          "lemma": "que",
+          "pos": "pronombre relativo / conjunción subordinante"
+        },
+        "quedo": {
+          "word": "quedo",
+          "meaning": "保持（在…状态）",
+          "en": "I remain, I stay",
+          "es": "Permanecer o mantenerse en un determinado estado o actitud.",
+          "lemma": "quedar",
+          "pos": "verbo intransitivo presente de indicativo 1ª persona singular"
+        },
+        "queremos": {
+          "word": "queremos",
+          "meaning": "我们想要",
+          "en": "we want",
+          "es": "Tener el deseo, la voluntad o el propósito de algo.",
+          "lemma": "querer",
+          "pos": "verbo transitivo presente de indicativo 1ª persona plural"
+        },
+        "quería": {
+          "word": "quería",
+          "meaning": "我曾想，我想（礼貌表达）",
+          "en": "I wanted / I would like",
+          "es": "Expresión cortés de un deseo, intención o petición de algo.",
+          "lemma": "querer",
+          "pos": "verbo transitivo pretérito imperfecto de indicativo 1ª persona singular"
+        },
+        "reserva": {
+          "word": "reserva",
+          "meaning": "预订，预定",
+          "en": "reservation, booking",
+          "es": "Acción de destinar o apartar previamente una plaza, mesa o servicio.",
+          "lemma": "reserva",
+          "pos": "sustantivo femenino singular"
+        },
+        "respuesta": {
+          "word": "respuesta",
+          "meaning": "回复，答复",
+          "en": "reply, response",
+          "es": "Contestación que se da a una pregunta, solicitud o comunicación previa.",
+          "lemma": "respuesta",
+          "pos": "sustantivo femenino singular"
+        },
+        "saber": {
+          "word": "saber",
+          "meaning": "知道，了解",
+          "en": "to know",
+          "es": "Tener noticia, certeza o conocimiento de algo.",
+          "lemma": "saber",
+          "pos": "verbo transitivo infinitivo"
+        },
+        "saludo": {
+          "word": "saludo",
+          "meaning": "问候，致意",
+          "en": "greeting, regards",
+          "es": "Fórmula o palabra de cortesía que se emplea al dirigirse o despedirse de alguien.",
+          "lemma": "saludo",
+          "pos": "sustantivo masculino singular"
+        },
+        "semana": {
+          "word": "semana",
+          "meaning": "周，星期",
+          "en": "week",
+          "es": "Serie correlativa de siete días consecutivos.",
+          "lemma": "semana",
+          "pos": "sustantivo femenino singular"
+        },
+        "sería": {
+          "word": "sería",
+          "meaning": "会是（条件式）",
+          "en": "would be",
+          "es": "Existir o poseer una cualidad intrínseca o posibilidad en forma hipotética.",
+          "lemma": "ser",
+          "pos": "verbo copulativo condicional simple 3ª persona singular"
+        },
+        "si": {
+          "word": "si",
+          "meaning": "如果，是否",
+          "en": "if, whether",
+          "es": "Conjunción que introduce una condición o una subordinada sustantiva interrogativa indirecta.",
+          "lemma": "si",
+          "pos": "conjunción"
+        },
+        "sitio": {
+          "word": "sitio",
+          "meaning": "位置，空位",
+          "en": "place, room, table availability",
+          "es": "Espacio físico, asiento o disponibilidad de lugar para una persona o actividad.",
+          "lemma": "sitio",
+          "pos": "sustantivo masculino singular"
+        },
+        "sobre": {
+          "word": "sobre",
+          "meaning": "关于",
+          "en": "about, on",
+          "es": "Preposición que denota el asunto, materia o tema del que se trata.",
+          "lemma": "sobre",
+          "pos": "preposición"
+        },
+        "solo": {
+          "word": "solo",
+          "meaning": "仅仅，只",
+          "en": "only, just",
+          "es": "Únicamente, solamente, sin otra cosa.",
+          "lemma": "solo",
+          "pos": "adverbio"
+        },
+        "su": {
+          "word": "su",
+          "meaning": "您的，他们的",
+          "en": "your, their",
+          "es": "Adjetivo posesivo de tercera persona que indica pertenencia respecto al interlocutor formal o terceros.",
+          "lemma": "su",
+          "pos": "adjetivo posesivo singular"
+        },
+        "sábado": {
+          "word": "sábado",
+          "meaning": "周六，星期六",
+          "en": "Saturday",
+          "es": "Sexto día de la semana, que sigue al viernes.",
+          "lemma": "sábado",
+          "pos": "sustantivo masculino singular"
+        },
+        "también": {
+          "word": "también",
+          "meaning": "也，同样",
+          "en": "also, as well",
+          "es": "Adverbio que sirve para indicar concordancia, igualdad o suma de elementos.",
+          "lemma": "también",
+          "pos": "adverbio de afirmación"
+        },
+        "tarde": {
+          "word": "tarde",
+          "meaning": "迟，晚",
+          "en": "late",
+          "es": "Después del tiempo fijado, conveniente u oportuno.",
+          "lemma": "tarde",
+          "pos": "adverbio de tiempo"
+        },
+        "tienen": {
+          "word": "tienen",
+          "meaning": "他们有 / 你们有",
+          "en": "they have / you have",
+          "es": "Poseer, contener o disponer de algo.",
+          "lemma": "tener",
+          "pos": "verbo transitivo presente de indicativo 3ª persona plural"
+        },
+        "toma": {
+          "word": "toma",
+          "meaning": "喝，摄入，食用",
+          "en": "consumes, drinks",
+          "es": "Comer o beber una sustancia nutritiva o alimento.",
+          "lemma": "tomar",
+          "pos": "verbo transitivo presente de indicativo 3ª persona singular"
+        },
+        "trabajar": {
+          "word": "trabajar",
+          "meaning": "工作",
+          "en": "to work",
+          "es": "Realizar una labor, ocupación retribuida o actividad física o intelectual.",
+          "lemma": "trabajar",
+          "pos": "verbo intransitivo infinitivo"
+        },
+        "ustedes": {
+          "word": "ustedes",
+          "meaning": "您们，各位",
+          "en": "you (plural formal)",
+          "es": "Pronombre personal de segunda persona de cortesía en plural.",
+          "lemma": "usted",
+          "pos": "pronombre personal 2ª persona plural"
+        },
+        "web": {
+          "word": "web",
+          "meaning": "网络的，网（página web: 网页/网站）",
+          "en": "web",
+          "es": "Red informática mundial o conjunto interconectado de documentos digitales.",
+          "lemma": "web",
+          "pos": "sustantivo femenino singular"
         }
       },
       "dict": {
@@ -18501,7 +18885,55 @@
         "mesa": "桌子",
         "mirado": "看过",
         "mis": "我的",
-        "misma": "同一的"
+        "misma": "同一的",
+        "muchas": "许多，非常",
+        "más": "更",
+        "nada": "任何东西，什么都不",
+        "necesita": "需要",
+        "nueve": "九点",
+        "nuevo": "新的",
+        "opciones": "选项，选择",
+        "para": "为了；给；面向",
+        "pasada": "过去的，上一个的",
+        "pendiente": "等待着，关注着",
+        "personas": "人",
+        "platos": "菜肴，菜品",
+        "podríamos": "我们（也）可以",
+        "pongo": "使自己处于（联系状态）",
+        "por": "因为；通过；由",
+        "posible": "可能的",
+        "preferimos": "更喜欢，更倾向于",
+        "preguntar": "询问",
+        "preparar": "准备",
+        "principio": "原则，起初（en principio: 原本）",
+        "productos": "制品，产品",
+        "próximo": "接下来的，下（周六）",
+        "pueden": "能够（您们/他们）",
+        "puedo": "能够（我）",
+        "página": "（网页）页面",
+        "que": "（关系代词）…的；（连词）表连接/必须",
+        "quedo": "保持（在…状态）",
+        "queremos": "我们想要",
+        "quería": "我曾想，我想（礼貌表达）",
+        "reserva": "预订，预定",
+        "respuesta": "回复，答复",
+        "saber": "知道，了解",
+        "saludo": "问候，致意",
+        "semana": "周，星期",
+        "sería": "会是（条件式）",
+        "si": "如果，是否",
+        "sitio": "位置，空位",
+        "sobre": "关于",
+        "solo": "仅仅，只",
+        "su": "您的，他们的",
+        "sábado": "周六，星期六",
+        "también": "也，同样",
+        "tarde": "迟，晚",
+        "tienen": "他们有 / 你们有",
+        "toma": "喝，摄入，食用",
+        "trabajar": "工作",
+        "ustedes": "您们，各位",
+        "web": "网络的，网（página web: 网页/网站）"
       },
       "library": "core",
       "core_key": "A2:7",
@@ -21603,9 +22035,9 @@
   "core_rotation_v34": 4,
   "teaching_api": {
     "date": "2026-12-10",
-    "calls": 2,
-    "core": 1,
-    "news": 1
+    "calls": 4,
+    "core": 2,
+    "news": 2
   },
   "course_status_v34": {
     "authored_total": 30,
@@ -21623,22 +22055,22 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-10T01:05:48.260281+00:00",
+    "run_at": "2026-12-10T05:51:11.863034+00:00",
     "new_published": 0,
     "new_ids": [],
     "pending": 11,
-    "api_remaining": 3,
-    "api_error": "HTTP 503",
-    "next_retry_utc": "2026-12-10T01:35:48.117627+00:00"
+    "api_remaining": 1,
+    "api_error": "",
+    "next_retry_utc": null
   },
   "api_health_v41": {
     "last_model": "gemini-3.8-flash",
     "last_scope": "news",
-    "last_attempt": "2026-12-10T01:05:46.238998+00:00",
-    "consecutive_failures": 1,
-    "retry_after": 1796866548.117627,
-    "last_error": "HTTP 503",
-    "last_http": 503,
-    "last_success": "2026-12-10T01:05:43.804234+00:00"
+    "last_attempt": "2026-12-10T05:49:35.296437+00:00",
+    "consecutive_failures": 0,
+    "retry_after": 0,
+    "last_error": "",
+    "last_http": 200,
+    "last_success": "2026-12-10T05:51:11.659338+00:00"
   }
 }
