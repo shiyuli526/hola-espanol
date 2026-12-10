@@ -18051,6 +18051,390 @@
           "meaning": "一个；某个（阴性）",
           "en": "a; one",
           "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
+        },
+        "además": {
+          "word": "además",
+          "meaning": "另外",
+          "en": "furthermore",
+          "es": "expresión que indica la adición de otra información",
+          "lemma": "además",
+          "pos": "adverbio"
+        },
+        "ahora": {
+          "word": "ahora",
+          "meaning": "现在",
+          "en": "now",
+          "es": "en el momento actual",
+          "lemma": "ahora",
+          "pos": "adverbio"
+        },
+        "algunos": {
+          "word": "algunos",
+          "meaning": "一些",
+          "en": "some",
+          "es": "indica una cantidad indefinida de personas o cosas",
+          "lemma": "alguno",
+          "pos": "adjetivo indefinido masculino plural"
+        },
+        "amigos": {
+          "word": "amigos",
+          "meaning": "朋友",
+          "en": "friends",
+          "es": "personas que mantienen una relación de amistad",
+          "lemma": "amigo",
+          "pos": "sustantivo masculino plural"
+        },
+        "ana": {
+          "word": "ana",
+          "meaning": "安娜",
+          "en": "Ana",
+          "es": "nombre propio de persona",
+          "lemma": "Ana",
+          "pos": "nombre propio femenino"
+        },
+        "antes": {
+          "word": "antes",
+          "meaning": "之前",
+          "en": "before",
+          "es": "con anterioridad en el tiempo",
+          "lemma": "antes",
+          "pos": "adverbio"
+        },
+        "así": {
+          "word": "así",
+          "meaning": "这样",
+          "en": "thus",
+          "es": "de esta manera o modo",
+          "lemma": "así",
+          "pos": "adverbio"
+        },
+        "atención": {
+          "word": "atención",
+          "meaning": "关注",
+          "en": "attention",
+          "es": "cortesía o trato hacia otra persona",
+          "lemma": "atención",
+          "pos": "sustantivo femenino singular"
+        },
+        "aunque": {
+          "word": "aunque",
+          "meaning": "虽然",
+          "en": "although",
+          "es": "conjunción que introduce una concesión o cortapisa",
+          "lemma": "aunque",
+          "pos": "conjunción"
+        },
+        "avisar": {
+          "word": "avisar",
+          "meaning": "通知",
+          "en": "to notify",
+          "es": "dar noticia o advertir de algo a alguien",
+          "lemma": "avisar",
+          "pos": "verbo infinitivo"
+        },
+        "buenos": {
+          "word": "buenos",
+          "meaning": "好",
+          "en": "good",
+          "es": "saludo que se usa por la mañana",
+          "lemma": "bueno",
+          "pos": "adjetivo masculino plural"
+        },
+        "cambiar": {
+          "word": "cambiar",
+          "meaning": "更改",
+          "en": "to change",
+          "es": "dejar una cosa o tomar otra en su lugar, o modificarla",
+          "lemma": "cambiar",
+          "pos": "verbo infinitivo"
+        },
+        "carta": {
+          "word": "carta",
+          "meaning": "菜单",
+          "en": "menu",
+          "es": "lista de platos y bebidas en un restaurante",
+          "lemma": "carta",
+          "pos": "sustantivo femenino singular"
+        },
+        "con": {
+          "word": "con",
+          "meaning": "用，和",
+          "en": "with",
+          "es": "preposición que denota compañía o medio",
+          "lemma": "con",
+          "pos": "preposición"
+        },
+        "confirmar": {
+          "word": "confirmar",
+          "meaning": "确认",
+          "en": "to confirm",
+          "es": "dar seguridad sobre la certeza de algo",
+          "lemma": "confirmar",
+          "pos": "verbo infinitivo"
+        },
+        "confirmarme": {
+          "word": "confirmarme",
+          "meaning": "向我确认",
+          "en": "to confirm to me",
+          "es": "dar seguridad sobre algo a la persona que habla, con verbo en infinitivo y pronombre",
+          "lemma": "confirmar",
+          "pos": "verbo infinitivo con pronombre enclítico"
+        },
+        "conocer": {
+          "word": "conocer",
+          "meaning": "了解",
+          "en": "to know",
+          "es": "tener información o experiencia sobre algo",
+          "lemma": "conocer",
+          "pos": "verbo infinitivo"
+        },
+        "contacto": {
+          "word": "contacto",
+          "meaning": "联系",
+          "en": "contact",
+          "es": "comunicación con alguien",
+          "lemma": "contacto",
+          "pos": "sustantivo masculino singular"
+        },
+        "correo": {
+          "word": "correo",
+          "meaning": "邮件",
+          "en": "mail",
+          "es": "mensaje enviado por vía electrónica o postal",
+          "lemma": "correo",
+          "pos": "sustantivo masculino singular"
+        },
+        "cuatro": {
+          "word": "cuatro",
+          "meaning": "四个",
+          "en": "four",
+          "es": "número cardinal que equivale a 4",
+          "lemma": "cuatro",
+          "pos": "adjetivo numeral cardinal"
+        },
+        "domingo": {
+          "word": "domingo",
+          "meaning": "周日",
+          "en": "Sunday",
+          "es": "séptimo día de la semana",
+          "lemma": "domingo",
+          "pos": "sustantivo masculino singular"
+        },
+        "días": {
+          "word": "días",
+          "meaning": "天",
+          "en": "days",
+          "es": "periodo de veinticuatro horas",
+          "lemma": "día",
+          "pos": "sustantivo masculino plural"
+        },
+        "electrónico": {
+          "word": "electrónico",
+          "meaning": "电子的",
+          "en": "electronic",
+          "es": "relacionado con la electrónica o que funciona mediante ella",
+          "lemma": "electrónico",
+          "pos": "adjetivo masculino singular"
+        },
+        "encuentro": {
+          "word": "encuentro",
+          "meaning": "找到",
+          "en": "I find",
+          "es": "dar con una persona o cosa que se busca, en presente de indicativo",
+          "lemma": "encontrar",
+          "pos": "verbo presente 1ª persona singular"
+        },
+        "esa": {
+          "word": "esa",
+          "meaning": "那个",
+          "en": "that",
+          "es": "demostrativo que indica algo cercano a la persona con quien se habla",
+          "lemma": "ese",
+          "pos": "adjetivo demostrativo femenino singular"
+        },
+        "eso": {
+          "word": "eso",
+          "meaning": "因此（固定搭配 por eso）",
+          "en": "that (therefore)",
+          "es": "pronombre demostrativo neutro que se refiere a algo ya mencionado",
+          "lemma": "eso",
+          "pos": "pronombre demostrativo neutro"
+        },
+        "especial": {
+          "word": "especial",
+          "meaning": "特别的",
+          "en": "special",
+          "es": "que difiere de lo común o general",
+          "lemma": "especial",
+          "pos": "adjetivo singular"
+        },
+        "falta": {
+          "word": "falta",
+          "meaning": "缺少（固定搭配 no hace falta）",
+          "en": "need (it is necessary)",
+          "es": "carencia o necesidad de algo",
+          "lemma": "faltar",
+          "pos": "verbo presente 3ª persona singular"
+        },
+        "gracias": {
+          "word": "gracias",
+          "meaning": "谢谢",
+          "en": "thanks",
+          "es": "expresión de agradecimiento",
+          "lemma": "gracia",
+          "pos": "sustantivo femenino plural"
+        },
+        "hace": {
+          "word": "hace",
+          "meaning": "需要（固定搭配 no hace falta）",
+          "en": "makes (it takes)",
+          "es": "tercera persona de singular del presente de indicativo del verbo hacer",
+          "lemma": "hacer",
+          "pos": "verbo presente 3ª persona singular"
+        },
+        "hay": {
+          "word": "hay",
+          "meaning": "有",
+          "en": "there is / there are",
+          "es": "forma impersonal del verbo haber que expresa existencia",
+          "lemma": "haber",
+          "pos": "verbo impersonal presente"
+        },
+        "he": {
+          "word": "he",
+          "meaning": "（助动词）",
+          "en": "have",
+          "es": "primera persona del singular del presente del verbo auxiliar haber",
+          "lemma": "haber",
+          "pos": "verbo auxiliar presente 1ª persona singular"
+        },
+        "hice": {
+          "word": "hice",
+          "meaning": "做了（预订）",
+          "en": "I made",
+          "es": "primera persona del singular del pretérito perfecto simple del verbo hacer",
+          "lemma": "hacer",
+          "pos": "verbo pretérito indefinido 1ª persona singular"
+        },
+        "hora": {
+          "word": "hora",
+          "meaning": "时间，点钟",
+          "en": "time / hour",
+          "es": "medida de tiempo que equivale a sesenta minutos",
+          "lemma": "hora",
+          "pos": "sustantivo femenino singular"
+        },
+        "horario": {
+          "word": "horario",
+          "meaning": "时间表",
+          "en": "schedule",
+          "es": "tiempo concertado para una actividad",
+          "lemma": "horario",
+          "pos": "sustantivo masculino singular"
+        },
+        "información": {
+          "word": "información",
+          "meaning": "信息",
+          "en": "information",
+          "es": "conjunto de datos sobre algo",
+          "lemma": "información",
+          "pos": "sustantivo femenino singular"
+        },
+        "ingredientes": {
+          "word": "ingredientes",
+          "meaning": "配料",
+          "en": "ingredients",
+          "es": "cada sustancia que entra en la composición de un plato",
+          "lemma": "ingrediente",
+          "pos": "sustantivo masculino plural"
+        },
+        "ir": {
+          "word": "ir",
+          "meaning": "去",
+          "en": "to go",
+          "es": "moverse de un lugar hacia otro",
+          "lemma": "ir",
+          "pos": "verbo infinitivo"
+        },
+        "leche": {
+          "word": "leche",
+          "meaning": "牛奶",
+          "en": "milk",
+          "es": "líquido blanco segregado por las hembras de los mamíferos",
+          "lemma": "leche",
+          "pos": "sustantivo femenino singular"
+        },
+        "llegar": {
+          "word": "llegar",
+          "meaning": "到达",
+          "en": "to arrive",
+          "es": "alcanzar el final de un trayecto o un lugar",
+          "lemma": "llegar",
+          "pos": "verbo infinitivo"
+        },
+        "lácteos": {
+          "word": "lácteos",
+          "meaning": "乳制品",
+          "en": "dairy",
+          "es": "productos elaborados a partir de la leche",
+          "lemma": "lácteo",
+          "pos": "adjetivo / sustantivo masculino plural"
+        },
+        "mantener": {
+          "word": "mantener",
+          "meaning": "保持",
+          "en": "to keep / maintain",
+          "es": "hacer que algo se conserve en su ser o estado",
+          "lemma": "mantener",
+          "pos": "verbo infinitivo"
+        },
+        "me": {
+          "word": "me",
+          "meaning": "我（宾格/与格）",
+          "en": "me / myself",
+          "es": "pronombre personal átono de primera persona singular",
+          "lemma": "yo",
+          "pos": "pronombre personal átono"
+        },
+        "mediodía": {
+          "word": "mediodía",
+          "meaning": "中午",
+          "en": "noon",
+          "es": "momento en que el sol está en el punto más alto, a las doce de la mañana",
+          "lemma": "mediodía",
+          "pos": "sustantivo masculino singular"
+        },
+        "mesa": {
+          "word": "mesa",
+          "meaning": "桌子",
+          "en": "table",
+          "es": "mueble formado por un tablero horizontal sostenido por pies",
+          "lemma": "mesa",
+          "pos": "sustantivo femenino singular"
+        },
+        "mirado": {
+          "word": "mirado",
+          "meaning": "看过",
+          "en": "looked at",
+          "es": "participio del verbo mirar",
+          "lemma": "mirar",
+          "pos": "verbo participio masculino singular"
+        },
+        "mis": {
+          "word": "mis",
+          "meaning": "我的",
+          "en": "my",
+          "es": "adjetivo posesivo de primera persona plural",
+          "lemma": "mi",
+          "pos": "adjetivo posesivo plural"
+        },
+        "misma": {
+          "word": "misma",
+          "meaning": "同一的",
+          "en": "same",
+          "es": "que no es otro u otra, idéntico",
+          "lemma": "mismo",
+          "pos": "adjetivo demostrativo femenino singular"
         }
       },
       "dict": {
@@ -18069,7 +18453,55 @@
         "las": "阴性复数定冠词；她们/它们（直接宾语）",
         "los": "阳性复数定冠词；他们/它们（直接宾语）",
         "un": "一个；某个",
-        "una": "一个；某个（阴性）"
+        "una": "一个；某个（阴性）",
+        "además": "另外",
+        "ahora": "现在",
+        "algunos": "一些",
+        "amigos": "朋友",
+        "ana": "安娜",
+        "antes": "之前",
+        "así": "这样",
+        "atención": "关注",
+        "aunque": "虽然",
+        "avisar": "通知",
+        "buenos": "好",
+        "cambiar": "更改",
+        "carta": "菜单",
+        "con": "用，和",
+        "confirmar": "确认",
+        "confirmarme": "向我确认",
+        "conocer": "了解",
+        "contacto": "联系",
+        "correo": "邮件",
+        "cuatro": "四个",
+        "domingo": "周日",
+        "días": "天",
+        "electrónico": "电子的",
+        "encuentro": "找到",
+        "esa": "那个",
+        "eso": "因此（固定搭配 por eso）",
+        "especial": "特别的",
+        "falta": "缺少（固定搭配 no hace falta）",
+        "gracias": "谢谢",
+        "hace": "需要（固定搭配 no hace falta）",
+        "hay": "有",
+        "he": "（助动词）",
+        "hice": "做了（预订）",
+        "hora": "时间，点钟",
+        "horario": "时间表",
+        "información": "信息",
+        "ingredientes": "配料",
+        "ir": "去",
+        "leche": "牛奶",
+        "llegar": "到达",
+        "lácteos": "乳制品",
+        "mantener": "保持",
+        "me": "我（宾格/与格）",
+        "mediodía": "中午",
+        "mesa": "桌子",
+        "mirado": "看过",
+        "mis": "我的",
+        "misma": "同一的"
       },
       "library": "core",
       "core_key": "A2:7",
@@ -21170,10 +21602,10 @@
   },
   "core_rotation_v34": 4,
   "teaching_api": {
-    "date": "2026-12-09",
-    "calls": 5,
-    "core": 2,
-    "news": 3
+    "date": "2026-12-10",
+    "calls": 2,
+    "core": 1,
+    "news": 1
   },
   "course_status_v34": {
     "authored_total": 30,
@@ -21191,22 +21623,22 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-09T21:00:31.530000+00:00",
+    "run_at": "2026-12-10T01:05:48.260281+00:00",
     "new_published": 0,
     "new_ids": [],
     "pending": 11,
-    "api_remaining": 0,
-    "api_error": "",
-    "next_retry_utc": null
+    "api_remaining": 3,
+    "api_error": "HTTP 503",
+    "next_retry_utc": "2026-12-10T01:35:48.117627+00:00"
   },
   "api_health_v41": {
     "last_model": "gemini-3.8-flash",
     "last_scope": "news",
-    "last_attempt": "2026-12-09T20:58:26.505913+00:00",
-    "consecutive_failures": 0,
-    "retry_after": 0,
-    "last_error": "",
-    "last_http": 200,
-    "last_success": "2026-12-09T21:00:31.369507+00:00"
+    "last_attempt": "2026-12-10T01:05:46.238998+00:00",
+    "consecutive_failures": 1,
+    "retry_after": 1796866548.117627,
+    "last_error": "HTTP 503",
+    "last_http": 503,
+    "last_success": "2026-12-10T01:05:43.804234+00:00"
   }
 }
