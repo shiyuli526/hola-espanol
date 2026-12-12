@@ -20458,6 +20458,262 @@
   "audio_recovery_v29": true,
   "teaching_pending": [
     {
+      "level": "B1",
+      "genre": "report",
+      "title": "课程 B1-02：为什么学一项技能不能只看教程",
+      "esTitle": "De entender a saber hacer",
+      "pairs": [
+        [
+          "En un taller imaginario de fotografía, dos participantes reciben la misma explicación sobre cómo utilizar la luz para retratar a una persona junto a una ventana.",
+          "在一个虚构的摄影工作坊里，两位参加者听了同样的讲解，学习怎样利用光线为窗边的人拍照。"
+        ],
+        [
+          "Uno de ellos toma apuntes detallados, mientras que la otra decide probar inmediatamente lo que acaba de escuchar con su cámara.",
+          "其中一位记下详细笔记，另一位则决定立刻用相机尝试刚听到的内容。"
+        ],
+        [
+          "Cuando ambos comparan sus fotografías, descubren dificultades que no habían aparecido durante la explicación inicial del profesor.",
+          "当两人比较照片时，他们发现了老师最初讲解时没有出现的困难。"
+        ],
+        [
+          "Por ejemplo, la luz puede resultar demasiado fuerte si la persona se coloca muy cerca del cristal, aunque la habitación parezca oscura.",
+          "例如，即使房间看起来很暗，如果拍摄对象离窗玻璃太近，光线也可能显得太强。"
+        ],
+        [
+          "El profesor les propone que cambien una sola cosa cada vez y observen qué ocurre antes de modificar otro elemento de la escena.",
+          "老师建议他们每次只改变一个条件，观察结果后再调整画面的其他元素。"
+        ],
+        [
+          "A medida que avanzan, los participantes empiezan a relacionar las ideas del curso con las decisiones concretas que toman al hacer una foto.",
+          "随着练习推进，参加者开始把课程理念和拍照时所做的具体决定联系起来。"
+        ],
+        [
+          "La persona que había tomado apuntes descubre que algunas de sus notas son difíciles de aplicar sin ejemplos, y añade comentarios sobre sus propios errores.",
+          "原先记笔记的人发现，自己的一些笔记缺少例子时很难应用，于是补上了关于自身错误的备注。"
+        ],
+        [
+          "Su compañera, en cambio, se da cuenta de que hacer muchas fotos no basta si no se detiene a comparar los resultados.",
+          "而她的伙伴意识到，如果不花时间比较结果，仅仅拍很多照片是不够的。"
+        ],
+        [
+          "Este caso permite distinguir entre comprender una explicación y ser capaz de utilizarla en una situación nueva, cuando no hay nadie que indique el siguiente paso.",
+          "这个案例有助于区分听懂讲解和能够在无人提示下一步的新情境中运用知识。"
+        ],
+        [
+          "Por eso, al terminar el taller, el objetivo no es repetir las palabras del profesor, sino explicar por qué se ha elegido una determinada solución.",
+          "因此，工作坊结束时的目标不是重复老师的话，而是说明为什么选择某个具体方案。"
+        ]
+      ],
+      "grammar": "目标：说明过程并总结观点。① mientras que / en cambio 对比两人的行为；② no basta si… 与 no es…, sino… 表示必要条件和纠正。语块：tomar apuntes 记笔记；llevar a la práctica 付诸实践；detenerse a comparar 停下来比较；relacionar… con… 将……与……联系。迁移：Elige una habilidad que estudias y explica qué sabes y qué necesitas practicar.",
+      "questions": [
+        {
+          "q": "¿Qué método propone el profesor para mejorar las fotos?",
+          "options": [
+            "Cambiar toda la escena al mismo tiempo.",
+            "Cambiar un elemento cada vez y observar el resultado.",
+            "Memorizar la explicación sin hacer fotos."
+          ],
+          "answer": 1,
+          "evidence": "cambien una sola cosa cada vez y observen qué ocurre"
+        },
+        {
+          "q": "¿Qué descubre la participante que practica con la cámara?",
+          "options": [
+            "Que necesita comparar los resultados, no solo hacer fotos.",
+            "Que los apuntes nunca sirven.",
+            "Que la fotografía no requiere decisiones."
+          ],
+          "answer": 0,
+          "evidence": "hacer muchas fotos no basta si no se detiene a comparar los resultados"
+        },
+        {
+          "q": "¿Cuál es la idea principal?",
+          "options": [
+            "La fotografía solo se aprende con un buen equipo.",
+            "Los talleres deben evitar explicaciones teóricas.",
+            "Aplicar lo aprendido requiere práctica acompañada de reflexión."
+          ],
+          "answer": 2,
+          "evidence": "el objetivo no es repetir las palabras del profesor, sino explicar por qué se ha elegido una determinada solución"
+        }
+      ],
+      "course": {
+        "level": "B1",
+        "sequence": 1,
+        "unit": 1,
+        "cycle": 1,
+        "phase": "transfer",
+        "unit_title": "Connected narration",
+        "grammar": "past tense contrasts and temporal links",
+        "theme": "a turning point in learning a skill",
+        "expressions": "darse cuenta; a medida que; acabar por; desde entonces",
+        "review_expressions": "",
+        "objective": "Reuse earlier targets in a different situation"
+      },
+      "lexicon": {
+        "y": {
+          "meaning": "和",
+          "en": "and",
+          "es": "Une palabras o ideas.",
+          "lemma": "y",
+          "pos": "conjunción"
+        },
+        "sin": {
+          "lemma": "sin",
+          "pos": "preposición",
+          "meaning": "没有；不……",
+          "en": "without",
+          "es": "Indica ausencia de algo o de una acción."
+        },
+        "dos": {
+          "lemma": "dos",
+          "pos": "numeral cardinal",
+          "meaning": "二；两个",
+          "en": "two",
+          "es": "Número que sigue al uno."
+        },
+        "muy": {
+          "lemma": "muy",
+          "pos": "adverbio de grado",
+          "meaning": "很；非常",
+          "en": "very",
+          "es": "Intensifica el significado de un adjetivo o adverbio."
+        },
+        "de": {
+          "lemma": "de",
+          "pos": "preposición",
+          "meaning": "的；从；用于固定搭配",
+          "en": "of; from; in fixed expressions",
+          "es": "Relaciona elementos, indica origen, pertenencia u otras relaciones."
+        },
+        "a": {
+          "lemma": "a",
+          "pos": "preposición",
+          "meaning": "向；到；在（时间）；引出补语",
+          "en": "to; at; marks certain complements",
+          "es": "Indica destino, hora o introduce determinados complementos."
+        },
+        "en": {
+          "lemma": "en",
+          "pos": "preposición",
+          "meaning": "在；用；处于",
+          "en": "in; on; at; by",
+          "es": "Indica lugar, situación, medio u otras relaciones."
+        },
+        "no": {
+          "lemma": "no",
+          "pos": "adverbio de negación",
+          "meaning": "不；没有；不是",
+          "en": "no; not",
+          "es": "Niega una afirmación, acción o idea."
+        },
+        "el": {
+          "lemma": "el",
+          "pos": "artículo determinado masculino singular",
+          "meaning": "阳性单数定冠词",
+          "en": "the",
+          "es": "Determina un nombre masculino singular."
+        },
+        "la": {
+          "lemma": "el / la",
+          "pos": "artículo determinado o pronombre átono femenino",
+          "meaning": "阴性定冠词；她/它（直接宾语代词）",
+          "en": "the; her; it",
+          "es": "Determina un nombre femenino o sustituye un complemento directo femenino."
+        },
+        "las": {
+          "lemma": "el / la",
+          "pos": "artículo determinado o pronombre átono femenino plural",
+          "meaning": "阴性复数定冠词；她们/它们（直接宾语）",
+          "en": "the; them",
+          "es": "Determina nombres femeninos plurales o sustituye un complemento directo femenino plural."
+        },
+        "los": {
+          "lemma": "el",
+          "pos": "artículo determinado o pronombre átono masculino plural",
+          "meaning": "阳性复数定冠词；他们/它们（直接宾语）",
+          "en": "the; them",
+          "es": "Determina nombres masculinos plurales o sustituye un complemento directo masculino plural."
+        },
+        "un": {
+          "lemma": "uno",
+          "pos": "artículo indeterminado masculino singular",
+          "meaning": "一个；某个",
+          "en": "a; one",
+          "es": "Introduce un nombre masculino singular no identificado o indica una unidad."
+        },
+        "una": {
+          "lemma": "uno",
+          "pos": "artículo indeterminado femenino singular",
+          "meaning": "一个；某个（阴性）",
+          "en": "a; one",
+          "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
+        }
+      },
+      "dict": {
+        "y": "和",
+        "sin": "没有；不……",
+        "dos": "二；两个",
+        "muy": "很；非常",
+        "de": "的；从；用于固定搭配",
+        "a": "向；到；在（时间）；引出补语",
+        "en": "在；用；处于",
+        "no": "不；没有；不是",
+        "el": "阳性单数定冠词",
+        "la": "阴性定冠词；她/它（直接宾语代词）",
+        "las": "阴性复数定冠词；她们/它们（直接宾语）",
+        "los": "阳性复数定冠词；他们/它们（直接宾语）",
+        "un": "一个；某个",
+        "una": "一个；某个（阴性）"
+      },
+      "library": "core",
+      "core_key": "B1:1",
+      "_rich_v32": true,
+      "id": "core-b1-02",
+      "source": {
+        "name": "原创固定课程 · CEFR/PCIC分级参考（非新闻）",
+        "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm",
+        "date": "2026-11-26"
+      },
+      "cover": "covers/culture.svg",
+      "quality": {
+        "rubric": "CEFR/PCIC-inspired; ChatGPT-authored and self-edited; not independently certified",
+        "estimated_level": "B1",
+        "authored": true
+      },
+      "_reviewed": true,
+      "_source": {
+        "kind": "original",
+        "name": "原创教学",
+        "title": "De entender a saber hacer",
+        "course": {
+          "level": "B1",
+          "sequence": 1,
+          "unit": 1,
+          "cycle": 1,
+          "phase": "transfer",
+          "unit_title": "Connected narration",
+          "grammar": "past tense contrasts and temporal links",
+          "theme": "a turning point in learning a skill",
+          "expressions": "darse cuenta; a medida que; acabar por; desde entonces",
+          "review_expressions": "",
+          "objective": "Reuse earlier targets in a different situation"
+        }
+      },
+      "audio": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
       "level": "B2",
       "genre": "analysis",
       "title": "课程 B2-01：公共空间应该怎样服务不同人群",
@@ -20994,96 +21250,96 @@
     },
     {
       "level": "B1",
-      "genre": "report",
-      "title": "课程 B1-02：为什么学一项技能不能只看教程",
-      "esTitle": "De entender a saber hacer",
+      "genre": "account",
+      "title": "课程 B1-03：一次因为沟通不清而发生的误会",
+      "esTitle": "El mensaje que faltaba",
       "pairs": [
         [
-          "En un taller imaginario de fotografía, dos participantes reciben la misma explicación sobre cómo utilizar la luz para retratar a una persona junto a una ventana.",
-          "在一个虚构的摄影工作坊里，两位参加者听了同样的讲解，学习怎样利用光线为窗边的人拍照。"
+          "El día antes de una presentación, Nuria envió a sus compañeros un mensaje para decirles que prefería reunirse un poco antes de la hora habitual.",
+          "汇报前一天，努丽娅给同伴发消息，说希望比平时稍早一点见面。"
         ],
         [
-          "Uno de ellos toma apuntes detallados, mientras que la otra decide probar inmediatamente lo que acaba de escuchar con su cámara.",
-          "其中一位记下详细笔记，另一位则决定立刻用相机尝试刚听到的内容。"
+          "Como todos conocían el horario de clase, pensó que no hacía falta añadir más detalles y volvió a preparar las diapositivas.",
+          "因为大家都知道上课时间，她觉得没必要补充细节，于是继续准备幻灯片。"
         ],
         [
-          "Cuando ambos comparan sus fotografías, descubren dificultades que no habían aparecido durante la explicación inicial del profesor.",
-          "当两人比较照片时，他们发现了老师最初讲解时没有出现的困难。"
+          "A la mañana siguiente llegó al aula a las nueve, pero solo encontró a uno de los tres compañeros de su grupo.",
+          "第二天早上她九点到教室，却只遇到三位组员中的一位。"
         ],
         [
-          "Por ejemplo, la luz puede resultar demasiado fuerte si la persona se coloca muy cerca del cristal, aunque la habitación parezca oscura.",
-          "例如，即使房间看起来很暗，如果拍摄对象离窗玻璃太近，光线也可能显得太强。"
+          "Al llamar a los demás, descubrió que uno había entendido que debían quedar a las nueve y media y el otro esperaba un nuevo mensaje.",
+          "打电话给其他人后，她发现一个人理解为九点半见，另一个在等待新的消息。"
         ],
         [
-          "El profesor les propone que cambien una sola cosa cada vez y observen qué ocurre antes de modificar otro elemento de la escena.",
-          "老师建议他们每次只改变一个条件，观察结果后再调整画面的其他元素。"
+          "Al principio Nuria se enfadó porque había dedicado muchas horas al trabajo y quería comprobar que todo funcionaba antes de la presentación.",
+          "起初努丽娅很生气，因为她在任务上投入很多时间，希望汇报前确认一切运转正常。"
         ],
         [
-          "A medida que avanzan, los participantes empiezan a relacionar las ideas del curso con las decisiones concretas que toman al hacer una foto.",
-          "随着练习推进，参加者开始把课程理念和拍照时所做的具体决定联系起来。"
+          "Sin embargo, cuando volvió a leer su propio mensaje, se dio cuenta de que ella tampoco había indicado una hora concreta.",
+          "然而，再读自己的消息时，她发现自己也没有明确写出时间。"
         ],
         [
-          "La persona que había tomado apuntes descubre que algunas de sus notas son difíciles de aplicar sin ejemplos, y añade comentarios sobre sus propios errores.",
-          "原先记笔记的人发现，自己的一些笔记缺少例子时很难应用，于是补上了关于自身错误的备注。"
+          "En lugar de discutir por teléfono, propuso una videollamada de cinco minutos para decidir qué partes del trabajo podían revisar por separado.",
+          "她没有在电话里争论，而是建议进行五分钟视频通话，决定哪些部分可以分开检查。"
         ],
         [
-          "Su compañera, en cambio, se da cuenta de que hacer muchas fotos no basta si no se detiene a comparar los resultados.",
-          "而她的伙伴意识到，如果不花时间比较结果，仅仅拍很多照片是不够的。"
+          "Mientras dos compañeros comprobaban las imágenes, los otros revisaron el orden de las diapositivas y prepararon las respuestas a posibles preguntas.",
+          "两位组员检查图片时，另外两位核对了幻灯片顺序，并准备可能问题的答案。"
         ],
         [
-          "Este caso permite distinguir entre comprender una explicación y ser capaz de utilizarla en una situación nueva, cuando no hay nadie que indique el siguiente paso.",
-          "这个案例有助于区分听懂讲解和能够在无人提示下一步的新情境中运用知识。"
+          "Finalmente consiguieron reunirse antes de clase y pudieron presentar el trabajo sin problemas, aunque tuvieron menos tiempo para practicar de lo previsto.",
+          "最后，他们在课前成功集合，顺利汇报了任务，尽管练习时间比预期少。"
         ],
         [
-          "Por eso, al terminar el taller, el objetivo no es repetir las palabras del profesor, sino explicar por qué se ha elegido una determinada solución.",
-          "因此，工作坊结束时的目标不是重复老师的话，而是说明为什么选择某个具体方案。"
+          "Desde entonces, Nuria confirma por escrito la hora, el lugar y el objetivo de cada reunión; no da por hecho que los demás hayan entendido lo mismo.",
+          "从那以后，努丽娅会书面确认每次会议的时间、地点和目标，不再想当然地认为其他人的理解相同。"
         ]
       ],
-      "grammar": "目标：说明过程并总结观点。① mientras que / en cambio 对比两人的行为；② no basta si… 与 no es…, sino… 表示必要条件和纠正。语块：tomar apuntes 记笔记；llevar a la práctica 付诸实践；detenerse a comparar 停下来比较；relacionar… con… 将……与……联系。迁移：Elige una habilidad que estudias y explica qué sabes y qué necesitas practicar.",
+      "grammar": "目标：叙述误解并解释解决策略。① había entendido/había indicado 表示先于发现的过去动作（否定时相应理解）。② en lugar de + 原形；aunque 引出限制。语块：hacer falta 有必要；dar por hecho 想当然；por separado 分开；de lo previsto 比预计的。迁移：用 Al principio…, sin embargo…, finalmente… 讲一次解决沟通问题的经历。",
       "questions": [
         {
-          "q": "¿Qué método propone el profesor para mejorar las fotos?",
+          "q": "¿Qué provocó principalmente el problema?",
           "options": [
-            "Cambiar toda la escena al mismo tiempo.",
-            "Cambiar un elemento cada vez y observar el resultado.",
-            "Memorizar la explicación sin hacer fotos."
-          ],
-          "answer": 1,
-          "evidence": "cambien una sola cosa cada vez y observen qué ocurre"
-        },
-        {
-          "q": "¿Qué descubre la participante que practica con la cámara?",
-          "options": [
-            "Que necesita comparar los resultados, no solo hacer fotos.",
-            "Que los apuntes nunca sirven.",
-            "Que la fotografía no requiere decisiones."
-          ],
-          "answer": 0,
-          "evidence": "hacer muchas fotos no basta si no se detiene a comparar los resultados"
-        },
-        {
-          "q": "¿Cuál es la idea principal?",
-          "options": [
-            "La fotografía solo se aprende con un buen equipo.",
-            "Los talleres deben evitar explicaciones teóricas.",
-            "Aplicar lo aprendido requiere práctica acompañada de reflexión."
+            "Los compañeros no habían preparado nada.",
+            "La clase cambió de aula sin aviso.",
+            "El mensaje no indicaba una hora exacta."
           ],
           "answer": 2,
-          "evidence": "el objetivo no es repetir las palabras del profesor, sino explicar por qué se ha elegido una determinada solución"
+          "evidence": "ella tampoco había indicado una hora concreta"
+        },
+        {
+          "q": "¿Cómo reorganizaron el trabajo antes de reunirse?",
+          "options": [
+            "Dividieron las comprobaciones en tareas.",
+            "Cancelaron la presentación.",
+            "Esperaron sin hacer nada hasta la clase."
+          ],
+          "answer": 0,
+          "evidence": "qué partes del trabajo podían revisar por separado"
+        },
+        {
+          "q": "¿Qué aprendizaje aplica Nuria desde entonces?",
+          "options": [
+            "Evita enviar mensajes a los compañeros.",
+            "Confirma explícitamente los detalles de las reuniones.",
+            "Solo acepta reuniones por videollamada."
+          ],
+          "answer": 1,
+          "evidence": "Nuria confirma por escrito la hora, el lugar y el objetivo de cada reunión"
         }
       ],
       "course": {
         "level": "B1",
-        "sequence": 1,
+        "sequence": 2,
         "unit": 1,
         "cycle": 1,
-        "phase": "transfer",
+        "phase": "retrieve",
         "unit_title": "Connected narration",
         "grammar": "past tense contrasts and temporal links",
-        "theme": "a turning point in learning a skill",
+        "theme": "explaining how a misunderstanding was resolved",
         "expressions": "darse cuenta; a medida que; acabar por; desde entonces",
         "review_expressions": "",
-        "objective": "Reuse earlier targets in a different situation"
+        "objective": "Integrate unit targets and previous knowledge in a new task"
       },
       "lexicon": {
         "y": {
@@ -21092,6 +21348,13 @@
           "es": "Une palabras o ideas.",
           "lemma": "y",
           "pos": "conjunción"
+        },
+        "pero": {
+          "lemma": "pero",
+          "pos": "conjunción",
+          "meaning": "但是",
+          "en": "but",
+          "es": "Introduce una idea que contrasta con la anterior."
         },
         "sin": {
           "lemma": "sin",
@@ -21106,13 +21369,6 @@
           "meaning": "二；两个",
           "en": "two",
           "es": "Número que sigue al uno."
-        },
-        "muy": {
-          "lemma": "muy",
-          "pos": "adverbio de grado",
-          "meaning": "很；非常",
-          "en": "very",
-          "es": "Intensifica el significado de un adjetivo o adverbio."
         },
         "de": {
           "lemma": "de",
@@ -21187,9 +21443,9 @@
       },
       "dict": {
         "y": "和",
+        "pero": "但是",
         "sin": "没有；不……",
         "dos": "二；两个",
-        "muy": "很；非常",
         "de": "的；从；用于固定搭配",
         "a": "向；到；在（时间）；引出补语",
         "en": "在；用；处于",
@@ -21202,9 +21458,9 @@
         "una": "一个；某个（阴性）"
       },
       "library": "core",
-      "core_key": "B1:1",
+      "core_key": "B1:2",
       "_rich_v32": true,
-      "id": "core-b1-02",
+      "id": "core-b1-03",
       "source": {
         "name": "原创固定课程 · CEFR/PCIC分级参考（非新闻）",
         "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm",
@@ -21220,19 +21476,19 @@
       "_source": {
         "kind": "original",
         "name": "原创教学",
-        "title": "De entender a saber hacer",
+        "title": "El mensaje que faltaba",
         "course": {
           "level": "B1",
-          "sequence": 1,
+          "sequence": 2,
           "unit": 1,
           "cycle": 1,
-          "phase": "transfer",
+          "phase": "retrieve",
           "unit_title": "Connected narration",
           "grammar": "past tense contrasts and temporal links",
-          "theme": "a turning point in learning a skill",
+          "theme": "explaining how a misunderstanding was resolved",
           "expressions": "darse cuenta; a medida que; acabar por; desde entonces",
           "review_expressions": "",
-          "objective": "Reuse earlier targets in a different situation"
+          "objective": "Integrate unit targets and previous knowledge in a new task"
         }
       },
       "audio": [
@@ -21794,95 +22050,95 @@
     {
       "level": "B1",
       "genre": "account",
-      "title": "课程 B1-03：一次因为沟通不清而发生的误会",
-      "esTitle": "El mensaje que faltaba",
+      "title": "课程 B1-04：图书馆不只是借书的地方",
+      "esTitle": "Una biblioteca, muchas formas de aprender",
       "pairs": [
         [
-          "El día antes de una presentación, Nuria envió a sus compañeros un mensaje para decirles que prefería reunirse un poco antes de la hora habitual.",
-          "汇报前一天，努丽娅给同伴发消息，说希望比平时稍早一点见面。"
+          "Cuando Adrián se mudó a un barrio nuevo, buscaba un lugar tranquilo donde estudiar sin tener que comprar algo cada vez que se sentaba.",
+          "阿德里安搬到新街区后，想找一个能安静学习、又不必每次坐下都消费的地方。"
         ],
         [
-          "Como todos conocían el horario de clase, pensó que no hacía falta añadir más detalles y volvió a preparar las diapositivas.",
-          "因为大家都知道上课时间，她觉得没必要补充细节，于是继续准备幻灯片。"
+          "Una vecina le habló de la biblioteca del barrio, que hasta entonces solo conocía por haber pasado varias veces por delante de su puerta.",
+          "一位邻居向他介绍了社区图书馆，此前他只因为多次经过门口而知道它。"
         ],
         [
-          "A la mañana siguiente llegó al aula a las nueve, pero solo encontró a uno de los tres compañeros de su grupo.",
-          "第二天早上她九点到教室，却只遇到三位组员中的一位。"
+          "La primera vez que entró, preguntó qué documentos necesitaba para obtener una tarjeta y qué horario tenía la sala de estudio.",
+          "他第一次进去时，询问办理借书证需要哪些文件，以及自习室的开放时间。"
         ],
         [
-          "Al llamar a los demás, descubrió que uno había entendido que debían quedar a las nueve y media y el otro esperaba un nuevo mensaje.",
-          "打电话给其他人后，她发现一个人理解为九点半见，另一个在等待新的消息。"
+          "La bibliotecaria le explicó cómo consultar el catálogo y le enseñó una sección donde había libros en varios idiomas, incluidos algunos de lectura fácil.",
+          "图书管理员告诉他如何查阅目录，还带他参观了一个多语言书籍区，其中包括一些简易读物。"
         ],
         [
-          "Al principio Nuria se enfadó porque había dedicado muchas horas al trabajo y quería comprobar que todo funcionaba antes de la presentación.",
-          "起初努丽娅很生气，因为她在任务上投入很多时间，希望汇报前确认一切运转正常。"
+          "Adrián eligió un libro corto de viajes, pero también encontró una actividad que consistía en comentar un cuento con otras personas del barrio.",
+          "阿德里安挑了一本简短的旅行书，还发现了一项与街区其他人一起讨论短故事的活动。"
         ],
         [
-          "Sin embargo, cuando volvió a leer su propio mensaje, se dio cuenta de que ella tampoco había indicado una hora concreta.",
-          "然而，再读自己的消息时，她发现自己也没有明确写出时间。"
+          "En la primera sesión se sorprendió al escuchar interpretaciones distintas de una escena que a él le había parecido muy sencilla.",
+          "第一次活动中，他听到大家对一个自己认为很简单的场景有不同解读，感到很惊讶。"
         ],
         [
-          "En lugar de discutir por teléfono, propuso una videollamada de cinco minutos para decidir qué partes del trabajo podían revisar por separado.",
-          "她没有在电话里争论，而是建议进行五分钟视频通话，决定哪些部分可以分开检查。"
+          "Una participante relacionó el cuento con su infancia y otra explicó una palabra que podía tener varios significados según el contexto.",
+          "一位参加者把故事与童年联系起来，另一位解释了一个根据语境可能有多种含义的词。"
         ],
         [
-          "Mientras dos compañeros comprobaban las imágenes, los otros revisaron el orden de las diapositivas y prepararon las respuestas a posibles preguntas.",
-          "两位组员检查图片时，另外两位核对了幻灯片顺序，并准备可能问题的答案。"
+          "A diferencia de sus horas de estudio individual, aquella conversación le permitió descubrir preguntas que él no se había planteado durante la lectura.",
+          "与独自学习的时间不同，那次对话让他发现了自己阅读时没有考虑过的问题。"
         ],
         [
-          "Finalmente consiguieron reunirse antes de clase y pudieron presentar el trabajo sin problemas, aunque tuvieron menos tiempo para practicar de lo previsto.",
-          "最后，他们在课前成功集合，顺利汇报了任务，尽管练习时间比预期少。"
+          "Desde entonces utiliza la biblioteca tanto para trabajar por su cuenta como para acercarse a nuevas formas de aprender con otros.",
+          "从那以后，他既在图书馆独立学习，也在那里接触与他人一起学习的新方式。"
         ],
         [
-          "Desde entonces, Nuria confirma por escrito la hora, el lugar y el objetivo de cada reunión; no da por hecho que los demás hayan entendido lo mismo.",
-          "从那以后，努丽娅会书面确认每次会议的时间、地点和目标，不再想当然地认为其他人的理解相同。"
+          "No todas las bibliotecas ofrecen los mismos servicios, pero la experiencia de Adrián muestra por qué merece la pena preguntar qué actividades hay disponibles.",
+          "并非所有图书馆都提供相同服务，但阿德里安的经历说明了为什么值得询问有哪些活动。"
         ]
       ],
-      "grammar": "目标：叙述误解并解释解决策略。① había entendido/había indicado 表示先于发现的过去动作（否定时相应理解）。② en lugar de + 原形；aunque 引出限制。语块：hacer falta 有必要；dar por hecho 想当然；por separado 分开；de lo previsto 比预计的。迁移：用 Al principio…, sin embargo…, finalmente… 讲一次解决沟通问题的经历。",
+      "grammar": "目标：用关系从句描述地点和活动，区分不同学习方式。① donde + 从句描述场所；una palabra que podía tener… 中 que 指代前面的名词。② tanto… como… 表示两者都；a diferencia de 引出比较。语块：consultar el catálogo 查阅目录；lectura fácil 简易读物；por su cuenta 独立地；merecer la pena 值得。迁移：Describe un lugar que utilizas para aprender y explica qué otras posibilidades ofrece. 故事虚构，具体馆藏及服务请查询实际图书馆。",
       "questions": [
         {
-          "q": "¿Qué provocó principalmente el problema?",
+          "q": "¿Por qué buscaba Adrián un lugar como la biblioteca?",
           "options": [
-            "Los compañeros no habían preparado nada.",
-            "La clase cambió de aula sin aviso.",
-            "El mensaje no indicaba una hora exacta."
-          ],
-          "answer": 2,
-          "evidence": "ella tampoco había indicado una hora concreta"
-        },
-        {
-          "q": "¿Cómo reorganizaron el trabajo antes de reunirse?",
-          "options": [
-            "Dividieron las comprobaciones en tareas.",
-            "Cancelaron la presentación.",
-            "Esperaron sin hacer nada hasta la clase."
+            "Quería estudiar tranquilo sin tener que consumir.",
+            "Quería vender libros usados.",
+            "Buscaba un puesto de trabajo."
           ],
           "answer": 0,
-          "evidence": "qué partes del trabajo podían revisar por separado"
+          "evidence": "un lugar tranquilo donde estudiar sin tener que comprar algo"
         },
         {
-          "q": "¿Qué aprendizaje aplica Nuria desde entonces?",
+          "q": "¿Qué le aportó la actividad de lectura?",
           "options": [
-            "Evita enviar mensajes a los compañeros.",
-            "Confirma explícitamente los detalles de las reuniones.",
-            "Solo acepta reuniones por videollamada."
+            "Un curso obligatorio de fotografía.",
+            "Nuevas interpretaciones y preguntas.",
+            "La posibilidad de no leer nunca más."
           ],
           "answer": 1,
-          "evidence": "Nuria confirma por escrito la hora, el lugar y el objetivo de cada reunión"
+          "evidence": "descubrir preguntas que él no se había planteado durante la lectura"
+        },
+        {
+          "q": "¿Qué advertencia aparece al final?",
+          "options": [
+            "Todas cierran a la misma hora.",
+            "Solo los estudiantes pueden participar.",
+            "Los servicios varían entre bibliotecas."
+          ],
+          "answer": 2,
+          "evidence": "No todas las bibliotecas ofrecen los mismos servicios"
         }
       ],
       "course": {
         "level": "B1",
-        "sequence": 2,
-        "unit": 1,
+        "sequence": 3,
+        "unit": 2,
         "cycle": 1,
-        "phase": "retrieve",
-        "unit_title": "Connected narration",
-        "grammar": "past tense contrasts and temporal links",
-        "theme": "explaining how a misunderstanding was resolved",
-        "expressions": "darse cuenta; a medida que; acabar por; desde entonces",
-        "review_expressions": "",
-        "objective": "Integrate unit targets and previous knowledge in a new task"
+        "phase": "introduce",
+        "unit_title": "Culture and discovery",
+        "grammar": "relative clauses and accessible explanation",
+        "theme": "a library experience",
+        "expressions": "dar a conocer; acercarse a; a diferencia de; servir para",
+        "review_expressions": "darse cuenta; a medida que; acabar por; desde entonces",
+        "objective": "Introduce target expressions naturally"
       },
       "lexicon": {
         "y": {
@@ -21906,12 +22162,19 @@
           "en": "without",
           "es": "Indica ausencia de algo o de una acción."
         },
-        "dos": {
-          "lemma": "dos",
-          "pos": "numeral cardinal",
-          "meaning": "二；两个",
-          "en": "two",
-          "es": "Número que sigue al uno."
+        "hasta": {
+          "lemma": "hasta",
+          "pos": "preposición",
+          "meaning": "直到；到",
+          "en": "until; to",
+          "es": "Indica un límite espacial o temporal."
+        },
+        "muy": {
+          "lemma": "muy",
+          "pos": "adverbio de grado",
+          "meaning": "很；非常",
+          "en": "very",
+          "es": "Intensifica el significado de un adjetivo o adverbio."
         },
         "de": {
           "lemma": "de",
@@ -21988,7 +22251,8 @@
         "y": "和",
         "pero": "但是",
         "sin": "没有；不……",
-        "dos": "二；两个",
+        "hasta": "直到；到",
+        "muy": "很；非常",
         "de": "的；从；用于固定搭配",
         "a": "向；到；在（时间）；引出补语",
         "en": "在；用；处于",
@@ -22001,9 +22265,9 @@
         "una": "一个；某个（阴性）"
       },
       "library": "core",
-      "core_key": "B1:2",
+      "core_key": "B1:3",
       "_rich_v32": true,
-      "id": "core-b1-03",
+      "id": "core-b1-04",
       "source": {
         "name": "原创固定课程 · CEFR/PCIC分级参考（非新闻）",
         "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm",
@@ -22019,19 +22283,19 @@
       "_source": {
         "kind": "original",
         "name": "原创教学",
-        "title": "El mensaje que faltaba",
+        "title": "Una biblioteca, muchas formas de aprender",
         "course": {
           "level": "B1",
-          "sequence": 2,
-          "unit": 1,
+          "sequence": 3,
+          "unit": 2,
           "cycle": 1,
-          "phase": "retrieve",
-          "unit_title": "Connected narration",
-          "grammar": "past tense contrasts and temporal links",
-          "theme": "explaining how a misunderstanding was resolved",
-          "expressions": "darse cuenta; a medida que; acabar por; desde entonces",
-          "review_expressions": "",
-          "objective": "Integrate unit targets and previous knowledge in a new task"
+          "phase": "introduce",
+          "unit_title": "Culture and discovery",
+          "grammar": "relative clauses and accessible explanation",
+          "theme": "a library experience",
+          "expressions": "dar a conocer; acercarse a; a diferencia de; servir para",
+          "review_expressions": "darse cuenta; a medida que; acabar por; desde entonces",
+          "objective": "Introduce target expressions naturally"
         }
       },
       "audio": [
@@ -22288,270 +22552,6 @@
       },
       "audio": [
         "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
-      "level": "B1",
-      "genre": "account",
-      "title": "课程 B1-04：图书馆不只是借书的地方",
-      "esTitle": "Una biblioteca, muchas formas de aprender",
-      "pairs": [
-        [
-          "Cuando Adrián se mudó a un barrio nuevo, buscaba un lugar tranquilo donde estudiar sin tener que comprar algo cada vez que se sentaba.",
-          "阿德里安搬到新街区后，想找一个能安静学习、又不必每次坐下都消费的地方。"
-        ],
-        [
-          "Una vecina le habló de la biblioteca del barrio, que hasta entonces solo conocía por haber pasado varias veces por delante de su puerta.",
-          "一位邻居向他介绍了社区图书馆，此前他只因为多次经过门口而知道它。"
-        ],
-        [
-          "La primera vez que entró, preguntó qué documentos necesitaba para obtener una tarjeta y qué horario tenía la sala de estudio.",
-          "他第一次进去时，询问办理借书证需要哪些文件，以及自习室的开放时间。"
-        ],
-        [
-          "La bibliotecaria le explicó cómo consultar el catálogo y le enseñó una sección donde había libros en varios idiomas, incluidos algunos de lectura fácil.",
-          "图书管理员告诉他如何查阅目录，还带他参观了一个多语言书籍区，其中包括一些简易读物。"
-        ],
-        [
-          "Adrián eligió un libro corto de viajes, pero también encontró una actividad que consistía en comentar un cuento con otras personas del barrio.",
-          "阿德里安挑了一本简短的旅行书，还发现了一项与街区其他人一起讨论短故事的活动。"
-        ],
-        [
-          "En la primera sesión se sorprendió al escuchar interpretaciones distintas de una escena que a él le había parecido muy sencilla.",
-          "第一次活动中，他听到大家对一个自己认为很简单的场景有不同解读，感到很惊讶。"
-        ],
-        [
-          "Una participante relacionó el cuento con su infancia y otra explicó una palabra que podía tener varios significados según el contexto.",
-          "一位参加者把故事与童年联系起来，另一位解释了一个根据语境可能有多种含义的词。"
-        ],
-        [
-          "A diferencia de sus horas de estudio individual, aquella conversación le permitió descubrir preguntas que él no se había planteado durante la lectura.",
-          "与独自学习的时间不同，那次对话让他发现了自己阅读时没有考虑过的问题。"
-        ],
-        [
-          "Desde entonces utiliza la biblioteca tanto para trabajar por su cuenta como para acercarse a nuevas formas de aprender con otros.",
-          "从那以后，他既在图书馆独立学习，也在那里接触与他人一起学习的新方式。"
-        ],
-        [
-          "No todas las bibliotecas ofrecen los mismos servicios, pero la experiencia de Adrián muestra por qué merece la pena preguntar qué actividades hay disponibles.",
-          "并非所有图书馆都提供相同服务，但阿德里安的经历说明了为什么值得询问有哪些活动。"
-        ]
-      ],
-      "grammar": "目标：用关系从句描述地点和活动，区分不同学习方式。① donde + 从句描述场所；una palabra que podía tener… 中 que 指代前面的名词。② tanto… como… 表示两者都；a diferencia de 引出比较。语块：consultar el catálogo 查阅目录；lectura fácil 简易读物；por su cuenta 独立地；merecer la pena 值得。迁移：Describe un lugar que utilizas para aprender y explica qué otras posibilidades ofrece. 故事虚构，具体馆藏及服务请查询实际图书馆。",
-      "questions": [
-        {
-          "q": "¿Por qué buscaba Adrián un lugar como la biblioteca?",
-          "options": [
-            "Quería estudiar tranquilo sin tener que consumir.",
-            "Quería vender libros usados.",
-            "Buscaba un puesto de trabajo."
-          ],
-          "answer": 0,
-          "evidence": "un lugar tranquilo donde estudiar sin tener que comprar algo"
-        },
-        {
-          "q": "¿Qué le aportó la actividad de lectura?",
-          "options": [
-            "Un curso obligatorio de fotografía.",
-            "Nuevas interpretaciones y preguntas.",
-            "La posibilidad de no leer nunca más."
-          ],
-          "answer": 1,
-          "evidence": "descubrir preguntas que él no se había planteado durante la lectura"
-        },
-        {
-          "q": "¿Qué advertencia aparece al final?",
-          "options": [
-            "Todas cierran a la misma hora.",
-            "Solo los estudiantes pueden participar.",
-            "Los servicios varían entre bibliotecas."
-          ],
-          "answer": 2,
-          "evidence": "No todas las bibliotecas ofrecen los mismos servicios"
-        }
-      ],
-      "course": {
-        "level": "B1",
-        "sequence": 3,
-        "unit": 2,
-        "cycle": 1,
-        "phase": "introduce",
-        "unit_title": "Culture and discovery",
-        "grammar": "relative clauses and accessible explanation",
-        "theme": "a library experience",
-        "expressions": "dar a conocer; acercarse a; a diferencia de; servir para",
-        "review_expressions": "darse cuenta; a medida que; acabar por; desde entonces",
-        "objective": "Introduce target expressions naturally"
-      },
-      "lexicon": {
-        "y": {
-          "meaning": "和",
-          "en": "and",
-          "es": "Une palabras o ideas.",
-          "lemma": "y",
-          "pos": "conjunción"
-        },
-        "pero": {
-          "lemma": "pero",
-          "pos": "conjunción",
-          "meaning": "但是",
-          "en": "but",
-          "es": "Introduce una idea que contrasta con la anterior."
-        },
-        "sin": {
-          "lemma": "sin",
-          "pos": "preposición",
-          "meaning": "没有；不……",
-          "en": "without",
-          "es": "Indica ausencia de algo o de una acción."
-        },
-        "hasta": {
-          "lemma": "hasta",
-          "pos": "preposición",
-          "meaning": "直到；到",
-          "en": "until; to",
-          "es": "Indica un límite espacial o temporal."
-        },
-        "muy": {
-          "lemma": "muy",
-          "pos": "adverbio de grado",
-          "meaning": "很；非常",
-          "en": "very",
-          "es": "Intensifica el significado de un adjetivo o adverbio."
-        },
-        "de": {
-          "lemma": "de",
-          "pos": "preposición",
-          "meaning": "的；从；用于固定搭配",
-          "en": "of; from; in fixed expressions",
-          "es": "Relaciona elementos, indica origen, pertenencia u otras relaciones."
-        },
-        "a": {
-          "lemma": "a",
-          "pos": "preposición",
-          "meaning": "向；到；在（时间）；引出补语",
-          "en": "to; at; marks certain complements",
-          "es": "Indica destino, hora o introduce determinados complementos."
-        },
-        "en": {
-          "lemma": "en",
-          "pos": "preposición",
-          "meaning": "在；用；处于",
-          "en": "in; on; at; by",
-          "es": "Indica lugar, situación, medio u otras relaciones."
-        },
-        "no": {
-          "lemma": "no",
-          "pos": "adverbio de negación",
-          "meaning": "不；没有；不是",
-          "en": "no; not",
-          "es": "Niega una afirmación, acción o idea."
-        },
-        "el": {
-          "lemma": "el",
-          "pos": "artículo determinado masculino singular",
-          "meaning": "阳性单数定冠词",
-          "en": "the",
-          "es": "Determina un nombre masculino singular."
-        },
-        "la": {
-          "lemma": "el / la",
-          "pos": "artículo determinado o pronombre átono femenino",
-          "meaning": "阴性定冠词；她/它（直接宾语代词）",
-          "en": "the; her; it",
-          "es": "Determina un nombre femenino o sustituye un complemento directo femenino."
-        },
-        "las": {
-          "lemma": "el / la",
-          "pos": "artículo determinado o pronombre átono femenino plural",
-          "meaning": "阴性复数定冠词；她们/它们（直接宾语）",
-          "en": "the; them",
-          "es": "Determina nombres femeninos plurales o sustituye un complemento directo femenino plural."
-        },
-        "los": {
-          "lemma": "el",
-          "pos": "artículo determinado o pronombre átono masculino plural",
-          "meaning": "阳性复数定冠词；他们/它们（直接宾语）",
-          "en": "the; them",
-          "es": "Determina nombres masculinos plurales o sustituye un complemento directo masculino plural."
-        },
-        "un": {
-          "lemma": "uno",
-          "pos": "artículo indeterminado masculino singular",
-          "meaning": "一个；某个",
-          "en": "a; one",
-          "es": "Introduce un nombre masculino singular no identificado o indica una unidad."
-        },
-        "una": {
-          "lemma": "uno",
-          "pos": "artículo indeterminado femenino singular",
-          "meaning": "一个；某个（阴性）",
-          "en": "a; one",
-          "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
-        }
-      },
-      "dict": {
-        "y": "和",
-        "pero": "但是",
-        "sin": "没有；不……",
-        "hasta": "直到；到",
-        "muy": "很；非常",
-        "de": "的；从；用于固定搭配",
-        "a": "向；到；在（时间）；引出补语",
-        "en": "在；用；处于",
-        "no": "不；没有；不是",
-        "el": "阳性单数定冠词",
-        "la": "阴性定冠词；她/它（直接宾语代词）",
-        "las": "阴性复数定冠词；她们/它们（直接宾语）",
-        "los": "阳性复数定冠词；他们/它们（直接宾语）",
-        "un": "一个；某个",
-        "una": "一个；某个（阴性）"
-      },
-      "library": "core",
-      "core_key": "B1:3",
-      "_rich_v32": true,
-      "id": "core-b1-04",
-      "source": {
-        "name": "原创固定课程 · CEFR/PCIC分级参考（非新闻）",
-        "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm",
-        "date": "2026-11-26"
-      },
-      "cover": "covers/culture.svg",
-      "quality": {
-        "rubric": "CEFR/PCIC-inspired; ChatGPT-authored and self-edited; not independently certified",
-        "estimated_level": "B1",
-        "authored": true
-      },
-      "_reviewed": true,
-      "_source": {
-        "kind": "original",
-        "name": "原创教学",
-        "title": "Una biblioteca, muchas formas de aprender",
-        "course": {
-          "level": "B1",
-          "sequence": 3,
-          "unit": 2,
-          "cycle": 1,
-          "phase": "introduce",
-          "unit_title": "Culture and discovery",
-          "grammar": "relative clauses and accessible explanation",
-          "theme": "a library experience",
-          "expressions": "dar a conocer; acercarse a; a diferencia de; servir para",
-          "review_expressions": "darse cuenta; a medida que; acabar por; desde entonces",
-          "objective": "Introduce target expressions naturally"
-        }
-      },
-      "audio": [
         "",
         "",
         "",
@@ -22831,9 +22831,9 @@
   "core_rotation_v34": 4,
   "teaching_api": {
     "date": "2026-12-12",
-    "calls": 4,
+    "calls": 5,
     "core": 2,
-    "news": 2
+    "news": 3
   },
   "course_status_v34": {
     "authored_total": 30,
@@ -22851,24 +22851,22 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-12T03:43:26.531390+00:00",
-    "new_published": 1,
-    "new_ids": [
-      "core-b1-01"
-    ],
+    "run_at": "2026-12-12T07:46:00.052241+00:00",
+    "new_published": 0,
+    "new_ids": [],
     "pending": 9,
-    "api_remaining": 1,
+    "api_remaining": 0,
     "api_error": "",
     "next_retry_utc": null
   },
   "api_health_v41": {
     "last_model": "gemini-3.8-flash",
     "last_scope": "news",
-    "last_attempt": "2026-12-12T03:42:32.774562+00:00",
+    "last_attempt": "2026-12-12T07:45:26.603258+00:00",
     "consecutive_failures": 0,
     "retry_after": 0,
     "last_error": "",
     "last_http": 200,
-    "last_success": "2026-12-12T03:43:12.982786+00:00"
+    "last_success": "2026-12-12T07:45:59.922007+00:00"
   }
 }
