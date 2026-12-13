@@ -20648,6 +20648,390 @@
           "meaning": "一个；某个（阴性）",
           "en": "a; one",
           "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
+        },
+        "acaba": {
+          "word": "acaba",
+          "meaning": "刚刚",
+          "en": "just (has just)",
+          "es": "forma verbal que indica que una acción acaba de realizarse",
+          "lemma": "acabar",
+          "pos": "verbo presente 3ª persona singular"
+        },
+        "al": {
+          "word": "al",
+          "meaning": "到……，在……时",
+          "en": "to the / when",
+          "es": "contracción de la preposición a y el artículo el",
+          "lemma": "a",
+          "pos": "contracción artículo masculino singular"
+        },
+        "algunas": {
+          "word": "algunas",
+          "meaning": "一些",
+          "en": "some",
+          "es": "determinante indefinido femenino plural",
+          "lemma": "alguno",
+          "pos": "adjetivo indefinido femenino plural"
+        },
+        "ambos": {
+          "word": "ambos",
+          "meaning": "两者，双方",
+          "en": "both",
+          "es": "pronombre o determinante que se refiere a dos personas o cosas",
+          "lemma": "ambos",
+          "pos": "pronombre indefinido masculino plural"
+        },
+        "antes": {
+          "word": "antes",
+          "meaning": "在……之前",
+          "en": "before",
+          "es": "adverbio de tiempo que indica anterioridad",
+          "lemma": "antes",
+          "pos": "adverbio de tiempo"
+        },
+        "aparecido": {
+          "word": "aparecido",
+          "meaning": "出现过",
+          "en": "appeared",
+          "es": "participio del verbo aparecer",
+          "lemma": "aparecer",
+          "pos": "verbo participio masculino singular"
+        },
+        "aplicar": {
+          "word": "aplicar",
+          "meaning": "应用，运用",
+          "en": "to apply",
+          "es": "poner en práctica un conocimiento o regla",
+          "lemma": "aplicar",
+          "pos": "verbo infinitivo"
+        },
+        "apuntes": {
+          "word": "apuntes",
+          "meaning": "笔记",
+          "en": "notes",
+          "es": "notas tomadas para recordar algo",
+          "lemma": "apunte",
+          "pos": "sustantivo masculino plural"
+        },
+        "aunque": {
+          "word": "aunque",
+          "meaning": "虽然，尽管",
+          "en": "although",
+          "es": "conjunción concesiva",
+          "lemma": "aunque",
+          "pos": "conjunción"
+        },
+        "avanzan": {
+          "word": "avanzan",
+          "meaning": "前进，推进",
+          "en": "advance / progress",
+          "es": "forma del verbo avanzar que indica movimiento hacia adelante",
+          "lemma": "avanzar",
+          "pos": "verbo presente 3ª persona plural"
+        },
+        "añade": {
+          "word": "añade",
+          "meaning": "添加，补充说",
+          "en": "adds",
+          "es": "forma del verbo añadir que significa incorporar algo",
+          "lemma": "añadir",
+          "pos": "verbo presente 3ª persona singular"
+        },
+        "basta": {
+          "word": "basta",
+          "meaning": "足够，够了",
+          "en": "is enough",
+          "es": "ser suficiente para un fin",
+          "lemma": "bastar",
+          "pos": "verbo presente 3ª persona singular"
+        },
+        "cada": {
+          "word": "cada",
+          "meaning": "每个",
+          "en": "each",
+          "es": "determinante distributivo que denota individualidad",
+          "lemma": "cada",
+          "pos": "adjetivo determinante invariable"
+        },
+        "cambien": {
+          "word": "cambien",
+          "meaning": "改变，更换",
+          "en": "change",
+          "es": "forma del verbo cambiar en subjuntivo",
+          "lemma": "cambiar",
+          "pos": "verbo presente de subjuntivo 3ª persona plural"
+        },
+        "cambio": {
+          "word": "cambio",
+          "meaning": "变化，转换（在“en cambio”中作“相反”解）",
+          "en": "change (in contrast)",
+          "es": "modificación o alteración de las cosas",
+          "lemma": "cambio",
+          "pos": "sustantivo masculino singular"
+        },
+        "capaz": {
+          "word": "capaz",
+          "meaning": "有能力的",
+          "en": "capable",
+          "es": "que tiene la aptitud para hacer algo",
+          "lemma": "capaz",
+          "pos": "adjetivo masculino/femenino singular"
+        },
+        "caso": {
+          "word": "caso",
+          "meaning": "情况，案例",
+          "en": "case",
+          "es": "circunstancia o situación particular",
+          "lemma": "caso",
+          "pos": "sustantivo masculino singular"
+        },
+        "cerca": {
+          "word": "cerca",
+          "meaning": "近，附近",
+          "en": "close / near",
+          "es": "a poca distancia en el espacio o el tiempo",
+          "lemma": "cerca",
+          "pos": "adverbio de lugar"
+        },
+        "coloca": {
+          "word": "coloca",
+          "meaning": "放置，安置",
+          "en": "places / positions",
+          "es": "poner a alguien o algo en un lugar",
+          "lemma": "colocar",
+          "pos": "verbo presente 3ª persona singular"
+        },
+        "comentarios": {
+          "word": "comentarios",
+          "meaning": "评论，备注",
+          "en": "comments",
+          "es": "opiniones o juicios explicativos",
+          "lemma": "comentario",
+          "pos": "sustantivo masculino plural"
+        },
+        "comparan": {
+          "word": "comparan",
+          "meaning": "比较",
+          "en": "compare",
+          "es": "analizar semejanzas y diferencias",
+          "lemma": "comparar",
+          "pos": "verbo presente 3ª persona plural"
+        },
+        "comparar": {
+          "word": "comparar",
+          "meaning": "比较",
+          "en": "to compare",
+          "es": "examinar dos o más cosas para sus diferencias o semejanzas",
+          "lemma": "comparar",
+          "pos": "verbo infinitivo"
+        },
+        "compañera": {
+          "word": "compañera",
+          "meaning": "同伴，伙伴",
+          "en": "companion / partner",
+          "es": "persona que acompaña a otra",
+          "lemma": "compañero",
+          "pos": "sustantivo femenino singular"
+        },
+        "comprender": {
+          "word": "comprender",
+          "meaning": "理解，懂得",
+          "en": "to understand",
+          "es": "entender el significado o la naturaleza de algo",
+          "lemma": "comprender",
+          "pos": "verbo infinitivo"
+        },
+        "con": {
+          "word": "con",
+          "meaning": "用，和",
+          "en": "with",
+          "es": "preposición que denota compañía o medio",
+          "lemma": "con",
+          "pos": "preposición"
+        },
+        "concretas": {
+          "word": "concretas",
+          "meaning": "具体的",
+          "en": "concrete / specific",
+          "es": "preciso, determinado, sin rodeos",
+          "lemma": "concreto",
+          "pos": "adjetivo femenino plural"
+        },
+        "cosa": {
+          "word": "cosa",
+          "meaning": "事情，东西",
+          "en": "thing",
+          "es": "objeto inanimado o concepto general",
+          "lemma": "cosa",
+          "pos": "sustantivo femenino singular"
+        },
+        "cristal": {
+          "word": "cristal",
+          "meaning": "玻璃，窗玻璃",
+          "en": "glass / windowpane",
+          "es": "material duro y transparente",
+          "lemma": "cristal",
+          "pos": "sustantivo masculino singular"
+        },
+        "cuando": {
+          "word": "cuando",
+          "meaning": "当……时",
+          "en": "when",
+          "es": "en el momento en que",
+          "lemma": "cuando",
+          "pos": "adverbio de tiempo / conjunción"
+        },
+        "cuenta": {
+          "word": "cuenta",
+          "meaning": "注意到，意识到（在“se da cuenta”中）",
+          "en": "realizes",
+          "es": "dar cuenta o advertir algo (en la expresión darse cuenta)",
+          "lemma": "cuenta",
+          "pos": "sustantivo femenino singular"
+        },
+        "curso": {
+          "word": "curso",
+          "meaning": "课程",
+          "en": "course",
+          "es": "conjunto de clases o lecciones",
+          "lemma": "curso",
+          "pos": "sustantivo masculino singular"
+        },
+        "cámara": {
+          "word": "cámara",
+          "meaning": "照相机，相机",
+          "en": "camera",
+          "es": "aparato para tomar fotos o grabar",
+          "lemma": "cámara",
+          "pos": "sustantivo femenino singular"
+        },
+        "cómo": {
+          "word": "cómo",
+          "meaning": "如何，怎样",
+          "en": "how",
+          "es": "adverbio interrogativo o exclamativo de modo",
+          "lemma": "cómo",
+          "pos": "adverbio interrogativo"
+        },
+        "da": {
+          "word": "da",
+          "meaning": "给，产生（在“da cuenta”中指意识到）",
+          "en": "gives (realizes)",
+          "es": "forma del verbo dar",
+          "lemma": "dar",
+          "pos": "verbo presente 3ª persona singular"
+        },
+        "decide": {
+          "word": "decide",
+          "meaning": "决定",
+          "en": "decides",
+          "es": "tomar una resolución",
+          "lemma": "decidir",
+          "pos": "verbo presente 3ª persona singular"
+        },
+        "decisiones": {
+          "word": "decisiones",
+          "meaning": "决定，抉择",
+          "en": "decisions",
+          "es": "resoluciones tomadas sobre algo",
+          "lemma": "decisión",
+          "pos": "sustantivo femenino plural"
+        },
+        "del": {
+          "word": "del",
+          "meaning": "的（de + el）",
+          "en": "of the",
+          "es": "contracción de la preposición de y el artículo el",
+          "lemma": "de",
+          "pos": "contracción artículo masculino singular"
+        },
+        "demasiado": {
+          "word": "demasiado",
+          "meaning": "过于，太多",
+          "en": "too / too much",
+          "es": "en exceso, más de lo conveniente",
+          "lemma": "demasiado",
+          "pos": "adverbio / adjetivo masculino singular"
+        },
+        "descubre": {
+          "word": "descubre",
+          "meaning": "发现",
+          "en": "discovers",
+          "es": "hallar lo que estaba oculto o desconocido",
+          "lemma": "descubrir",
+          "pos": "verbo presente 3ª persona singular"
+        },
+        "descubren": {
+          "word": "descubren",
+          "meaning": "发现（复数）",
+          "en": "discover",
+          "es": "hallar lo que estaba oculto o desconocido",
+          "lemma": "descubrir",
+          "pos": "verbo presente 3ª persona plural"
+        },
+        "detallados": {
+          "word": "detallados",
+          "meaning": "详细的",
+          "en": "detailed",
+          "es": "que incluye muchos detalles",
+          "lemma": "detallado",
+          "pos": "adjetivo participio masculino plural"
+        },
+        "determinada": {
+          "word": "determinada",
+          "meaning": "特定的，确定的",
+          "en": "certain / specific",
+          "es": "fijado o establecido de modo preciso",
+          "lemma": "determinado",
+          "pos": "adjetivo participio femenino singular"
+        },
+        "detiene": {
+          "word": "detiene",
+          "meaning": "停下，驻留",
+          "en": "stops",
+          "es": "parar el movimiento o la acción de algo",
+          "lemma": "detener",
+          "pos": "verbo presente 3ª persona singular"
+        },
+        "dificultades": {
+          "word": "dificultades",
+          "meaning": "困难",
+          "en": "difficulties",
+          "es": "obstáculos o impedimentos",
+          "lemma": "dificultad",
+          "pos": "sustantivo femenino plural"
+        },
+        "difíciles": {
+          "word": "difíciles",
+          "meaning": "困难的",
+          "en": "difficult",
+          "es": "que encierra dificultad o requiere esfuerzo",
+          "lemma": "difícil",
+          "pos": "adjetivo plural"
+        },
+        "distinguir": {
+          "word": "distinguir",
+          "meaning": "区分，辨别",
+          "en": "to distinguish",
+          "es": "reconocer una cosa de otra por sus características",
+          "lemma": "distinguir",
+          "pos": "verbo infinitivo"
+        },
+        "durante": {
+          "word": "durante",
+          "meaning": "在……期间",
+          "en": "during",
+          "es": "durante el transcurso de un tiempo",
+          "lemma": "durante",
+          "pos": "preposición"
+        },
+        "ejemplo": {
+          "word": "ejemplo",
+          "meaning": "例子，示例",
+          "en": "example",
+          "es": "caso que sirve para explicar algo",
+          "lemma": "ejemplo",
+          "pos": "sustantivo masculino singular"
         }
       },
       "dict": {
@@ -20664,7 +21048,55 @@
         "las": "阴性复数定冠词；她们/它们（直接宾语）",
         "los": "阳性复数定冠词；他们/它们（直接宾语）",
         "un": "一个；某个",
-        "una": "一个；某个（阴性）"
+        "una": "一个；某个（阴性）",
+        "acaba": "刚刚",
+        "al": "到……，在……时",
+        "algunas": "一些",
+        "ambos": "两者，双方",
+        "antes": "在……之前",
+        "aparecido": "出现过",
+        "aplicar": "应用，运用",
+        "apuntes": "笔记",
+        "aunque": "虽然，尽管",
+        "avanzan": "前进，推进",
+        "añade": "添加，补充说",
+        "basta": "足够，够了",
+        "cada": "每个",
+        "cambien": "改变，更换",
+        "cambio": "变化，转换（在“en cambio”中作“相反”解）",
+        "capaz": "有能力的",
+        "caso": "情况，案例",
+        "cerca": "近，附近",
+        "coloca": "放置，安置",
+        "comentarios": "评论，备注",
+        "comparan": "比较",
+        "comparar": "比较",
+        "compañera": "同伴，伙伴",
+        "comprender": "理解，懂得",
+        "con": "用，和",
+        "concretas": "具体的",
+        "cosa": "事情，东西",
+        "cristal": "玻璃，窗玻璃",
+        "cuando": "当……时",
+        "cuenta": "注意到，意识到（在“se da cuenta”中）",
+        "curso": "课程",
+        "cámara": "照相机，相机",
+        "cómo": "如何，怎样",
+        "da": "给，产生（在“da cuenta”中指意识到）",
+        "decide": "决定",
+        "decisiones": "决定，抉择",
+        "del": "的（de + el）",
+        "demasiado": "过于，太多",
+        "descubre": "发现",
+        "descubren": "发现（复数）",
+        "detallados": "详细的",
+        "determinada": "特定的，确定的",
+        "detiene": "停下，驻留",
+        "dificultades": "困难",
+        "difíciles": "困难的",
+        "distinguir": "区分，辨别",
+        "durante": "在……期间",
+        "ejemplo": "例子，示例"
       },
       "library": "core",
       "core_key": "B1:1",
@@ -22830,10 +23262,10 @@
   },
   "core_rotation_v34": 4,
   "teaching_api": {
-    "date": "2026-12-12",
-    "calls": 5,
-    "core": 2,
-    "news": 3
+    "date": "2026-12-13",
+    "calls": 2,
+    "core": 1,
+    "news": 1
   },
   "course_status_v34": {
     "authored_total": 30,
@@ -22851,22 +23283,22 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-12T22:10:51.122903+00:00",
+    "run_at": "2026-12-13T02:16:54.563666+00:00",
     "new_published": 0,
     "new_ids": [],
     "pending": 9,
-    "api_remaining": 0,
+    "api_remaining": 3,
     "api_error": "",
     "next_retry_utc": null
   },
   "api_health_v41": {
     "last_model": "gemini-3.8-flash",
     "last_scope": "news",
-    "last_attempt": "2026-12-12T07:45:26.603258+00:00",
+    "last_attempt": "2026-12-13T02:16:24.708433+00:00",
     "consecutive_failures": 0,
     "retry_after": 0,
     "last_error": "",
     "last_http": 200,
-    "last_success": "2026-12-12T07:45:59.922007+00:00"
+    "last_success": "2026-12-13T02:16:54.338857+00:00"
   }
 }
