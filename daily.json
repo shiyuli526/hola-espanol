@@ -22218,6 +22218,390 @@
           "meaning": "一个；某个（阴性）",
           "en": "a; one",
           "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
+        },
+        "al": {
+          "word": "al",
+          "meaning": "到；在……时",
+          "en": "to the; upon",
+          "es": "Contracción de la preposición 'a' y el artículo 'el', usada para indicar dirección o simultaneidad temporal con infinitivo.",
+          "lemma": "al",
+          "pos": "contracción"
+        },
+        "antes": {
+          "word": "antes",
+          "meaning": "在……之前；以前",
+          "en": "before",
+          "es": "Adverbio que denota prioridad de tiempo o lugar respecto a otro momento o punto de referencia.",
+          "lemma": "antes",
+          "pos": "adverbio"
+        },
+        "aula": {
+          "word": "aula",
+          "meaning": "教室",
+          "en": "classroom",
+          "es": "Sala o espacio de un centro docente donde se imparten las clases.",
+          "lemma": "aula",
+          "pos": "sustantivo femenino singular"
+        },
+        "aunque": {
+          "word": "aunque",
+          "meaning": "虽然；尽管",
+          "en": "although, even though",
+          "es": "Conjunción concesiva que introduce un obstáculo o inconveniente que no impide la realización de lo expresado.",
+          "lemma": "aunque",
+          "pos": "conjunción"
+        },
+        "añadir": {
+          "word": "añadir",
+          "meaning": "添加；补充",
+          "en": "to add",
+          "es": "Agregar o incorporar algo a otra cosa para aumentarla o completarla.",
+          "lemma": "añadir",
+          "pos": "verbo infinitivo"
+        },
+        "cada": {
+          "word": "cada",
+          "meaning": "每个",
+          "en": "each, every",
+          "es": "Determinante distributivo invariable que se antepone a sustantivos singulares para designar a todos los elementos por separado.",
+          "lemma": "cada",
+          "pos": "determinante indefinido"
+        },
+        "cinco": {
+          "word": "cinco",
+          "meaning": "五",
+          "en": "five",
+          "es": "Numeral cardinal que equivale a cuatro más uno.",
+          "lemma": "cinco",
+          "pos": "adjetivo numeral cardinal"
+        },
+        "clase": {
+          "word": "clase",
+          "meaning": "课；课堂",
+          "en": "class, lesson",
+          "es": "Sesión o período de enseñanza de una materia en un centro educativo.",
+          "lemma": "clase",
+          "pos": "sustantivo femenino singular"
+        },
+        "como": {
+          "word": "como",
+          "meaning": "因为；由于",
+          "en": "since, as",
+          "es": "Conjunción causal que introduce la razón o el motivo de lo que se expone a continuación.",
+          "lemma": "como",
+          "pos": "conjunción"
+        },
+        "compañeros": {
+          "word": "compañeros",
+          "meaning": "同伴；组员",
+          "en": "classmates, teammates",
+          "es": "Personas que comparten con otras una misma actividad, estudio, profesión o pertenencia a un grupo.",
+          "lemma": "compañero",
+          "pos": "sustantivo masculino plural"
+        },
+        "comprobaban": {
+          "word": "comprobaban",
+          "meaning": "正在核对；正在检查",
+          "en": "were checking, verified",
+          "es": "Tercera persona del plural del pretérito imperfecto de indicativo de comprobar; revisar la exactitud o el estado de algo.",
+          "lemma": "comprobar",
+          "pos": "verbo pretérito imperfecto indicativo 3ª persona plural"
+        },
+        "comprobar": {
+          "word": "comprobar",
+          "meaning": "确认；检查",
+          "en": "to check, to verify",
+          "es": "Revisar o confirmar la exactitud, veracidad o buen estado de algo.",
+          "lemma": "comprobar",
+          "pos": "verbo infinitivo"
+        },
+        "concreta": {
+          "word": "concreta",
+          "meaning": "具体的；确切的",
+          "en": "specific, concrete",
+          "es": "Dicho de algo preciso, determinado y sin ambigüedad.",
+          "lemma": "concreto",
+          "pos": "adjetivo femenino singular"
+        },
+        "confirma": {
+          "word": "confirma",
+          "meaning": "确认",
+          "en": "confirms",
+          "es": "Tercera persona del singular del presente de indicativo de confirmar; asegurar o ratificar la validez de un dato o hecho.",
+          "lemma": "confirmar",
+          "pos": "verbo presente indicativo 3ª persona singular"
+        },
+        "conocían": {
+          "word": "conocían",
+          "meaning": "知道；了解",
+          "en": "knew",
+          "es": "Tercera persona del plural del pretérito imperfecto de indicativo de conocer; tener noticia, noción o información de algo.",
+          "lemma": "conocer",
+          "pos": "verbo pretérito imperfecto indicativo 3ª persona plural"
+        },
+        "consiguieron": {
+          "word": "consiguieron",
+          "meaning": "成功实现；做到",
+          "en": "managed to, achieved",
+          "es": "Tercera persona del plural del pretérito perfecto simple de indicativo de conseguir; lograr o alcanzar lo que se intentaba.",
+          "lemma": "conseguir",
+          "pos": "verbo pretérito perfecto simple indicativo 3ª persona plural"
+        },
+        "cuando": {
+          "word": "cuando",
+          "meaning": "当……时",
+          "en": "when",
+          "es": "Conjunción temporal que denota el momento en que se produce una acción.",
+          "lemma": "cuando",
+          "pos": "conjunción"
+        },
+        "cuenta": {
+          "word": "cuenta",
+          "meaning": "察觉（短语“darse cuenta”）",
+          "en": "awareness, notice",
+          "es": "Sustantivo femenino que, en la locución 'darse cuenta', significa percatarse o advertir algo.",
+          "lemma": "cuenta",
+          "pos": "sustantivo femenino singular"
+        },
+        "da": {
+          "word": "da",
+          "meaning": "认为（短语“dar por hecho”）",
+          "en": "takes (for granted)",
+          "es": "Tercera persona del singular del presente de indicativo de dar; en 'dar por hecho', asumir algo como seguro o cierto.",
+          "lemma": "dar",
+          "pos": "verbo presente indicativo 3ª persona singular"
+        },
+        "debían": {
+          "word": "debían",
+          "meaning": "应该；理应",
+          "en": "were supposed to, should",
+          "es": "Tercera persona del plural del pretérito imperfecto de indicativo de deber; tener la obligación o el compromiso de hacer algo.",
+          "lemma": "deber",
+          "pos": "verbo pretérito imperfecto indicativo 3ª persona plural"
+        },
+        "decidir": {
+          "word": "decidir",
+          "meaning": "决定",
+          "en": "to decide",
+          "es": "Tomar una determinación sobre algo dudoso o entre varias opciones.",
+          "lemma": "decidir",
+          "pos": "verbo infinitivo"
+        },
+        "decirles": {
+          "word": "decirles",
+          "meaning": "告诉他们/她们",
+          "en": "to tell them",
+          "es": "Forma infinitiva del verbo decir combinada con el pronombre enclítico de objeto indirecto 'les' (a ellos/ellas).",
+          "lemma": "decir",
+          "pos": "verbo infinitivo con pronombre enclítico"
+        },
+        "dedicado": {
+          "word": "dedicado",
+          "meaning": "投入；奉献",
+          "en": "dedicated, spent",
+          "es": "Participio del verbo dedicar; haber empleado tiempo, atención o esfuerzo en una actividad o fin concreto.",
+          "lemma": "dedicar",
+          "pos": "verbo participio"
+        },
+        "del": {
+          "word": "del",
+          "meaning": "……的",
+          "en": "of the",
+          "es": "Contracción de la preposición 'de' y el artículo masculino singular 'el'.",
+          "lemma": "del",
+          "pos": "contracción"
+        },
+        "demás": {
+          "word": "demás",
+          "meaning": "其余的人",
+          "en": "the others, the rest",
+          "es": "Pronombre indefinido que designa a las otras personas o cosas de un conjunto.",
+          "lemma": "demás",
+          "pos": "pronombre indefinido plural"
+        },
+        "descubrió": {
+          "word": "descubrió",
+          "meaning": "发现",
+          "en": "discovered, found out",
+          "es": "Tercera persona del singular del pretérito perfecto simple de indicativo de descubrir; llegar a saber algo que se ignoraba.",
+          "lemma": "descubrir",
+          "pos": "verbo pretérito perfecto simple indicativo 3ª persona singular"
+        },
+        "desde": {
+          "word": "desde",
+          "meaning": "从……起",
+          "en": "since, from",
+          "es": "Preposición que indica el punto de partida en el tiempo o en el espacio.",
+          "lemma": "desde",
+          "pos": "preposición"
+        },
+        "detalles": {
+          "word": "detalles",
+          "meaning": "细节",
+          "en": "details",
+          "es": "Pormenores o partes secundarias que completan una información o conjunto.",
+          "lemma": "detalle",
+          "pos": "sustantivo masculino plural"
+        },
+        "diapositivas": {
+          "word": "diapositivas",
+          "meaning": "幻灯片",
+          "en": "slides",
+          "es": "Imágenes o páginas individuales de una presentación digital o fotográfica.",
+          "lemma": "diapositiva",
+          "pos": "sustantivo femenino plural"
+        },
+        "dio": {
+          "word": "dio",
+          "meaning": "意识到（短语“se dio cuenta”）",
+          "en": "realized (part of 'se dio cuenta')",
+          "es": "Tercera persona del singular del pretérito perfecto simple de indicativo de dar; en 'se dio cuenta', percatarse de algo.",
+          "lemma": "dar",
+          "pos": "verbo pretérito perfecto simple indicativo 3ª persona singular"
+        },
+        "discutir": {
+          "word": "discutir",
+          "meaning": "争吵；争论",
+          "en": "to argue, to debate",
+          "es": "Contender y disputar con otra persona de palabra, exponiendo razones contrarias con alteración de ánimo.",
+          "lemma": "discutir",
+          "pos": "verbo infinitivo"
+        },
+        "día": {
+          "word": "día",
+          "meaning": "天；日子",
+          "en": "day",
+          "es": "Período de veinticuatro horas transcurrido entre dos medianoches consecutivas.",
+          "lemma": "día",
+          "pos": "sustantivo masculino singular"
+        },
+        "ella": {
+          "word": "ella",
+          "meaning": "她",
+          "en": "she",
+          "es": "Pronombre personal femenino de tercera persona en función de sujeto o término de preposición.",
+          "lemma": "ella",
+          "pos": "pronombre personal femenino 3ª persona singular"
+        },
+        "embargo": {
+          "word": "embargo",
+          "meaning": "然而（短语“sin embargo”）",
+          "en": "however (part of 'sin embargo')",
+          "es": "Sustantivo que integra la locución adverbial 'sin embargo', equivalente a 'no obstante'.",
+          "lemma": "embargo",
+          "pos": "sustantivo masculino singular"
+        },
+        "encontró": {
+          "word": "encontró",
+          "meaning": "遇到；找到",
+          "en": "found, met",
+          "es": "Tercera persona del singular del pretérito perfecto simple de indicativo de encontrar; hallar a una persona o cosa que se buscaba o con la que se coincide.",
+          "lemma": "encontrar",
+          "pos": "verbo pretérito perfecto simple indicativo 3ª persona singular"
+        },
+        "enfadó": {
+          "word": "enfadó",
+          "meaning": "生气；发怒",
+          "en": "became angry, got mad",
+          "es": "Tercera persona del singular del pretérito perfecto simple de indicativo de enfadar; causar disgusto, ira o enojo.",
+          "lemma": "enfadar",
+          "pos": "verbo pretérito perfecto simple indicativo 3ª persona singular"
+        },
+        "entendido": {
+          "word": "entendido",
+          "meaning": "理解；弄懂",
+          "en": "understood",
+          "es": "Participio del verbo entender; haber captado el significado o la intención de algo.",
+          "lemma": "entender",
+          "pos": "verbo participio"
+        },
+        "entonces": {
+          "word": "entonces",
+          "meaning": "那时",
+          "en": "then",
+          "es": "Adverbio de tiempo que alude a aquel momento concreto del pasado.",
+          "lemma": "entonces",
+          "pos": "adverbio"
+        },
+        "envió": {
+          "word": "envió",
+          "meaning": "发送；寄出",
+          "en": "sent",
+          "es": "Tercera persona del singular del pretérito perfecto simple de indicativo de enviar; hacer llegar un mensaje, cosa o noticia a un destino.",
+          "lemma": "enviar",
+          "pos": "verbo pretérito perfecto simple indicativo 3ª persona singular"
+        },
+        "escrito": {
+          "word": "escrito",
+          "meaning": "书面；以书面形式",
+          "en": "in writing, written",
+          "es": "Participio del verbo escribir; en la locución 'por escrito', mediante letras plasmadas en soporte material o electrónico.",
+          "lemma": "escribir",
+          "pos": "verbo participio"
+        },
+        "esperaba": {
+          "word": "esperaba",
+          "meaning": "等待；期望",
+          "en": "was waiting for, expected",
+          "es": "Tercera persona del singular del pretérito imperfecto de indicativo de esperar; aguardar la llegada de alguien o algo.",
+          "lemma": "esperar",
+          "pos": "verbo pretérito imperfecto indicativo 3ª persona singular"
+        },
+        "falta": {
+          "word": "falta",
+          "meaning": "必要；缺失（短语“hacer falta”）",
+          "en": "need (part of 'hacer falta')",
+          "es": "Sustantivo femenino que en la locución 'hacer falta' denota necesidad o carencia de algo.",
+          "lemma": "falta",
+          "pos": "sustantivo femenino singular"
+        },
+        "finalmente": {
+          "word": "finalmente",
+          "meaning": "最后；最终",
+          "en": "finally, eventually",
+          "es": "Adverbio que denota conclusión o término de una serie de hechos tras cierta espera.",
+          "lemma": "finalmente",
+          "pos": "adverbio"
+        },
+        "funcionaba": {
+          "word": "funcionaba",
+          "meaning": "正常运转；起作用",
+          "en": "was working, functioned",
+          "es": "Tercera persona del singular del pretérito imperfecto de indicativo de funcionar; marchar o desempeñarse algo de modo correcto.",
+          "lemma": "funcionar",
+          "pos": "verbo pretérito imperfecto indicativo 3ª persona singular"
+        },
+        "grupo": {
+          "word": "grupo",
+          "meaning": "小组；团队",
+          "en": "group, team",
+          "es": "Conjunto de personas que se reúnen o colaboran para realizar una tarea conjunta.",
+          "lemma": "grupo",
+          "pos": "sustantivo masculino singular"
+        },
+        "habitual": {
+          "word": "habitual",
+          "meaning": "平时的；习惯性的",
+          "en": "usual, customary",
+          "es": "Que se hace, ocurre o se repite con frecuencia y por costumbre.",
+          "lemma": "habitual",
+          "pos": "adjetivo masculino/femenino singular"
+        },
+        "había": {
+          "word": "había",
+          "meaning": "已经（助动词）",
+          "en": "had",
+          "es": "Tercera persona del singular del pretérito imperfecto de indicativo de haber, usado como auxiliar para formar tiempos compuestos del pasado.",
+          "lemma": "haber",
+          "pos": "verbo auxiliar pretérito imperfecto indicativo 3ª persona singular"
+        },
+        "hacía": {
+          "word": "hacía",
+          "meaning": "产生（短语“hacía falta”）",
+          "en": "was (needed)",
+          "es": "Tercera persona del singular del pretérito imperfecto de indicativo de hacer; en 'hacer falta', resultar necesario.",
+          "lemma": "hacer",
+          "pos": "verbo pretérito imperfecto indicativo 3ª persona singular"
         }
       },
       "dict": {
@@ -22234,7 +22618,55 @@
         "las": "阴性复数定冠词；她们/它们（直接宾语）",
         "los": "阳性复数定冠词；他们/它们（直接宾语）",
         "un": "一个；某个",
-        "una": "一个；某个（阴性）"
+        "una": "一个；某个（阴性）",
+        "al": "到；在……时",
+        "antes": "在……之前；以前",
+        "aula": "教室",
+        "aunque": "虽然；尽管",
+        "añadir": "添加；补充",
+        "cada": "每个",
+        "cinco": "五",
+        "clase": "课；课堂",
+        "como": "因为；由于",
+        "compañeros": "同伴；组员",
+        "comprobaban": "正在核对；正在检查",
+        "comprobar": "确认；检查",
+        "concreta": "具体的；确切的",
+        "confirma": "确认",
+        "conocían": "知道；了解",
+        "consiguieron": "成功实现；做到",
+        "cuando": "当……时",
+        "cuenta": "察觉（短语“darse cuenta”）",
+        "da": "认为（短语“dar por hecho”）",
+        "debían": "应该；理应",
+        "decidir": "决定",
+        "decirles": "告诉他们/她们",
+        "dedicado": "投入；奉献",
+        "del": "……的",
+        "demás": "其余的人",
+        "descubrió": "发现",
+        "desde": "从……起",
+        "detalles": "细节",
+        "diapositivas": "幻灯片",
+        "dio": "意识到（短语“se dio cuenta”）",
+        "discutir": "争吵；争论",
+        "día": "天；日子",
+        "ella": "她",
+        "embargo": "然而（短语“sin embargo”）",
+        "encontró": "遇到；找到",
+        "enfadó": "生气；发怒",
+        "entendido": "理解；弄懂",
+        "entonces": "那时",
+        "envió": "发送；寄出",
+        "escrito": "书面；以书面形式",
+        "esperaba": "等待；期望",
+        "falta": "必要；缺失（短语“hacer falta”）",
+        "finalmente": "最后；最终",
+        "funcionaba": "正常运转；起作用",
+        "grupo": "小组；团队",
+        "habitual": "平时的；习惯性的",
+        "había": "已经（助动词）",
+        "hacía": "产生（短语“hacía falta”）"
       },
       "library": "core",
       "core_key": "B1:2",
@@ -24576,9 +25008,9 @@
   },
   "core_rotation_v34": 4,
   "teaching_api": {
-    "date": "2026-12-14",
-    "calls": 3,
-    "core": 2,
+    "date": "2026-12-15",
+    "calls": 2,
+    "core": 1,
     "news": 1
   },
   "course_status_v34": {
@@ -24597,22 +25029,22 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-14T09:11:32.551659+00:00",
+    "run_at": "2026-12-15T01:45:18.933853+00:00",
     "new_published": 0,
     "new_ids": [],
     "pending": 8,
-    "api_remaining": 2,
-    "api_error": "ReadTimeout",
-    "next_retry_utc": "2026-12-14T09:41:32.345080+00:00"
+    "api_remaining": 3,
+    "api_error": "",
+    "next_retry_utc": null
   },
   "api_health_v41": {
     "last_model": "gemini-3.8-flash",
     "last_scope": "news",
-    "last_attempt": "2026-12-14T09:09:02.172544+00:00",
-    "consecutive_failures": 1,
-    "retry_after": 1797241292.34508,
-    "last_error": "ReadTimeout",
-    "last_http": null,
-    "last_success": "2026-12-14T02:10:58.814320+00:00"
+    "last_attempt": "2026-12-15T01:43:59.432909+00:00",
+    "consecutive_failures": 0,
+    "retry_after": 0,
+    "last_error": "",
+    "last_http": 200,
+    "last_success": "2026-12-15T01:45:18.784164+00:00"
   }
 }
