@@ -22602,6 +22602,390 @@
           "es": "Tercera persona del singular del pretérito imperfecto de indicativo de hacer; en 'hacer falta', resultar necesario.",
           "lemma": "hacer",
           "pos": "verbo pretérito imperfecto indicativo 3ª persona singular"
+        },
+        "hayan": {
+          "word": "hayan",
+          "meaning": "有，助动词（虚拟式现在时第三人称复数）",
+          "en": "have (subjunctive)",
+          "es": "forma del verbo auxiliar haber en presente de subjuntivo",
+          "lemma": "haber",
+          "pos": "verbo auxiliar, presente de subjuntivo, 3ª persona del plural"
+        },
+        "hecho": {
+          "word": "hecho",
+          "meaning": "事实，做（过去分词）",
+          "en": "fact / made (done)",
+          "es": "cosa que se hace o que sucede / participio del verbo hacer",
+          "lemma": "hacer",
+          "pos": "participio / sustantivo masculino singular"
+        },
+        "hora": {
+          "word": "hora",
+          "meaning": "小时，时间",
+          "en": "hour / time",
+          "es": "medida de tiempo de sesenta minutos",
+          "lemma": "hora",
+          "pos": "sustantivo femenino singular"
+        },
+        "horario": {
+          "word": "horario",
+          "meaning": "时间表，日程",
+          "en": "schedule / timetable",
+          "es": "tiempo concertado para hacer algo",
+          "lemma": "horario",
+          "pos": "sustantivo masculino singular"
+        },
+        "horas": {
+          "word": "horas",
+          "meaning": "小时，时间（复数）",
+          "en": "hours",
+          "es": "plural de hora",
+          "lemma": "hora",
+          "pos": "sustantivo femenino plural"
+        },
+        "imágenes": {
+          "word": "imágenes",
+          "meaning": "图像，图片",
+          "en": "images",
+          "es": "representaciones visuales",
+          "lemma": "imagen",
+          "pos": "sustantivo femenino plural"
+        },
+        "indicado": {
+          "word": "indicado",
+          "meaning": "指出的，标明的",
+          "en": "indicated / specified",
+          "es": "señalado o marcado",
+          "lemma": "indicar",
+          "pos": "participio / adjetivo masculino singular"
+        },
+        "leer": {
+          "word": "leer",
+          "meaning": "阅读",
+          "en": "to read",
+          "es": "pasar la vista por lo escrito comprendiendo el significado",
+          "lemma": "leer",
+          "pos": "verbo infinitivo"
+        },
+        "llamar": {
+          "word": "llamar",
+          "meaning": "打电话，呼叫",
+          "en": "to call",
+          "es": "comunicarse por teléfono o llamar la atención",
+          "lemma": "llamar",
+          "pos": "verbo infinitivo"
+        },
+        "llegó": {
+          "word": "llegó",
+          "meaning": "到达（简单过去时）",
+          "en": "arrived",
+          "es": "pretérito perfecto simple de llegar",
+          "lemma": "llegar",
+          "pos": "verbo, pretérito perfecto simple, 3ª persona del singular"
+        },
+        "lo": {
+          "word": "lo",
+          "meaning": "它，他（中性代词/宾格代词）",
+          "en": "it / him",
+          "es": "pronombre átono de objeto directo",
+          "lemma": "él / lo",
+          "pos": "pronombre personal átono / artículo neutro"
+        },
+        "lugar": {
+          "word": "lugar",
+          "meaning": "地方，地点",
+          "en": "place / location",
+          "es": "porción de espacio",
+          "lemma": "lugar",
+          "pos": "sustantivo masculino singular"
+        },
+        "mañana": {
+          "word": "mañana",
+          "meaning": "早晨，明天",
+          "en": "morning / tomorrow",
+          "es": "parte del día que va desde el amanecer hasta el mediodía",
+          "lemma": "mañana",
+          "pos": "sustantivo femenino singular / adverbio"
+        },
+        "media": {
+          "word": "media",
+          "meaning": "一半的，半",
+          "en": "half",
+          "es": "que constituye la mitad de algo",
+          "lemma": "medio",
+          "pos": "adjetivo femenino singular"
+        },
+        "menos": {
+          "word": "menos",
+          "meaning": "更少，减",
+          "en": "less / fewer",
+          "es": "adverbio de cantidad que indica inferioridad",
+          "lemma": "menos",
+          "pos": "adverbio"
+        },
+        "mensaje": {
+          "word": "mensaje",
+          "meaning": "消息，信息",
+          "en": "message",
+          "es": "recado o comunicación que se envía a alguien",
+          "lemma": "mensaje",
+          "pos": "sustantivo masculino singular"
+        },
+        "mientras": {
+          "word": "mientras",
+          "meaning": "与此同时，在……期间",
+          "en": "while",
+          "es": "durante el tiempo en que",
+          "lemma": "mientras",
+          "pos": "conjunción / adverbio"
+        },
+        "minutos": {
+          "word": "minutos",
+          "meaning": "分钟",
+          "en": "minutes",
+          "es": "sesenta segundos",
+          "lemma": "minuto",
+          "pos": "sustantivo masculino plural"
+        },
+        "mismo": {
+          "word": "mismo",
+          "meaning": "相同的，同样的",
+          "en": "same",
+          "es": "que coincide o es idéntico",
+          "lemma": "mismo",
+          "pos": "adjetivo / pronombre masculino singular"
+        },
+        "muchas": {
+          "word": "muchas",
+          "meaning": "许多的（阴性复数）",
+          "en": "many / a lot of",
+          "es": "en gran número o cantidad",
+          "lemma": "mucho",
+          "pos": "adjetivo femenino plural"
+        },
+        "más": {
+          "word": "más",
+          "meaning": "更多",
+          "en": "more",
+          "es": "adverbio de cantidad que indica superioridad",
+          "lemma": "más",
+          "pos": "adverbio"
+        },
+        "nueve": {
+          "word": "nueve",
+          "meaning": "九",
+          "en": "nine",
+          "es": "número cardinal que equivale a 9",
+          "lemma": "nueve",
+          "pos": "adjetivo numeral / sustantivo"
+        },
+        "nuevo": {
+          "word": "nuevo",
+          "meaning": "新的",
+          "en": "new",
+          "es": "recientemente hecho o adquirido",
+          "lemma": "nuevo",
+          "pos": "adjetivo masculino singular"
+        },
+        "nuria": {
+          "word": "nuria",
+          "meaning": "努丽娅（人名）",
+          "en": "Nuria",
+          "es": "nombre propio de persona",
+          "lemma": "Nuria",
+          "pos": "nombre propio / sustantivo propio"
+        },
+        "objetivo": {
+          "word": "objetivo",
+          "meaning": "目标，目的",
+          "en": "objective / goal",
+          "es": "fin o propósito que se pretende alcanzar",
+          "lemma": "objetivo",
+          "pos": "sustantivo masculino singular"
+        },
+        "orden": {
+          "word": "orden",
+          "meaning": "顺序，条理",
+          "en": "order",
+          "es": "colocación de las cosas en su lugar correspondiente",
+          "lemma": "orden",
+          "pos": "sustantivo masculino singular"
+        },
+        "otro": {
+          "word": "otro",
+          "meaning": "另一个，别的",
+          "en": "other / another",
+          "es": "diferente o adicional",
+          "lemma": "otro",
+          "pos": "adjetivo / pronombre indefinido masculino singular"
+        },
+        "otros": {
+          "word": "otros",
+          "meaning": "其他人，别的（复数）",
+          "en": "others",
+          "es": "plural de otro",
+          "lemma": "otro",
+          "pos": "adjetivo / pronombre indefinido masculino plural"
+        },
+        "para": {
+          "word": "para",
+          "meaning": "为了，对于",
+          "en": "for / in order to",
+          "es": "preposición que indica finalidad o destino",
+          "lemma": "para",
+          "pos": "preposición"
+        },
+        "partes": {
+          "word": "partes",
+          "meaning": "部分（复数）",
+          "en": "parts",
+          "es": "porciones de un todo",
+          "lemma": "parte",
+          "pos": "sustantivo femenino plural"
+        },
+        "pensó": {
+          "word": "pensó",
+          "meaning": "想，认为（简单过去时）",
+          "en": "thought",
+          "es": "pretérito perfecto simple de pensar",
+          "lemma": "pensar",
+          "pos": "verbo, pretérito perfecto simple, 3ª persona del singular"
+        },
+        "poco": {
+          "word": "poco",
+          "meaning": "一点，少量的",
+          "en": "little / a little",
+          "es": "escasa cantidad",
+          "lemma": "poco",
+          "pos": "adverbio / adjetivo masculino singular"
+        },
+        "podían": {
+          "word": "podían",
+          "meaning": "能够（未完成过去时）",
+          "en": "could / were able to",
+          "es": "pretérito imperfecto de poder",
+          "lemma": "poder",
+          "pos": "verbo, pretérito imperfecto, 3ª persona del plural"
+        },
+        "por": {
+          "word": "por",
+          "meaning": "通过，由于，为了",
+          "en": "by / through / for",
+          "es": "preposición que indica causa, medio o lugar de tránsito",
+          "lemma": "por",
+          "pos": "preposición"
+        },
+        "porque": {
+          "word": "porque",
+          "meaning": "因为",
+          "en": "because",
+          "es": "conjunción causal que introduce una explicación",
+          "lemma": "porque",
+          "pos": "conjunción subordinante"
+        },
+        "posibles": {
+          "word": "posibles",
+          "meaning": "可能的（复数）",
+          "en": "possible",
+          "es": "que puede suceder o hacerse",
+          "lemma": "posible",
+          "pos": "adjetivo plural"
+        },
+        "practicar": {
+          "word": "practicar",
+          "meaning": "练习",
+          "en": "to practice",
+          "es": "ejecutar o realizar una actividad de forma continuada",
+          "lemma": "practicar",
+          "pos": "verbo infinitivo"
+        },
+        "prefería": {
+          "word": "prefería",
+          "meaning": "更喜欢（未完成过去时）",
+          "en": "preferred",
+          "es": "pretérito imperfecto de preferir",
+          "lemma": "preferir",
+          "pos": "verbo, pretérito imperfecto, 3ª persona del singular"
+        },
+        "preguntas": {
+          "word": "preguntas",
+          "meaning": "问题",
+          "en": "questions",
+          "es": "cuestiones que se plantean",
+          "lemma": "pregunta",
+          "pos": "sustantivo femenino plural"
+        },
+        "preparar": {
+          "word": "preparar",
+          "meaning": "准备",
+          "en": "to prepare",
+          "es": "hacer lo necesario para un fin",
+          "lemma": "preparar",
+          "pos": "verbo infinitivo"
+        },
+        "prepararon": {
+          "word": "prepararon",
+          "meaning": "准备（简单过去时）",
+          "en": "prepared",
+          "es": "pretérito perfecto simple de preparar",
+          "lemma": "preparar",
+          "pos": "verbo, pretérito perfecto simple, 3ª persona del plural"
+        },
+        "presentación": {
+          "word": "presentación",
+          "meaning": "汇报，演示，介绍",
+          "en": "presentation",
+          "es": "exposición de un tema ante un público",
+          "lemma": "presentación",
+          "pos": "sustantivo femenino singular"
+        },
+        "presentar": {
+          "word": "presentar",
+          "meaning": "展示，汇报",
+          "en": "to present",
+          "es": "exponer algo públicamente",
+          "lemma": "presentar",
+          "pos": "verbo infinitivo"
+        },
+        "previsto": {
+          "word": "previsto",
+          "meaning": "预期的，预计的",
+          "en": "foreseen / expected",
+          "es": "conocido o anunciado de antemano",
+          "lemma": "prever",
+          "pos": "participio / adjetivo masculino singular"
+        },
+        "principio": {
+          "word": "principio",
+          "meaning": "开始",
+          "en": "beginning",
+          "es": "primer momento de la existencia de algo",
+          "lemma": "principio",
+          "pos": "sustantivo masculino singular"
+        },
+        "problemas": {
+          "word": "problemas",
+          "meaning": "问题，困难",
+          "en": "problems",
+          "es": "cuestiones difíciles de resolver",
+          "lemma": "problema",
+          "pos": "sustantivo masculino plural"
+        },
+        "propio": {
+          "word": "propio",
+          "meaning": "自己的",
+          "en": "own",
+          "es": "perteneciente de forma exclusiva a alguien",
+          "lemma": "propio",
+          "pos": "adjetivo masculino singular"
+        },
+        "propuso": {
+          "word": "propuso",
+          "meaning": "提议，建议（简单过去时）",
+          "en": "proposed",
+          "es": "pretérito perfecto simple de proponer",
+          "lemma": "proponer",
+          "pos": "verbo, pretérito perfecto simple, 3ª persona del singular"
         }
       },
       "dict": {
@@ -22666,7 +23050,55 @@
         "grupo": "小组；团队",
         "habitual": "平时的；习惯性的",
         "había": "已经（助动词）",
-        "hacía": "产生（短语“hacía falta”）"
+        "hacía": "产生（短语“hacía falta”）",
+        "hayan": "有，助动词（虚拟式现在时第三人称复数）",
+        "hecho": "事实，做（过去分词）",
+        "hora": "小时，时间",
+        "horario": "时间表，日程",
+        "horas": "小时，时间（复数）",
+        "imágenes": "图像，图片",
+        "indicado": "指出的，标明的",
+        "leer": "阅读",
+        "llamar": "打电话，呼叫",
+        "llegó": "到达（简单过去时）",
+        "lo": "它，他（中性代词/宾格代词）",
+        "lugar": "地方，地点",
+        "mañana": "早晨，明天",
+        "media": "一半的，半",
+        "menos": "更少，减",
+        "mensaje": "消息，信息",
+        "mientras": "与此同时，在……期间",
+        "minutos": "分钟",
+        "mismo": "相同的，同样的",
+        "muchas": "许多的（阴性复数）",
+        "más": "更多",
+        "nueve": "九",
+        "nuevo": "新的",
+        "nuria": "努丽娅（人名）",
+        "objetivo": "目标，目的",
+        "orden": "顺序，条理",
+        "otro": "另一个，别的",
+        "otros": "其他人，别的（复数）",
+        "para": "为了，对于",
+        "partes": "部分（复数）",
+        "pensó": "想，认为（简单过去时）",
+        "poco": "一点，少量的",
+        "podían": "能够（未完成过去时）",
+        "por": "通过，由于，为了",
+        "porque": "因为",
+        "posibles": "可能的（复数）",
+        "practicar": "练习",
+        "prefería": "更喜欢（未完成过去时）",
+        "preguntas": "问题",
+        "preparar": "准备",
+        "prepararon": "准备（简单过去时）",
+        "presentación": "汇报，演示，介绍",
+        "presentar": "展示，汇报",
+        "previsto": "预期的，预计的",
+        "principio": "开始",
+        "problemas": "问题，困难",
+        "propio": "自己的",
+        "propuso": "提议，建议（简单过去时）"
       },
       "library": "core",
       "core_key": "B1:2",
@@ -25009,9 +25441,9 @@
   "core_rotation_v34": 4,
   "teaching_api": {
     "date": "2026-12-15",
-    "calls": 2,
-    "core": 1,
-    "news": 1
+    "calls": 4,
+    "core": 2,
+    "news": 2
   },
   "course_status_v34": {
     "authored_total": 30,
@@ -25029,22 +25461,22 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-15T01:45:18.933853+00:00",
+    "run_at": "2026-12-15T07:58:34.727701+00:00",
     "new_published": 0,
     "new_ids": [],
     "pending": 8,
-    "api_remaining": 3,
-    "api_error": "",
-    "next_retry_utc": null
+    "api_remaining": 1,
+    "api_error": "ReadTimeout",
+    "next_retry_utc": "2026-12-15T08:28:34.556770+00:00"
   },
   "api_health_v41": {
     "last_model": "gemini-3.8-flash",
     "last_scope": "news",
-    "last_attempt": "2026-12-15T01:43:59.432909+00:00",
-    "consecutive_failures": 0,
-    "retry_after": 0,
-    "last_error": "",
-    "last_http": 200,
-    "last_success": "2026-12-15T01:45:18.784164+00:00"
+    "last_attempt": "2026-12-15T07:56:04.424293+00:00",
+    "consecutive_failures": 1,
+    "retry_after": 1797323314.55677,
+    "last_error": "ReadTimeout",
+    "last_http": null,
+    "last_success": "2026-12-15T07:56:00.565095+00:00"
   }
 }
