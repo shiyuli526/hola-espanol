@@ -23634,6 +23634,390 @@
           "meaning": "一个；某个（阴性）",
           "en": "a; one",
           "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
+        },
+        "acercarse": {
+          "word": "acercarse",
+          "meaning": "接触，靠近",
+          "en": "to approach, to get closer to",
+          "es": "Aproximarse a algo o ponerse en contacto con una nueva realidad o experiencia.",
+          "lemma": "acercarse",
+          "pos": "verbo pronominal infinitivo"
+        },
+        "actividad": {
+          "word": "actividad",
+          "meaning": "活动",
+          "en": "activity",
+          "es": "Conjunto de tareas o acciones que realiza una persona o un grupo con un fin determinado.",
+          "lemma": "actividad",
+          "pos": "sustantivo femenino singular"
+        },
+        "actividades": {
+          "word": "actividades",
+          "meaning": "活动",
+          "en": "activities",
+          "es": "Conjunto de acciones o tareas programadas que se realizan en un lugar o comunidad.",
+          "lemma": "actividad",
+          "pos": "sustantivo femenino plural"
+        },
+        "adrián": {
+          "word": "adrián",
+          "meaning": "阿德里安（男子名）",
+          "en": "Adrián (proper name)",
+          "es": "Nombre de pila masculino propio de una persona.",
+          "lemma": "Adrián",
+          "pos": "sustantivo propio masculino singular"
+        },
+        "al": {
+          "word": "al",
+          "meaning": "在……时；向",
+          "en": "upon, when; to the",
+          "es": "Contracción de la preposición 'a' y el artículo 'el', usada ante infinitivo con valor temporal.",
+          "lemma": "al",
+          "pos": "contracción gramatical"
+        },
+        "algo": {
+          "word": "algo",
+          "meaning": "某物，某样东西",
+          "en": "something",
+          "es": "Pronombre indefinido que designa una cosa que no se nombra o no se especifica.",
+          "lemma": "algo",
+          "pos": "pronombre indefinido neutro"
+        },
+        "algunos": {
+          "word": "algunos",
+          "meaning": "一些，某些",
+          "en": "some",
+          "es": "Pronombre o adjetivo indefinido que designa una cantidad indeterminada de cosas o personas.",
+          "lemma": "alguno",
+          "pos": "pronombre indefinido masculino plural"
+        },
+        "aprender": {
+          "word": "aprender",
+          "meaning": "学习",
+          "en": "to learn",
+          "es": "Adquirir el conocimiento de algo por medio del estudio, el ejercicio o la experiencia.",
+          "lemma": "aprender",
+          "pos": "verbo transitivo/intransitivo infinitivo"
+        },
+        "aquella": {
+          "word": "aquella",
+          "meaning": "那次，那个",
+          "en": "that",
+          "es": "Demostrativo femenino singular que señala algo que está lejos temporal o espacialmente.",
+          "lemma": "aquel",
+          "pos": "adjetivo demostrativo femenino singular"
+        },
+        "barrio": {
+          "word": "barrio",
+          "meaning": "街区，社区",
+          "en": "neighborhood",
+          "es": "Cada una de las partes en que se dividen los pueblos y ciudades con cierta unidad espacial o social.",
+          "lemma": "barrio",
+          "pos": "sustantivo masculino singular"
+        },
+        "biblioteca": {
+          "word": "biblioteca",
+          "meaning": "图书馆",
+          "en": "library",
+          "es": "Institución o local donde se conservan y prestan libros para su consulta o lectura pública.",
+          "lemma": "biblioteca",
+          "pos": "sustantivo femenino singular"
+        },
+        "bibliotecaria": {
+          "word": "bibliotecaria",
+          "meaning": "图书管理员",
+          "en": "librarian",
+          "es": "Persona encargada de la organización, cuidado y servicio al público de una biblioteca.",
+          "lemma": "bibliotecaria",
+          "pos": "sustantivo femenino singular"
+        },
+        "bibliotecas": {
+          "word": "bibliotecas",
+          "meaning": "图书馆（复数）",
+          "en": "libraries",
+          "es": "Locales o instituciones donde se custodian conjuntos ordenados de libros para la consulta y el préstamo.",
+          "lemma": "biblioteca",
+          "pos": "sustantivo femenino plural"
+        },
+        "buscaba": {
+          "word": "buscaba",
+          "meaning": "寻找",
+          "en": "was looking for, sought",
+          "es": "Hacía diligencias para encontrar a alguien o algo.",
+          "lemma": "buscar",
+          "pos": "verbo transitivo pretérito imperfecto indicativo 3ª persona singular"
+        },
+        "cada": {
+          "word": "cada",
+          "meaning": "每个，每次",
+          "en": "each, every",
+          "es": "Adjetivo determinativo que precede a un sustantivo para referirse individualmente a todos los elementos de un conjunto.",
+          "lemma": "cada",
+          "pos": "adjetivo indefinido distributivo"
+        },
+        "catálogo": {
+          "word": "catálogo",
+          "meaning": "目录",
+          "en": "catalogue",
+          "es": "Registro o relación ordenada de los libros u otros fondos disponibles en una biblioteca.",
+          "lemma": "catálogo",
+          "pos": "sustantivo masculino singular"
+        },
+        "comentar": {
+          "word": "comentar",
+          "meaning": "讨论，评价",
+          "en": "to discuss, to comment on",
+          "es": "Explicar el sentido de un texto o dar opiniones y juicios sobre un tema o lectura en común.",
+          "lemma": "comentar",
+          "pos": "verbo transitivo infinitivo"
+        },
+        "como": {
+          "word": "como",
+          "meaning": "也；正如",
+          "en": "as well as, like",
+          "es": "Conjunción correlativa usada para coordinar elementos, frecuentemente en la estructura 'tanto... como'.",
+          "lemma": "como",
+          "pos": "conjunción correlativa"
+        },
+        "comprar": {
+          "word": "comprar",
+          "meaning": "购买，消费",
+          "en": "to buy, to purchase",
+          "es": "Adquirir un bien, producto o servicio a cambio de dinero.",
+          "lemma": "comprar",
+          "pos": "verbo transitivo infinitivo"
+        },
+        "con": {
+          "word": "con",
+          "meaning": "和……一起",
+          "en": "with",
+          "es": "Preposición que expresa compañía, concurrencia o medio con el que se hace algo.",
+          "lemma": "con",
+          "pos": "preposición"
+        },
+        "conocía": {
+          "word": "conocía",
+          "meaning": "认识，知道",
+          "en": "knew",
+          "es": "Tenía noticia o noción de la existencia de algo o alguien.",
+          "lemma": "conocer",
+          "pos": "verbo transitivo pretérito imperfecto indicativo 3ª persona singular"
+        },
+        "consistía": {
+          "word": "consistía",
+          "meaning": "由……组成，在于",
+          "en": "consisted of",
+          "es": "Estar compuesto o fundamentado en una determinada cosa o actividad.",
+          "lemma": "consistir",
+          "pos": "verbo intransitivo pretérito imperfecto indicativo 3ª persona singular"
+        },
+        "consultar": {
+          "word": "consultar",
+          "meaning": "查阅",
+          "en": "to check, to consult",
+          "es": "Examinar o registrar un libro, documento o catálogo para informarse de algo.",
+          "lemma": "consultar",
+          "pos": "verbo transitivo infinitivo"
+        },
+        "contexto": {
+          "word": "contexto",
+          "meaning": "语境，上下文",
+          "en": "context",
+          "es": "Entorno lingüístico o situacional que rodea una palabra y determina su significado.",
+          "lemma": "contexto",
+          "pos": "sustantivo masculino singular"
+        },
+        "conversación": {
+          "word": "conversación",
+          "meaning": "对话，交流",
+          "en": "conversation",
+          "es": "Acto de hablar e intercambiar ideas o impresiones entre dos o más personas.",
+          "lemma": "conversación",
+          "pos": "sustantivo femenino singular"
+        },
+        "corto": {
+          "word": "corto",
+          "meaning": "短的，简短的",
+          "en": "short",
+          "es": "Que tiene poca extensión o longitud en comparación con otros de su clase.",
+          "lemma": "corto",
+          "pos": "adjetivo calificativo masculino singular"
+        },
+        "cuando": {
+          "word": "cuando",
+          "meaning": "当……时",
+          "en": "when",
+          "es": "Conjunción o adverbio que introduce una subordinada referida al momento en que sucede un hecho.",
+          "lemma": "cuando",
+          "pos": "adverbio relativo / conjunción subordinante temporal"
+        },
+        "cuenta": {
+          "word": "cuenta",
+          "meaning": "（por su ~）自己，独自",
+          "en": "own (on one's own)",
+          "es": "En la locución 'por su cuenta', de forma autónoma o independiente sin ayuda ajena.",
+          "lemma": "cuenta",
+          "pos": "sustantivo femenino singular"
+        },
+        "cuento": {
+          "word": "cuento",
+          "meaning": "短篇故事",
+          "en": "short story, tale",
+          "es": "Narración breve de ficción o hechos reales con un argumento sencillo.",
+          "lemma": "cuento",
+          "pos": "sustantivo masculino singular"
+        },
+        "cómo": {
+          "word": "cómo",
+          "meaning": "如何，怎样",
+          "en": "how",
+          "es": "Adverbio interrogativo que expresa el modo o la manera en que se efectúa una acción.",
+          "lemma": "cómo",
+          "pos": "adverbio interrogativo"
+        },
+        "del": {
+          "word": "del",
+          "meaning": "……的（街区）",
+          "en": "of the",
+          "es": "Contracción de la preposición 'de' y el artículo masculino singular 'el'.",
+          "lemma": "del",
+          "pos": "contracción gramatical"
+        },
+        "delante": {
+          "word": "delante",
+          "meaning": "在前面（por delante de）",
+          "en": "in front of",
+          "es": "Adverbio de lugar que indica la parte anterior de algo; forma locución preposicional con 'por' y 'de'.",
+          "lemma": "delante",
+          "pos": "adverbio de lugar"
+        },
+        "descubrir": {
+          "word": "descubrir",
+          "meaning": "发现",
+          "en": "to discover",
+          "es": "Llegar a advertir, conocer o hallar algo que antes se ignoraba.",
+          "lemma": "descubrir",
+          "pos": "verbo transitivo infinitivo"
+        },
+        "desde": {
+          "word": "desde",
+          "meaning": "从……起",
+          "en": "from, since",
+          "es": "Preposición que señala el punto o momento inicial en el espacio o en el tiempo.",
+          "lemma": "desde",
+          "pos": "preposición"
+        },
+        "diferencia": {
+          "word": "diferencia",
+          "meaning": "差异，区别",
+          "en": "difference",
+          "es": "Cualidad o aspecto que distingue una cosa de otra; usada en la locución 'a diferencia de'.",
+          "lemma": "diferencia",
+          "pos": "sustantivo femenino singular"
+        },
+        "disponibles": {
+          "word": "disponibles",
+          "meaning": "可用的，有空的",
+          "en": "available",
+          "es": "Que se encuentran a disposición de las personas para ser utilizados o aprovechados.",
+          "lemma": "disponible",
+          "pos": "adjetivo calificativo común en cuanto al género plural"
+        },
+        "distintas": {
+          "word": "distintas",
+          "meaning": "不同的",
+          "en": "different, distinct",
+          "es": "Que no son iguales o que difieren entre sí en sus características.",
+          "lemma": "distinto",
+          "pos": "adjetivo calificativo femenino plural"
+        },
+        "documentos": {
+          "word": "documentos",
+          "meaning": "文件，证件",
+          "en": "documents, paperwork",
+          "es": "Escritos, testimonios o papeles que sirven para acreditar algo o justificar un trámite.",
+          "lemma": "documento",
+          "pos": "sustantivo masculino plural"
+        },
+        "donde": {
+          "word": "donde",
+          "meaning": "在……地方",
+          "en": "where",
+          "es": "Adverbio relativo que introduce una cláusula con referencia al lugar en que ocurre algo.",
+          "lemma": "donde",
+          "pos": "adverbio relativo de lugar"
+        },
+        "durante": {
+          "word": "durante",
+          "meaning": "在……期间",
+          "en": "during",
+          "es": "Preposición que denota el tiempo o lapso que se extiende el desarrollo de una acción.",
+          "lemma": "durante",
+          "pos": "preposición"
+        },
+        "eligió": {
+          "word": "eligió",
+          "meaning": "挑选，选择",
+          "en": "chose, selected",
+          "es": "Escogió o prefirió a una persona o cosa entre varias alternativas.",
+          "lemma": "elegir",
+          "pos": "verbo transitivo pretérito perfecto simple indicativo 3ª persona singular"
+        },
+        "encontró": {
+          "word": "encontró",
+          "meaning": "发现，找到",
+          "en": "found",
+          "es": "Halló a alguien o algo que se buscaba o de forma imprevista.",
+          "lemma": "encontrar",
+          "pos": "verbo transitivo pretérito perfecto simple indicativo 3ª persona singular"
+        },
+        "enseñó": {
+          "word": "enseñó",
+          "meaning": "展示，带领看",
+          "en": "showed",
+          "es": "Mostró o hizo ver algo a alguien de manera intencionada.",
+          "lemma": "enseñar",
+          "pos": "verbo transitivo pretérito perfecto simple indicativo 3ª persona singular"
+        },
+        "entonces": {
+          "word": "entonces",
+          "meaning": "那时",
+          "en": "then",
+          "es": "Adverbio de tiempo que alude a aquel tiempo o momento en el pasado.",
+          "lemma": "entonces",
+          "pos": "adverbio temporal"
+        },
+        "entró": {
+          "word": "entró",
+          "meaning": "进入",
+          "en": "entered, went in",
+          "es": "Pasó del exterior al interior de un lugar cerrado.",
+          "lemma": "entrar",
+          "pos": "verbo intransitivo pretérito perfecto simple indicativo 3ª persona singular"
+        },
+        "escena": {
+          "word": "escena",
+          "meaning": "场景，片段",
+          "en": "scene",
+          "es": "Parte de una obra teatral, literaria o fílmica que constituye una unidad de acción.",
+          "lemma": "escena",
+          "pos": "sustantivo femenino singular"
+        },
+        "escuchar": {
+          "word": "escuchar",
+          "meaning": "倾听，听",
+          "en": "to listen to, to hear",
+          "es": "Prestar atención conscientemente a lo que se oye.",
+          "lemma": "escuchar",
+          "pos": "verbo transitivo infinitivo"
+        },
+        "estudiar": {
+          "word": "estudiar",
+          "meaning": "学习",
+          "en": "to study",
+          "es": "Dedicar la atención y el esfuerzo mental a adquirir o fijar conocimientos.",
+          "lemma": "estudiar",
+          "pos": "verbo transitivo/intransitivo infinitivo"
         }
       },
       "dict": {
@@ -23651,7 +24035,55 @@
         "las": "阴性复数定冠词；她们/它们（直接宾语）",
         "los": "阳性复数定冠词；他们/它们（直接宾语）",
         "un": "一个；某个",
-        "una": "一个；某个（阴性）"
+        "una": "一个；某个（阴性）",
+        "acercarse": "接触，靠近",
+        "actividad": "活动",
+        "actividades": "活动",
+        "adrián": "阿德里安（男子名）",
+        "al": "在……时；向",
+        "algo": "某物，某样东西",
+        "algunos": "一些，某些",
+        "aprender": "学习",
+        "aquella": "那次，那个",
+        "barrio": "街区，社区",
+        "biblioteca": "图书馆",
+        "bibliotecaria": "图书管理员",
+        "bibliotecas": "图书馆（复数）",
+        "buscaba": "寻找",
+        "cada": "每个，每次",
+        "catálogo": "目录",
+        "comentar": "讨论，评价",
+        "como": "也；正如",
+        "comprar": "购买，消费",
+        "con": "和……一起",
+        "conocía": "认识，知道",
+        "consistía": "由……组成，在于",
+        "consultar": "查阅",
+        "contexto": "语境，上下文",
+        "conversación": "对话，交流",
+        "corto": "短的，简短的",
+        "cuando": "当……时",
+        "cuenta": "（por su ~）自己，独自",
+        "cuento": "短篇故事",
+        "cómo": "如何，怎样",
+        "del": "……的（街区）",
+        "delante": "在前面（por delante de）",
+        "descubrir": "发现",
+        "desde": "从……起",
+        "diferencia": "差异，区别",
+        "disponibles": "可用的，有空的",
+        "distintas": "不同的",
+        "documentos": "文件，证件",
+        "donde": "在……地方",
+        "durante": "在……期间",
+        "eligió": "挑选，选择",
+        "encontró": "发现，找到",
+        "enseñó": "展示，带领看",
+        "entonces": "那时",
+        "entró": "进入",
+        "escena": "场景，片段",
+        "escuchar": "倾听，听",
+        "estudiar": "学习"
       },
       "library": "core",
       "core_key": "B1:3",
@@ -25729,10 +26161,10 @@
   },
   "core_rotation_v34": 4,
   "teaching_api": {
-    "date": "2026-12-16",
-    "calls": 5,
-    "core": 2,
-    "news": 3
+    "date": "2026-12-17",
+    "calls": 2,
+    "core": 1,
+    "news": 1
   },
   "course_status_v34": {
     "authored_total": 30,
@@ -25750,22 +26182,22 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-16T22:39:57.612302+00:00",
+    "run_at": "2026-12-17T01:36:05.064597+00:00",
     "new_published": 0,
     "new_ids": [],
     "pending": 7,
-    "api_remaining": 0,
+    "api_remaining": 3,
     "api_error": "HTTP 503",
-    "next_retry_utc": "2026-12-16T07:55:27.193387+00:00"
+    "next_retry_utc": "2026-12-17T02:06:04.894146+00:00"
   },
   "api_health_v41": {
     "last_model": "gemini-3.8-flash",
     "last_scope": "news",
-    "last_attempt": "2026-12-16T07:25:24.861743+00:00",
+    "last_attempt": "2026-12-17T01:36:03.159963+00:00",
     "consecutive_failures": 1,
-    "retry_after": 1797407727.193387,
+    "retry_after": 1797473164.894146,
     "last_error": "HTTP 503",
     "last_http": 503,
-    "last_success": "2026-12-16T07:25:22.623700+00:00"
+    "last_success": "2026-12-17T01:36:00.389522+00:00"
   }
 }
