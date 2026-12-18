@@ -24909,6 +24909,262 @@
   "audio_recovery_v29": true,
   "teaching_pending": [
     {
+      "level": "B1",
+      "genre": "report",
+      "title": "课程 B1-05：一道菜如何连接不同家庭的故事",
+      "esTitle": "Recetas que viajan con las personas",
+      "pairs": [
+        [
+          "En un encuentro cultural ficticio, varias familias que viven en el mismo barrio organizan una comida en la que cada una lleva un plato preparado en casa.",
+          "在一场虚构的文化交流活动里，住在同一街区的几户家庭组织了一次聚餐，每家都带来一道自己做的菜。"
+        ],
+        [
+          "La propuesta inicial consiste en compartir no solo los alimentos, sino también la historia de las recetas y las razones por las que las preparan.",
+          "最初的想法不仅是分享食物，还要分享菜谱背后的故事，以及为什么做这些菜。"
+        ],
+        [
+          "Una mujer presenta una sopa que aprendió de su padre y explica que ahora utiliza verduras diferentes porque no siempre encuentra los ingredientes originales.",
+          "一位女士介绍了一道从父亲那里学来的汤，并解释说，由于不总能找到原来的食材，她现在会使用不同蔬菜。"
+        ],
+        [
+          "Otro participante cuenta que en su familia una misma receta cambia según la época del año y el tiempo disponible para cocinar.",
+          "另一位参加者说，在他家里，同一道菜谱会根据季节和可用的烹饪时间发生变化。"
+        ],
+        [
+          "Durante la comida, algunos vecinos preguntan por los condimentos y descubren que hay sabores parecidos en platos que tienen nombres muy distintos.",
+          "吃饭时，一些邻居询问调味料，发现名字差异很大的菜肴也可能有相似的味道。"
+        ],
+        [
+          "Sin embargo, una de las organizadoras recuerda que probar un plato no significa conocer por completo la cultura de la persona que lo ha preparado.",
+          "然而，一位组织者提醒大家，尝一道菜并不意味着已经完整了解做这道菜的人的文化。"
+        ],
+        [
+          "Cada familia tiene sus propias costumbres y puede seguir una tradición, modificarla o incluso decidir que una receta ya no forma parte de su vida cotidiana.",
+          "每个家庭都有自己的习惯，可以延续一种传统、修改它，甚至决定不再让一道菜属于自己的日常生活。"
+        ],
+        [
+          "Por eso, los participantes deciden escribir pequeñas historias junto a las recetas, en lugar de presentar cada plato como representante de todo un país.",
+          "因此，参加者决定在菜谱旁写一些小故事，而不是把每道菜都当作整个国家的代表。"
+        ],
+        [
+          "La actividad sirve para dar a conocer experiencias personales y, al mismo tiempo, para acercarse a otras formas de entender lo que se come.",
+          "这项活动有助于让他人了解个人经历，同时接触不同的饮食理解方式。"
+        ],
+        [
+          "Al acabar la reunión, las personas se llevan ideas para cocinar y preguntas que pueden seguir comentando en futuros encuentros.",
+          "活动结束时，人们带着新的烹饪点子，也带着能在以后聚会继续讨论的问题离开。"
+        ]
+      ],
+      "grammar": "目标：解释一种文化交流现象并避免概括。① razones por las que… 关系从句；② no solo…, sino también… 表示递进；sin embargo 引入限制。语块：dar a conocer 让人了解；acercarse a 接近、了解；formar parte de 属于；en lugar de 代替。迁移：Explica cómo cambia una receta en tu familia y evita presentarla como la única forma correcta. 本文为模拟文化活动，不将菜肴归属或习俗写成未核实事实。",
+      "questions": [
+        {
+          "q": "¿Por qué cambia los ingredientes de su sopa la primera participante?",
+          "options": [
+            "Porque no le gusta cocinar.",
+            "Porque no siempre encuentra los originales.",
+            "Porque la receta exige verduras nuevas cada día."
+          ],
+          "answer": 1,
+          "evidence": "no siempre encuentra los ingredientes originales"
+        },
+        {
+          "q": "¿Qué matiz introduce la organizadora?",
+          "options": [
+            "Todas las recetas deben conservarse sin cambios.",
+            "Solo se puede compartir comida del mismo país.",
+            "Un plato no representa toda la cultura de quien lo prepara."
+          ],
+          "answer": 2,
+          "evidence": "probar un plato no significa conocer por completo la cultura"
+        },
+        {
+          "q": "¿Qué deciden añadir junto a las recetas?",
+          "options": [
+            "Pequeñas historias personales.",
+            "Una clasificación oficial de países.",
+            "Precios de todos los ingredientes."
+          ],
+          "answer": 0,
+          "evidence": "escribir pequeñas historias junto a las recetas"
+        }
+      ],
+      "course": {
+        "level": "B1",
+        "sequence": 4,
+        "unit": 2,
+        "cycle": 1,
+        "phase": "transfer",
+        "unit_title": "Culture and discovery",
+        "grammar": "relative clauses and accessible explanation",
+        "theme": "a cultural tradition explained with sourced facts or labelled fiction",
+        "expressions": "dar a conocer; acercarse a; a diferencia de; servir para",
+        "review_expressions": "darse cuenta; a medida que; acabar por; desde entonces",
+        "objective": "Reuse earlier targets in a different situation"
+      },
+      "lexicon": {
+        "y": {
+          "meaning": "和",
+          "en": "and",
+          "es": "Une palabras o ideas.",
+          "lemma": "y",
+          "pos": "conjunción"
+        },
+        "o": {
+          "lemma": "o",
+          "pos": "conjunción disyuntiva",
+          "meaning": "或者",
+          "en": "or",
+          "es": "Presenta alternativas."
+        },
+        "sin": {
+          "lemma": "sin",
+          "pos": "preposición",
+          "meaning": "没有；不……",
+          "en": "without",
+          "es": "Indica ausencia de algo o de una acción."
+        },
+        "muy": {
+          "lemma": "muy",
+          "pos": "adverbio de grado",
+          "meaning": "很；非常",
+          "en": "very",
+          "es": "Intensifica el significado de un adjetivo o adverbio."
+        },
+        "de": {
+          "lemma": "de",
+          "pos": "preposición",
+          "meaning": "的；从；用于固定搭配",
+          "en": "of; from; in fixed expressions",
+          "es": "Relaciona elementos, indica origen, pertenencia u otras relaciones."
+        },
+        "a": {
+          "lemma": "a",
+          "pos": "preposición",
+          "meaning": "向；到；在（时间）；引出补语",
+          "en": "to; at; marks certain complements",
+          "es": "Indica destino, hora o introduce determinados complementos."
+        },
+        "en": {
+          "lemma": "en",
+          "pos": "preposición",
+          "meaning": "在；用；处于",
+          "en": "in; on; at; by",
+          "es": "Indica lugar, situación, medio u otras relaciones."
+        },
+        "no": {
+          "lemma": "no",
+          "pos": "adverbio de negación",
+          "meaning": "不；没有；不是",
+          "en": "no; not",
+          "es": "Niega una afirmación, acción o idea."
+        },
+        "el": {
+          "lemma": "el",
+          "pos": "artículo determinado masculino singular",
+          "meaning": "阳性单数定冠词",
+          "en": "the",
+          "es": "Determina un nombre masculino singular."
+        },
+        "la": {
+          "lemma": "el / la",
+          "pos": "artículo determinado o pronombre átono femenino",
+          "meaning": "阴性定冠词；她/它（直接宾语代词）",
+          "en": "the; her; it",
+          "es": "Determina un nombre femenino o sustituye un complemento directo femenino."
+        },
+        "las": {
+          "lemma": "el / la",
+          "pos": "artículo determinado o pronombre átono femenino plural",
+          "meaning": "阴性复数定冠词；她们/它们（直接宾语）",
+          "en": "the; them",
+          "es": "Determina nombres femeninos plurales o sustituye un complemento directo femenino plural."
+        },
+        "los": {
+          "lemma": "el",
+          "pos": "artículo determinado o pronombre átono masculino plural",
+          "meaning": "阳性复数定冠词；他们/它们（直接宾语）",
+          "en": "the; them",
+          "es": "Determina nombres masculinos plurales o sustituye un complemento directo masculino plural."
+        },
+        "un": {
+          "lemma": "uno",
+          "pos": "artículo indeterminado masculino singular",
+          "meaning": "一个；某个",
+          "en": "a; one",
+          "es": "Introduce un nombre masculino singular no identificado o indica una unidad."
+        },
+        "una": {
+          "lemma": "uno",
+          "pos": "artículo indeterminado femenino singular",
+          "meaning": "一个；某个（阴性）",
+          "en": "a; one",
+          "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
+        }
+      },
+      "dict": {
+        "y": "和",
+        "o": "或者",
+        "sin": "没有；不……",
+        "muy": "很；非常",
+        "de": "的；从；用于固定搭配",
+        "a": "向；到；在（时间）；引出补语",
+        "en": "在；用；处于",
+        "no": "不；没有；不是",
+        "el": "阳性单数定冠词",
+        "la": "阴性定冠词；她/它（直接宾语代词）",
+        "las": "阴性复数定冠词；她们/它们（直接宾语）",
+        "los": "阳性复数定冠词；他们/它们（直接宾语）",
+        "un": "一个；某个",
+        "una": "一个；某个（阴性）"
+      },
+      "library": "core",
+      "core_key": "B1:4",
+      "_rich_v32": true,
+      "id": "core-b1-05",
+      "source": {
+        "name": "原创固定课程 · CEFR/PCIC分级参考（非新闻）",
+        "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm",
+        "date": "2026-11-26"
+      },
+      "cover": "covers/culture.svg",
+      "quality": {
+        "rubric": "CEFR/PCIC-inspired; ChatGPT-authored and self-edited; not independently certified",
+        "estimated_level": "B1",
+        "authored": true
+      },
+      "_reviewed": true,
+      "_source": {
+        "kind": "original",
+        "name": "原创教学",
+        "title": "Recetas que viajan con las personas",
+        "course": {
+          "level": "B1",
+          "sequence": 4,
+          "unit": 2,
+          "cycle": 1,
+          "phase": "transfer",
+          "unit_title": "Culture and discovery",
+          "grammar": "relative clauses and accessible explanation",
+          "theme": "a cultural tradition explained with sourced facts or labelled fiction",
+          "expressions": "dar a conocer; acercarse a; a diferencia de; servir para",
+          "review_expressions": "darse cuenta; a medida que; acabar por; desde entonces",
+          "objective": "Reuse earlier targets in a different situation"
+        }
+      },
+      "audio": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
       "level": "B2",
       "genre": "analysis",
       "title": "课程 B2-01：公共空间应该怎样服务不同人群",
@@ -25876,262 +26132,6 @@
       ]
     },
     {
-      "level": "B1",
-      "genre": "report",
-      "title": "课程 B1-05：一道菜如何连接不同家庭的故事",
-      "esTitle": "Recetas que viajan con las personas",
-      "pairs": [
-        [
-          "En un encuentro cultural ficticio, varias familias que viven en el mismo barrio organizan una comida en la que cada una lleva un plato preparado en casa.",
-          "在一场虚构的文化交流活动里，住在同一街区的几户家庭组织了一次聚餐，每家都带来一道自己做的菜。"
-        ],
-        [
-          "La propuesta inicial consiste en compartir no solo los alimentos, sino también la historia de las recetas y las razones por las que las preparan.",
-          "最初的想法不仅是分享食物，还要分享菜谱背后的故事，以及为什么做这些菜。"
-        ],
-        [
-          "Una mujer presenta una sopa que aprendió de su padre y explica que ahora utiliza verduras diferentes porque no siempre encuentra los ingredientes originales.",
-          "一位女士介绍了一道从父亲那里学来的汤，并解释说，由于不总能找到原来的食材，她现在会使用不同蔬菜。"
-        ],
-        [
-          "Otro participante cuenta que en su familia una misma receta cambia según la época del año y el tiempo disponible para cocinar.",
-          "另一位参加者说，在他家里，同一道菜谱会根据季节和可用的烹饪时间发生变化。"
-        ],
-        [
-          "Durante la comida, algunos vecinos preguntan por los condimentos y descubren que hay sabores parecidos en platos que tienen nombres muy distintos.",
-          "吃饭时，一些邻居询问调味料，发现名字差异很大的菜肴也可能有相似的味道。"
-        ],
-        [
-          "Sin embargo, una de las organizadoras recuerda que probar un plato no significa conocer por completo la cultura de la persona que lo ha preparado.",
-          "然而，一位组织者提醒大家，尝一道菜并不意味着已经完整了解做这道菜的人的文化。"
-        ],
-        [
-          "Cada familia tiene sus propias costumbres y puede seguir una tradición, modificarla o incluso decidir que una receta ya no forma parte de su vida cotidiana.",
-          "每个家庭都有自己的习惯，可以延续一种传统、修改它，甚至决定不再让一道菜属于自己的日常生活。"
-        ],
-        [
-          "Por eso, los participantes deciden escribir pequeñas historias junto a las recetas, en lugar de presentar cada plato como representante de todo un país.",
-          "因此，参加者决定在菜谱旁写一些小故事，而不是把每道菜都当作整个国家的代表。"
-        ],
-        [
-          "La actividad sirve para dar a conocer experiencias personales y, al mismo tiempo, para acercarse a otras formas de entender lo que se come.",
-          "这项活动有助于让他人了解个人经历，同时接触不同的饮食理解方式。"
-        ],
-        [
-          "Al acabar la reunión, las personas se llevan ideas para cocinar y preguntas que pueden seguir comentando en futuros encuentros.",
-          "活动结束时，人们带着新的烹饪点子，也带着能在以后聚会继续讨论的问题离开。"
-        ]
-      ],
-      "grammar": "目标：解释一种文化交流现象并避免概括。① razones por las que… 关系从句；② no solo…, sino también… 表示递进；sin embargo 引入限制。语块：dar a conocer 让人了解；acercarse a 接近、了解；formar parte de 属于；en lugar de 代替。迁移：Explica cómo cambia una receta en tu familia y evita presentarla como la única forma correcta. 本文为模拟文化活动，不将菜肴归属或习俗写成未核实事实。",
-      "questions": [
-        {
-          "q": "¿Por qué cambia los ingredientes de su sopa la primera participante?",
-          "options": [
-            "Porque no le gusta cocinar.",
-            "Porque no siempre encuentra los originales.",
-            "Porque la receta exige verduras nuevas cada día."
-          ],
-          "answer": 1,
-          "evidence": "no siempre encuentra los ingredientes originales"
-        },
-        {
-          "q": "¿Qué matiz introduce la organizadora?",
-          "options": [
-            "Todas las recetas deben conservarse sin cambios.",
-            "Solo se puede compartir comida del mismo país.",
-            "Un plato no representa toda la cultura de quien lo prepara."
-          ],
-          "answer": 2,
-          "evidence": "probar un plato no significa conocer por completo la cultura"
-        },
-        {
-          "q": "¿Qué deciden añadir junto a las recetas?",
-          "options": [
-            "Pequeñas historias personales.",
-            "Una clasificación oficial de países.",
-            "Precios de todos los ingredientes."
-          ],
-          "answer": 0,
-          "evidence": "escribir pequeñas historias junto a las recetas"
-        }
-      ],
-      "course": {
-        "level": "B1",
-        "sequence": 4,
-        "unit": 2,
-        "cycle": 1,
-        "phase": "transfer",
-        "unit_title": "Culture and discovery",
-        "grammar": "relative clauses and accessible explanation",
-        "theme": "a cultural tradition explained with sourced facts or labelled fiction",
-        "expressions": "dar a conocer; acercarse a; a diferencia de; servir para",
-        "review_expressions": "darse cuenta; a medida que; acabar por; desde entonces",
-        "objective": "Reuse earlier targets in a different situation"
-      },
-      "lexicon": {
-        "y": {
-          "meaning": "和",
-          "en": "and",
-          "es": "Une palabras o ideas.",
-          "lemma": "y",
-          "pos": "conjunción"
-        },
-        "o": {
-          "lemma": "o",
-          "pos": "conjunción disyuntiva",
-          "meaning": "或者",
-          "en": "or",
-          "es": "Presenta alternativas."
-        },
-        "sin": {
-          "lemma": "sin",
-          "pos": "preposición",
-          "meaning": "没有；不……",
-          "en": "without",
-          "es": "Indica ausencia de algo o de una acción."
-        },
-        "muy": {
-          "lemma": "muy",
-          "pos": "adverbio de grado",
-          "meaning": "很；非常",
-          "en": "very",
-          "es": "Intensifica el significado de un adjetivo o adverbio."
-        },
-        "de": {
-          "lemma": "de",
-          "pos": "preposición",
-          "meaning": "的；从；用于固定搭配",
-          "en": "of; from; in fixed expressions",
-          "es": "Relaciona elementos, indica origen, pertenencia u otras relaciones."
-        },
-        "a": {
-          "lemma": "a",
-          "pos": "preposición",
-          "meaning": "向；到；在（时间）；引出补语",
-          "en": "to; at; marks certain complements",
-          "es": "Indica destino, hora o introduce determinados complementos."
-        },
-        "en": {
-          "lemma": "en",
-          "pos": "preposición",
-          "meaning": "在；用；处于",
-          "en": "in; on; at; by",
-          "es": "Indica lugar, situación, medio u otras relaciones."
-        },
-        "no": {
-          "lemma": "no",
-          "pos": "adverbio de negación",
-          "meaning": "不；没有；不是",
-          "en": "no; not",
-          "es": "Niega una afirmación, acción o idea."
-        },
-        "el": {
-          "lemma": "el",
-          "pos": "artículo determinado masculino singular",
-          "meaning": "阳性单数定冠词",
-          "en": "the",
-          "es": "Determina un nombre masculino singular."
-        },
-        "la": {
-          "lemma": "el / la",
-          "pos": "artículo determinado o pronombre átono femenino",
-          "meaning": "阴性定冠词；她/它（直接宾语代词）",
-          "en": "the; her; it",
-          "es": "Determina un nombre femenino o sustituye un complemento directo femenino."
-        },
-        "las": {
-          "lemma": "el / la",
-          "pos": "artículo determinado o pronombre átono femenino plural",
-          "meaning": "阴性复数定冠词；她们/它们（直接宾语）",
-          "en": "the; them",
-          "es": "Determina nombres femeninos plurales o sustituye un complemento directo femenino plural."
-        },
-        "los": {
-          "lemma": "el",
-          "pos": "artículo determinado o pronombre átono masculino plural",
-          "meaning": "阳性复数定冠词；他们/它们（直接宾语）",
-          "en": "the; them",
-          "es": "Determina nombres masculinos plurales o sustituye un complemento directo masculino plural."
-        },
-        "un": {
-          "lemma": "uno",
-          "pos": "artículo indeterminado masculino singular",
-          "meaning": "一个；某个",
-          "en": "a; one",
-          "es": "Introduce un nombre masculino singular no identificado o indica una unidad."
-        },
-        "una": {
-          "lemma": "uno",
-          "pos": "artículo indeterminado femenino singular",
-          "meaning": "一个；某个（阴性）",
-          "en": "a; one",
-          "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
-        }
-      },
-      "dict": {
-        "y": "和",
-        "o": "或者",
-        "sin": "没有；不……",
-        "muy": "很；非常",
-        "de": "的；从；用于固定搭配",
-        "a": "向；到；在（时间）；引出补语",
-        "en": "在；用；处于",
-        "no": "不；没有；不是",
-        "el": "阳性单数定冠词",
-        "la": "阴性定冠词；她/它（直接宾语代词）",
-        "las": "阴性复数定冠词；她们/它们（直接宾语）",
-        "los": "阳性复数定冠词；他们/它们（直接宾语）",
-        "un": "一个；某个",
-        "una": "一个；某个（阴性）"
-      },
-      "library": "core",
-      "core_key": "B1:4",
-      "_rich_v32": true,
-      "id": "core-b1-05",
-      "source": {
-        "name": "原创固定课程 · CEFR/PCIC分级参考（非新闻）",
-        "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm",
-        "date": "2026-11-26"
-      },
-      "cover": "covers/culture.svg",
-      "quality": {
-        "rubric": "CEFR/PCIC-inspired; ChatGPT-authored and self-edited; not independently certified",
-        "estimated_level": "B1",
-        "authored": true
-      },
-      "_reviewed": true,
-      "_source": {
-        "kind": "original",
-        "name": "原创教学",
-        "title": "Recetas que viajan con las personas",
-        "course": {
-          "level": "B1",
-          "sequence": 4,
-          "unit": 2,
-          "cycle": 1,
-          "phase": "transfer",
-          "unit_title": "Culture and discovery",
-          "grammar": "relative clauses and accessible explanation",
-          "theme": "a cultural tradition explained with sourced facts or labelled fiction",
-          "expressions": "dar a conocer; acercarse a; a diferencia de; servir para",
-          "review_expressions": "darse cuenta; a medida que; acabar por; desde entonces",
-          "objective": "Reuse earlier targets in a different situation"
-        }
-      },
-      "audio": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "level": "B2",
       "genre": "report",
       "title": "课程 B2-02：远程办公与协作如何找到平衡",
@@ -26938,9 +26938,9 @@
   "core_rotation_v34": 4,
   "teaching_api": {
     "date": "2026-12-18",
-    "calls": 4,
+    "calls": 5,
     "core": 2,
-    "news": 2
+    "news": 3
   },
   "course_status_v34": {
     "authored_total": 30,
@@ -26958,24 +26958,22 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-18T12:46:05.668134+00:00",
-    "new_published": 1,
-    "new_ids": [
-      "core-b1-04"
-    ],
+    "run_at": "2026-12-18T16:29:20.189687+00:00",
+    "new_published": 0,
+    "new_ids": [],
     "pending": 6,
-    "api_remaining": 1,
+    "api_remaining": 0,
     "api_error": "",
     "next_retry_utc": null
   },
   "api_health_v41": {
     "last_model": "gemini-3.8-flash",
     "last_scope": "news",
-    "last_attempt": "2026-12-18T12:44:45.482684+00:00",
+    "last_attempt": "2026-12-18T16:29:05.039005+00:00",
     "consecutive_failures": 0,
     "retry_after": 0,
     "last_error": "",
     "last_http": 200,
-    "last_success": "2026-12-18T12:45:53.767515+00:00"
+    "last_success": "2026-12-18T16:29:20.030352+00:00"
   }
 }
