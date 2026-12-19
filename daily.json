@@ -23406,6 +23406,1464 @@
       ]
     },
     {
+      "level": "B1",
+      "genre": "report",
+      "title": "课程 B1-05：一道菜如何连接不同家庭的故事",
+      "esTitle": "Recetas que viajan con las personas",
+      "pairs": [
+        [
+          "En un encuentro cultural ficticio, varias familias que viven en el mismo barrio organizan una comida en la que cada una lleva un plato preparado en casa.",
+          "在一场虚构的文化交流活动里，住在同一街区的几户家庭组织了一次聚餐，每家都带来一道自己做的菜。"
+        ],
+        [
+          "La propuesta inicial consiste en compartir no solo los alimentos, sino también la historia de las recetas y las razones por las que las preparan.",
+          "最初的想法不仅是分享食物，还要分享菜谱背后的故事，以及为什么做这些菜。"
+        ],
+        [
+          "Una mujer presenta una sopa que aprendió de su padre y explica que ahora utiliza verduras diferentes porque no siempre encuentra los ingredientes originales.",
+          "一位女士介绍了一道从父亲那里学来的汤，并解释说，由于不总能找到原来的食材，她现在会使用不同蔬菜。"
+        ],
+        [
+          "Otro participante cuenta que en su familia una misma receta cambia según la época del año y el tiempo disponible para cocinar.",
+          "另一位参加者说，在他家里，同一道菜谱会根据季节和可用的烹饪时间发生变化。"
+        ],
+        [
+          "Durante la comida, algunos vecinos preguntan por los condimentos y descubren que hay sabores parecidos en platos que tienen nombres muy distintos.",
+          "吃饭时，一些邻居询问调味料，发现名字差异很大的菜肴也可能有相似的味道。"
+        ],
+        [
+          "Sin embargo, una de las organizadoras recuerda que probar un plato no significa conocer por completo la cultura de la persona que lo ha preparado.",
+          "然而，一位组织者提醒大家，尝一道菜并不意味着已经完整了解做这道菜的人的文化。"
+        ],
+        [
+          "Cada familia tiene sus propias costumbres y puede seguir una tradición, modificarla o incluso decidir que una receta ya no forma parte de su vida cotidiana.",
+          "每个家庭都有自己的习惯，可以延续一种传统、修改它，甚至决定不再让一道菜属于自己的日常生活。"
+        ],
+        [
+          "Por eso, los participantes deciden escribir pequeñas historias junto a las recetas, en lugar de presentar cada plato como representante de todo un país.",
+          "因此，参加者决定在菜谱旁写一些小故事，而不是把每道菜都当作整个国家的代表。"
+        ],
+        [
+          "La actividad sirve para dar a conocer experiencias personales y, al mismo tiempo, para acercarse a otras formas de entender lo que se come.",
+          "这项活动有助于让他人了解个人经历，同时接触不同的饮食理解方式。"
+        ],
+        [
+          "Al acabar la reunión, las personas se llevan ideas para cocinar y preguntas que pueden seguir comentando en futuros encuentros.",
+          "活动结束时，人们带着新的烹饪点子，也带着能在以后聚会继续讨论的问题离开。"
+        ]
+      ],
+      "grammar": "目标：解释一种文化交流现象并避免概括。① razones por las que… 关系从句；② no solo…, sino también… 表示递进；sin embargo 引入限制。语块：dar a conocer 让人了解；acercarse a 接近、了解；formar parte de 属于；en lugar de 代替。迁移：Explica cómo cambia una receta en tu familia y evita presentarla como la única forma correcta. 本文为模拟文化活动，不将菜肴归属或习俗写成未核实事实。",
+      "questions": [
+        {
+          "q": "¿Por qué cambia los ingredientes de su sopa la primera participante?",
+          "options": [
+            "Porque no le gusta cocinar.",
+            "Porque no siempre encuentra los originales.",
+            "Porque la receta exige verduras nuevas cada día."
+          ],
+          "answer": 1,
+          "evidence": "no siempre encuentra los ingredientes originales"
+        },
+        {
+          "q": "¿Qué matiz introduce la organizadora?",
+          "options": [
+            "Todas las recetas deben conservarse sin cambios.",
+            "Solo se puede compartir comida del mismo país.",
+            "Un plato no representa toda la cultura de quien lo prepara."
+          ],
+          "answer": 2,
+          "evidence": "probar un plato no significa conocer por completo la cultura"
+        },
+        {
+          "q": "¿Qué deciden añadir junto a las recetas?",
+          "options": [
+            "Pequeñas historias personales.",
+            "Una clasificación oficial de países.",
+            "Precios de todos los ingredientes."
+          ],
+          "answer": 0,
+          "evidence": "escribir pequeñas historias junto a las recetas"
+        }
+      ],
+      "course": {
+        "level": "B1",
+        "sequence": 4,
+        "unit": 2,
+        "cycle": 1,
+        "phase": "transfer",
+        "unit_title": "Culture and discovery",
+        "grammar": "relative clauses and accessible explanation",
+        "theme": "a cultural tradition explained with sourced facts or labelled fiction",
+        "expressions": "dar a conocer; acercarse a; a diferencia de; servir para",
+        "review_expressions": "darse cuenta; a medida que; acabar por; desde entonces",
+        "objective": "Reuse earlier targets in a different situation"
+      },
+      "lexicon": {
+        "y": {
+          "meaning": "和",
+          "en": "and",
+          "es": "Une palabras o ideas.",
+          "lemma": "y",
+          "pos": "conjunción"
+        },
+        "o": {
+          "lemma": "o",
+          "pos": "conjunción disyuntiva",
+          "meaning": "或者",
+          "en": "or",
+          "es": "Presenta alternativas."
+        },
+        "sin": {
+          "lemma": "sin",
+          "pos": "preposición",
+          "meaning": "没有；不……",
+          "en": "without",
+          "es": "Indica ausencia de algo o de una acción."
+        },
+        "muy": {
+          "lemma": "muy",
+          "pos": "adverbio de grado",
+          "meaning": "很；非常",
+          "en": "very",
+          "es": "Intensifica el significado de un adjetivo o adverbio."
+        },
+        "de": {
+          "lemma": "de",
+          "pos": "preposición",
+          "meaning": "的；从；用于固定搭配",
+          "en": "of; from; in fixed expressions",
+          "es": "Relaciona elementos, indica origen, pertenencia u otras relaciones."
+        },
+        "a": {
+          "lemma": "a",
+          "pos": "preposición",
+          "meaning": "向；到；在（时间）；引出补语",
+          "en": "to; at; marks certain complements",
+          "es": "Indica destino, hora o introduce determinados complementos."
+        },
+        "en": {
+          "lemma": "en",
+          "pos": "preposición",
+          "meaning": "在；用；处于",
+          "en": "in; on; at; by",
+          "es": "Indica lugar, situación, medio u otras relaciones."
+        },
+        "no": {
+          "lemma": "no",
+          "pos": "adverbio de negación",
+          "meaning": "不；没有；不是",
+          "en": "no; not",
+          "es": "Niega una afirmación, acción o idea."
+        },
+        "el": {
+          "lemma": "el",
+          "pos": "artículo determinado masculino singular",
+          "meaning": "阳性单数定冠词",
+          "en": "the",
+          "es": "Determina un nombre masculino singular."
+        },
+        "la": {
+          "lemma": "el / la",
+          "pos": "artículo determinado o pronombre átono femenino",
+          "meaning": "阴性定冠词；她/它（直接宾语代词）",
+          "en": "the; her; it",
+          "es": "Determina un nombre femenino o sustituye un complemento directo femenino."
+        },
+        "las": {
+          "lemma": "el / la",
+          "pos": "artículo determinado o pronombre átono femenino plural",
+          "meaning": "阴性复数定冠词；她们/它们（直接宾语）",
+          "en": "the; them",
+          "es": "Determina nombres femeninos plurales o sustituye un complemento directo femenino plural."
+        },
+        "los": {
+          "lemma": "el",
+          "pos": "artículo determinado o pronombre átono masculino plural",
+          "meaning": "阳性复数定冠词；他们/它们（直接宾语）",
+          "en": "the; them",
+          "es": "Determina nombres masculinos plurales o sustituye un complemento directo masculino plural."
+        },
+        "un": {
+          "lemma": "uno",
+          "pos": "artículo indeterminado masculino singular",
+          "meaning": "一个；某个",
+          "en": "a; one",
+          "es": "Introduce un nombre masculino singular no identificado o indica una unidad."
+        },
+        "una": {
+          "lemma": "uno",
+          "pos": "artículo indeterminado femenino singular",
+          "meaning": "一个；某个（阴性）",
+          "en": "a; one",
+          "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
+        },
+        "acabar": {
+          "word": "acabar",
+          "meaning": "结束",
+          "en": "to finish",
+          "es": "terminar o finalizar una acción o un periodo",
+          "lemma": "acabar",
+          "pos": "verbo infinitivo"
+        },
+        "acercarse": {
+          "word": "acercarse",
+          "meaning": "接近",
+          "en": "to approach",
+          "es": "aproximarse a algo o alguien",
+          "lemma": "acercarse",
+          "pos": "verbo pronominal infinitivo"
+        },
+        "actividad": {
+          "word": "actividad",
+          "meaning": "活动",
+          "en": "activity",
+          "es": "conjunto de operaciones o tareas que se realizan",
+          "lemma": "actividad",
+          "pos": "sustantivo femenino singular"
+        },
+        "ahora": {
+          "word": "ahora",
+          "meaning": "现在",
+          "en": "now",
+          "es": "en el momento presente",
+          "lemma": "ahora",
+          "pos": "adverbio de tiempo"
+        },
+        "al": {
+          "word": "al",
+          "meaning": "在...时 / 到...去",
+          "en": "upon / to the",
+          "es": "contracción de la preposición a y el artículo el",
+          "lemma": "a",
+          "pos": "contracción gramatical"
+        },
+        "algunos": {
+          "word": "algunos",
+          "meaning": "一些",
+          "en": "some",
+          "es": "cierto número de personas o cosas, indeterminado",
+          "lemma": "alguno",
+          "pos": "adjetivo indefinido masculino plural"
+        },
+        "alimentos": {
+          "word": "alimentos",
+          "meaning": "食物",
+          "en": "foods",
+          "es": "sustancias que se comen o beben para nutrirse",
+          "lemma": "alimento",
+          "pos": "sustantivo masculino plural"
+        },
+        "aprendió": {
+          "word": "aprendió",
+          "meaning": "学习，学会",
+          "en": "learned",
+          "es": "adquirió el conocimiento de algo",
+          "lemma": "aprender",
+          "pos": "verbo pretérito indefinido 3ª persona singular"
+        },
+        "año": {
+          "word": "año",
+          "meaning": "年",
+          "en": "year",
+          "es": "periodo de doce meses",
+          "lemma": "año",
+          "pos": "sustantivo masculino singular"
+        },
+        "barrio": {
+          "word": "barrio",
+          "meaning": "街区，社区",
+          "en": "neighborhood",
+          "es": "cada una de las partes en que se dividen los pueblos o ciudades",
+          "lemma": "barrio",
+          "pos": "sustantivo masculino singular"
+        },
+        "cada": {
+          "word": "cada",
+          "meaning": "每",
+          "en": "each",
+          "es": "determina a cada uno de los individuos de un conjunto",
+          "lemma": "cada",
+          "pos": "adjetivo determinante indefinido"
+        },
+        "cambia": {
+          "word": "cambia",
+          "meaning": "改变，变化",
+          "en": "changes",
+          "es": "se transforma o modifica",
+          "lemma": "cambiar",
+          "pos": "verbo presente de indicativo 3ª persona singular"
+        },
+        "casa": {
+          "word": "casa",
+          "meaning": "家，房屋",
+          "en": "home / house",
+          "es": "edificio o lugar para habitar",
+          "lemma": "casa",
+          "pos": "sustantivo femenino singular"
+        },
+        "cocinar": {
+          "word": "cocinar",
+          "meaning": "烹饪，做饭",
+          "en": "to cook",
+          "es": "preparar los alimentos para ser consumidos",
+          "lemma": "cocinar",
+          "pos": "verbo infinitivo"
+        },
+        "come": {
+          "word": "come",
+          "meaning": "吃",
+          "en": "eats",
+          "es": "toma alimento",
+          "lemma": "comer",
+          "pos": "verbo presente de indicativo 3ª persona singular"
+        },
+        "comentando": {
+          "word": "comentando",
+          "meaning": "评论，讨论",
+          "en": "discussing / commenting",
+          "es": "hablando o discutiendo sobre algo",
+          "lemma": "comentar",
+          "pos": "verbo gerundio"
+        },
+        "comida": {
+          "word": "comida",
+          "meaning": "聚餐，食物",
+          "en": "meal / food",
+          "es": "comida como evento de reunión o alimento preparado",
+          "lemma": "comida",
+          "pos": "sustantivo femenino singular"
+        },
+        "como": {
+          "word": "como",
+          "meaning": "作为 / 像",
+          "en": "as / like",
+          "es": "partícula comparativa o de equivalencia",
+          "lemma": "como",
+          "pos": "adverbio / conjunción"
+        },
+        "compartir": {
+          "word": "compartir",
+          "meaning": "分享",
+          "en": "to share",
+          "es": "repartir o utilizar algo en común",
+          "lemma": "compartir",
+          "pos": "verbo infinitivo"
+        },
+        "completo": {
+          "word": "completo",
+          "meaning": "完整地，完全",
+          "en": "completely / full",
+          "es": "de forma total o entera",
+          "lemma": "completo",
+          "pos": "adjetivo / adverbio"
+        },
+        "condimentos": {
+          "word": "condimentos",
+          "meaning": "调味料",
+          "en": "condiments / seasonings",
+          "es": "sustancias que se añaden a la comida para darle sabor",
+          "lemma": "condimento",
+          "pos": "sustantivo masculino plural"
+        },
+        "conocer": {
+          "word": "conocer",
+          "meaning": "了解，认识",
+          "en": "to know / to get to know",
+          "es": "tener noción o información sobre algo o alguien",
+          "lemma": "conocer",
+          "pos": "verbo infinitivo"
+        },
+        "consiste": {
+          "word": "consiste",
+          "meaning": "在于，由...组成",
+          "en": "consists",
+          "es": "basa su esencia o contenido en algo",
+          "lemma": "consistir",
+          "pos": "verbo presente de indicativo 3ª persona singular"
+        },
+        "costumbres": {
+          "word": "costumbres",
+          "meaning": "习俗，习惯",
+          "en": "customs / habits",
+          "es": "hábitos o prácticas tradicionales de una comunidad",
+          "lemma": "costumbre",
+          "pos": "sustantivo femenino plural"
+        },
+        "cotidiana": {
+          "word": "cotidiana",
+          "meaning": "日常的",
+          "en": "daily",
+          "es": "que ocurre con frecuencia todos los días",
+          "lemma": "cotidiano",
+          "pos": "adjetivo femenino singular"
+        },
+        "cuenta": {
+          "word": "cuenta",
+          "meaning": "讲述，叙述",
+          "en": "relates / tells",
+          "es": "narra o relata un hecho",
+          "lemma": "contar",
+          "pos": "verbo presente de indicativo 3ª persona singular"
+        },
+        "cultura": {
+          "word": "cultura",
+          "meaning": "文化",
+          "en": "culture",
+          "es": "conjunto de modos de vida, costumbres y conocimientos de un grupo",
+          "lemma": "cultura",
+          "pos": "sustantivo femenino singular"
+        },
+        "cultural": {
+          "word": "cultural",
+          "meaning": "文化的",
+          "en": "cultural",
+          "es": "relativo a la cultura",
+          "lemma": "cultural",
+          "pos": "adjetivo singular"
+        },
+        "dar": {
+          "word": "dar",
+          "meaning": "给予，使",
+          "en": "to give",
+          "es": "ofrecer o proporcionar algo",
+          "lemma": "dar",
+          "pos": "verbo infinitivo"
+        },
+        "deciden": {
+          "word": "deciden",
+          "meaning": "决定",
+          "en": "decide",
+          "es": "toman una resolución sobre algo",
+          "lemma": "decidir",
+          "pos": "verbo presente de indicativo 3ª persona plural"
+        },
+        "decidir": {
+          "word": "decidir",
+          "meaning": "决定",
+          "en": "to decide",
+          "es": "tomar una determinación",
+          "lemma": "decidir",
+          "pos": "verbo infinitivo"
+        },
+        "del": {
+          "word": "del",
+          "meaning": "的（de + el）",
+          "en": "of the",
+          "es": "contracción de la preposición de y el artículo el",
+          "lemma": "de",
+          "pos": "contracción gramatical"
+        },
+        "descubren": {
+          "word": "descubren",
+          "meaning": "发现",
+          "en": "discover",
+          "es": "hallan o encuentran algo desconocido",
+          "lemma": "descubrir",
+          "pos": "verbo presente de indicativo 3ª persona plural"
+        },
+        "diferentes": {
+          "word": "diferentes",
+          "meaning": "不同的",
+          "en": "different",
+          "es": "que no es igual a otra cosa",
+          "lemma": "diferente",
+          "pos": "adjetivo plural"
+        },
+        "disponible": {
+          "word": "disponible",
+          "meaning": "可用的，有空的",
+          "en": "available",
+          "es": "que se puede utilizar o está listo para su uso",
+          "lemma": "disponible",
+          "pos": "adjetivo singular"
+        },
+        "distintos": {
+          "word": "distintos",
+          "meaning": "不同的，各种各样的",
+          "en": "distinct / different",
+          "es": "que divergen o son diversos entre sí",
+          "lemma": "distinto",
+          "pos": "adjetivo masculino plural"
+        },
+        "durante": {
+          "word": "durante",
+          "meaning": "在...期间",
+          "en": "during",
+          "es": "en el transcurso de un tiempo",
+          "lemma": "durante",
+          "pos": "preposición"
+        },
+        "embargo": {
+          "word": "embargo",
+          "meaning": "然而（sin embargo）",
+          "en": "however",
+          "es": "obstáculo o impedimento (usado en la locución conjuntiva sin embargo)",
+          "lemma": "embargo",
+          "pos": "sustantivo masculino singular"
+        },
+        "encuentra": {
+          "word": "encuentra",
+          "meaning": "找到，发现",
+          "en": "finds",
+          "es": "halla una cosa que se busca",
+          "lemma": "encontrar",
+          "pos": "verbo presente de indicativo 3ª persona singular"
+        },
+        "encuentro": {
+          "word": "encuentro",
+          "meaning": "聚会，相遇",
+          "en": "gathering / encounter",
+          "es": "reunión o acto de juntarse personas",
+          "lemma": "encuentro",
+          "pos": "sustantivo masculino singular"
+        },
+        "encuentros": {
+          "word": "encuentros",
+          "meaning": "聚会，相遇（复数）",
+          "en": "gatherings / encounters",
+          "es": "reuniones o actos de juntarse personas",
+          "lemma": "encuentro",
+          "pos": "sustantivo masculino plural"
+        },
+        "entender": {
+          "word": "entender",
+          "meaning": "理解，懂",
+          "en": "to understand",
+          "es": "comprender el sentido de algo",
+          "lemma": "entender",
+          "pos": "verbo infinitivo"
+        },
+        "escribir": {
+          "word": "escribir",
+          "meaning": "写，书写",
+          "en": "to write",
+          "es": "representar palabras o ideas con letras",
+          "lemma": "escribir",
+          "pos": "verbo infinitivo"
+        },
+        "eso": {
+          "word": "eso",
+          "meaning": "这，那（中性代词）",
+          "en": "that",
+          "es": "pronombre demostrativo neutro que se refiere a algo ya mencionado",
+          "lemma": "ese",
+          "pos": "pronombre demostrativo neutro"
+        },
+        "experiencias": {
+          "word": "experiencias",
+          "meaning": "经历，经验",
+          "en": "experiences",
+          "es": "circunstancias o vivencias personales",
+          "lemma": "experiencia",
+          "pos": "sustantivo femenino plural"
+        },
+        "explica": {
+          "word": "explica",
+          "meaning": "解释",
+          "en": "explains",
+          "es": "da a entender un tema aclarando sus puntos",
+          "lemma": "explicar",
+          "pos": "verbo presente de indicativo 3ª persona singular"
+        },
+        "familia": {
+          "word": "familia",
+          "meaning": "家庭",
+          "en": "family",
+          "es": "grupo de personas parientes que conviven",
+          "lemma": "familia",
+          "pos": "sustantivo femenino singular"
+        },
+        "familias": {
+          "word": "familias",
+          "meaning": "家庭（复数）",
+          "en": "families",
+          "es": "grupos de personas parientes que conviven",
+          "lemma": "familia",
+          "pos": "sustantivo femenino plural"
+        },
+        "ficticio": {
+          "word": "ficticio",
+          "meaning": "虚构的",
+          "en": "fictional",
+          "es": "que es producto de la imaginación y no de la realidad",
+          "lemma": "ficticio",
+          "pos": "adjetivo masculino singular"
+        },
+        "forma": {
+          "word": "forma",
+          "meaning": "方式，形式",
+          "en": "way, form",
+          "es": "modo o manera de hacer algo",
+          "lemma": "forma",
+          "pos": "sustantivo femenino singular"
+        },
+        "formas": {
+          "word": "formas",
+          "meaning": "方式，形式（复数）",
+          "en": "ways, forms",
+          "es": "modo o manera de hacer algo en plural",
+          "lemma": "forma",
+          "pos": "sustantivo femenino plural"
+        },
+        "futuros": {
+          "word": "futuros",
+          "meaning": "未来的",
+          "en": "future",
+          "es": "que ha de suceder en el tiempo posterior al presente",
+          "lemma": "futuro",
+          "pos": "adjetivo masculino plural"
+        },
+        "ha": {
+          "word": "ha",
+          "meaning": "（他/她/它）已经（用于构成复合时态）",
+          "en": "has",
+          "es": "tercera persona del singular del presente de indicativo del verbo auxiliar haber",
+          "lemma": "haber",
+          "pos": "verbo auxiliar 3ª persona singular"
+        },
+        "hay": {
+          "word": "hay",
+          "meaning": "有（存在）",
+          "en": "there is, there are",
+          "es": "forma impersonal del verbo haber que expresa existencia",
+          "lemma": "haber",
+          "pos": "verbo impersonal"
+        },
+        "historia": {
+          "word": "historia",
+          "meaning": "历史，故事",
+          "en": "history, story",
+          "es": "narración de acontecimientos pasados o relato de ficción",
+          "lemma": "historia",
+          "pos": "sustantivo femenino singular"
+        },
+        "historias": {
+          "word": "historias",
+          "meaning": "故事（复数）",
+          "en": "stories",
+          "es": "narraciones o relatos en plural",
+          "lemma": "historia",
+          "pos": "sustantivo femenino plural"
+        },
+        "ideas": {
+          "word": "ideas",
+          "meaning": "主意，点子",
+          "en": "ideas",
+          "es": "pensamientos o plan para realizar algo",
+          "lemma": "idea",
+          "pos": "sustantivo femenino plural"
+        },
+        "incluso": {
+          "word": "incluso",
+          "meaning": "甚至",
+          "en": "even",
+          "es": "expresa inclusión o término imprevisto",
+          "lemma": "incluso",
+          "pos": "adverbio"
+        },
+        "ingredientes": {
+          "word": "ingredientes",
+          "meaning": "配料，成分",
+          "en": "ingredients",
+          "es": "cada una de las sustancias que entran en la composición de un plato",
+          "lemma": "ingrediente",
+          "pos": "sustantivo masculino plural"
+        },
+        "inicial": {
+          "word": "inicial",
+          "meaning": "最初的，开始的",
+          "en": "initial",
+          "es": "que se considera como principio u origen",
+          "lemma": "inicial",
+          "pos": "adjetivo singular"
+        },
+        "junto": {
+          "word": "junto",
+          "meaning": "在……旁边，与……一起",
+          "en": "next to, together",
+          "es": "en compañía o cerca de otra cosa",
+          "lemma": "junto",
+          "pos": "adverbio / adjetivo"
+        },
+        "lleva": {
+          "word": "lleva",
+          "meaning": "携带，带有，穿着",
+          "en": "carries, takes, wears",
+          "es": "conducir algo de un lugar a otro o contenerlo",
+          "lemma": "llevar",
+          "pos": "verbo presente indicativo 3ª persona singular"
+        },
+        "llevan": {
+          "word": "llevan",
+          "meaning": "携带，带有（复数）",
+          "en": "carry, take",
+          "es": "conducir algo de un lugar a otro en plural",
+          "lemma": "llevar",
+          "pos": "verbo presente indicativo 3ª persona plural"
+        },
+        "lo": {
+          "word": "lo",
+          "meaning": "它，那（中性代词或宾格代词）",
+          "en": "it, that",
+          "es": "pronombre personal átono de tercera persona masculino singular o artículo neutro",
+          "lemma": "él / lo",
+          "pos": "pronombre / artículo"
+        },
+        "lugar": {
+          "word": "lugar",
+          "meaning": "地方，场所",
+          "en": "place",
+          "es": "porción de espacio ocupada o por ocupar por algo",
+          "lemma": "lugar",
+          "pos": "sustantivo masculino singular"
+        },
+        "misma": {
+          "word": "misma",
+          "meaning": "同一的，相同的（阴性）",
+          "en": "same",
+          "es": "exactamente igual o idéntica en género femenino",
+          "lemma": "mismo",
+          "pos": "adjetivo femenino singular"
+        },
+        "mismo": {
+          "word": "mismo",
+          "meaning": "同一的，相同的（阳性）",
+          "en": "same",
+          "es": "exactamente igual o idéntico en género masculino",
+          "lemma": "mismo",
+          "pos": "adjetivo masculino singular"
+        },
+        "modificarla": {
+          "word": "modificarla",
+          "meaning": "修改它",
+          "en": "to modify it",
+          "es": "cambiar algo alterando su forma o contenido añadiendo un pronombre",
+          "lemma": "modificar",
+          "pos": "verbo infinitivo con pronombre"
+        },
+        "mujer": {
+          "word": "mujer",
+          "meaning": "女人，妇女",
+          "en": "woman",
+          "es": "persona de sexo femenino",
+          "lemma": "mujer",
+          "pos": "sustantivo femenino singular"
+        },
+        "nombres": {
+          "word": "nombres",
+          "meaning": "名字，名称",
+          "en": "names",
+          "es": "palabras con que se designan los seres o cosas",
+          "lemma": "nombre",
+          "pos": "sustantivo masculino plural"
+        },
+        "organizadoras": {
+          "word": "organizadoras",
+          "meaning": "组织者（阴性复数）",
+          "en": "organizers",
+          "es": "personas de sexo femenino que disponen o preparan algo",
+          "lemma": "organizador",
+          "pos": "sustantivo y adjetivo femenino plural"
+        },
+        "organizan": {
+          "word": "organizan",
+          "meaning": "组织，筹办",
+          "en": "organize",
+          "es": "preparar una cosa pensando en todos los detalles",
+          "lemma": "organizar",
+          "pos": "verbo presente indicativo 3ª persona plural"
+        },
+        "originales": {
+          "word": "originales",
+          "meaning": "原本的，最初的，原汁原味的",
+          "en": "original",
+          "es": "que resulta nuevo, independiente y primitivo en su clase",
+          "lemma": "original",
+          "pos": "adjetivo plural"
+        },
+        "otras": {
+          "word": "otras",
+          "meaning": "其他的（阴性复数）",
+          "en": "other",
+          "es": "que es diferente o adicional en género femenino plural",
+          "lemma": "otro",
+          "pos": "adjetivo / pronombre femenino plural"
+        },
+        "otro": {
+          "word": "otro",
+          "meaning": "另一个（阳性单数）",
+          "en": "other, another",
+          "es": "que es diferente o adicional en género masculino singular",
+          "lemma": "otro",
+          "pos": "adjetivo / pronombre masculino singular"
+        },
+        "padre": {
+          "word": "padre",
+          "meaning": "父亲",
+          "en": "father",
+          "es": "progenitor varón",
+          "lemma": "padre",
+          "pos": "sustantivo masculino singular"
+        },
+        "para": {
+          "word": "para",
+          "meaning": "为了，对于",
+          "en": "for, in order to",
+          "es": "indica el fin o destino de una acción",
+          "lemma": "para",
+          "pos": "preposición"
+        },
+        "parecidos": {
+          "word": "parecidos",
+          "meaning": "相似的",
+          "en": "similar",
+          "es": "que tiene semejanza con algo",
+          "lemma": "parecido",
+          "pos": "adjetivo masculino plural"
+        },
+        "parte": {
+          "word": "parte",
+          "meaning": "部分",
+          "en": "part",
+          "es": "porción de un todo",
+          "lemma": "parte",
+          "pos": "sustantivo femenino singular"
+        },
+        "participante": {
+          "word": "participante",
+          "meaning": "参与者",
+          "en": "participant",
+          "es": "persona que toma parte en un evento o actividad",
+          "lemma": "participante",
+          "pos": "sustantivo singular"
+        },
+        "participantes": {
+          "word": "participantes",
+          "meaning": "参与者（复数）",
+          "en": "participants",
+          "es": "personas que toman parte en un evento o actividad en plural",
+          "lemma": "participante",
+          "pos": "sustantivo plural"
+        },
+        "país": {
+          "word": "país",
+          "meaning": "国家",
+          "en": "country",
+          "es": "nación, región o territorio",
+          "lemma": "país",
+          "pos": "sustantivo masculino singular"
+        },
+        "pequeñas": {
+          "word": "pequeñas",
+          "meaning": "小的（阴性复数）",
+          "en": "small",
+          "es": "que tiene un tamaño reducido en género femenino plural",
+          "lemma": "pequeño",
+          "pos": "adjetivo femenino plural"
+        },
+        "persona": {
+          "word": "persona",
+          "meaning": "人",
+          "en": "person",
+          "es": "individuo de la especie humana",
+          "lemma": "persona",
+          "pos": "sustantivo femenino singular"
+        },
+        "personales": {
+          "word": "personales",
+          "meaning": "个人的",
+          "en": "personal",
+          "es": "perteneciente o relativo a una persona en plural",
+          "lemma": "personal",
+          "pos": "adjetivo plural"
+        },
+        "personas": {
+          "word": "personas",
+          "meaning": "人（复数）",
+          "en": "people, persons",
+          "es": "individuos de la especie humana en plural",
+          "lemma": "persona",
+          "pos": "sustantivo femenino plural"
+        },
+        "plato": {
+          "word": "plato",
+          "meaning": "盘子，一道菜",
+          "en": "plate, dish",
+          "es": "recipiente para comer o alimento preparado de cierta manera",
+          "lemma": "plato",
+          "pos": "sustantivo masculino singular"
+        },
+        "platos": {
+          "word": "platos",
+          "meaning": "盘子，菜肴（复数）",
+          "en": "plates, dishes",
+          "es": "recipientes para comer o alimentos preparados en plural",
+          "lemma": "plato",
+          "pos": "sustantivo masculino plural"
+        },
+        "por": {
+          "word": "por",
+          "meaning": "通过，因为，由于",
+          "en": "by, for, because of",
+          "es": "indica causa, motivo o agente",
+          "lemma": "por",
+          "pos": "preposición"
+        },
+        "porque": {
+          "word": "porque",
+          "meaning": "因为",
+          "en": "because",
+          "es": "conjunción causal que introduce la razón de algo",
+          "lemma": "porque",
+          "pos": "conjunción"
+        },
+        "preguntan": {
+          "word": "preguntan",
+          "meaning": "询问，提问",
+          "en": "ask",
+          "es": "interrogar a alguien para saber algo",
+          "lemma": "preguntar",
+          "pos": "verbo presente indicativo 3ª persona plural"
+        },
+        "preguntas": {
+          "word": "preguntas",
+          "meaning": "问题",
+          "en": "questions",
+          "es": "expresión verbal con que se interroga",
+          "lemma": "pregunta",
+          "pos": "sustantivo femenino plural"
+        },
+        "preparado": {
+          "word": "preparado",
+          "meaning": "准备好的，做好的",
+          "en": "prepared",
+          "es": "que está listo o elaborado previamente",
+          "lemma": "preparar",
+          "pos": "participio / adjetivo masculino singular"
+        },
+        "preparan": {
+          "word": "preparan",
+          "meaning": "准备，制作（食物）",
+          "en": "prepare",
+          "es": "hacer o elaborar algo como comida",
+          "lemma": "preparar",
+          "pos": "verbo presente indicativo 3ª persona plural"
+        },
+        "presenta": {
+          "word": "presenta",
+          "meaning": "介绍，呈现",
+          "en": "presents, introduces",
+          "es": "dar a conocer o exponer algo o a alguien",
+          "lemma": "presentar",
+          "pos": "verbo presente indicativo 3ª persona singular"
+        },
+        "presentar": {
+          "word": "presentar",
+          "meaning": "介绍，呈现（动词原形）",
+          "en": "to present, to introduce",
+          "es": "dar a conocer o exponer algo o a alguien en forma no personal",
+          "lemma": "presentar",
+          "pos": "verbo infinitivo"
+        },
+        "probar": {
+          "word": "probar",
+          "meaning": "品尝",
+          "en": "to taste",
+          "es": "experimentar el sabor de un alimento",
+          "lemma": "probar",
+          "pos": "verbo infinitivo"
+        },
+        "propias": {
+          "word": "propias",
+          "meaning": "自己的",
+          "en": "own",
+          "es": "pertenecientes a alguien en particular",
+          "lemma": "propio",
+          "pos": "adjetivo femenino plural"
+        },
+        "propuesta": {
+          "word": "propuesta",
+          "meaning": "提议",
+          "en": "proposal",
+          "es": "idea o plan que se presenta para que se acepte",
+          "lemma": "propuesta",
+          "pos": "sustantivo femenino singular"
+        },
+        "puede": {
+          "word": "puede",
+          "meaning": "能够",
+          "en": "can",
+          "es": "tiene la capacidad o posibilidad de hacer algo",
+          "lemma": "poder",
+          "pos": "verbo 3ª persona singular presente indicativo"
+        },
+        "pueden": {
+          "word": "pueden",
+          "meaning": "能够",
+          "en": "can",
+          "es": "tienen la capacidad o posibilidad de hacer algo",
+          "lemma": "poder",
+          "pos": "verbo 3ª persona plural presente indicativo"
+        },
+        "que": {
+          "word": "que",
+          "meaning": "引导从句或连接词",
+          "en": "that",
+          "es": "conjunción o pronombre relativo para introducir elementos",
+          "lemma": "que",
+          "pos": "conjunción / pronombre"
+        },
+        "razones": {
+          "word": "razones",
+          "meaning": "理由",
+          "en": "reasons",
+          "es": "motivos o explicaciones para hacer algo",
+          "lemma": "razón",
+          "pos": "sustantivo femenino plural"
+        },
+        "receta": {
+          "word": "receta",
+          "meaning": "食谱",
+          "en": "recipe",
+          "es": "conjunto de instrucciones para preparar un plato",
+          "lemma": "receta",
+          "pos": "sustantivo femenino singular"
+        },
+        "recetas": {
+          "word": "recetas",
+          "meaning": "食谱",
+          "en": "recipes",
+          "es": "conjuntos de instrucciones para preparar platos",
+          "lemma": "receta",
+          "pos": "sustantivo femenino plural"
+        },
+        "recuerda": {
+          "word": "recuerda",
+          "meaning": "提醒，记得",
+          "en": "reminds",
+          "es": "trae a la memoria o advierte algo a alguien",
+          "lemma": "recordar",
+          "pos": "verbo 3ª persona singular presente indicativo"
+        },
+        "representante": {
+          "word": "representante",
+          "meaning": "代表",
+          "en": "representative",
+          "es": "persona o cosa que representa a otra o a un grupo",
+          "lemma": "representante",
+          "pos": "sustantivo común singular"
+        },
+        "reunión": {
+          "word": "reunión",
+          "meaning": "聚会，会议",
+          "en": "gathering",
+          "es": "acto de juntarse varias personas",
+          "lemma": "reunión",
+          "pos": "sustantivo femenino singular"
+        },
+        "sabores": {
+          "word": "sabores",
+          "meaning": "味道",
+          "en": "flavors",
+          "es": "sensaciones que ciertos alimentos producen en el gusto",
+          "lemma": "sabor",
+          "pos": "sustantivo masculino plural"
+        },
+        "se": {
+          "word": "se",
+          "meaning": "自反代词",
+          "en": "reflexive pronoun",
+          "es": "pronombre personal átono reflexivo o impersonal",
+          "lemma": "se",
+          "pos": "pronombre átono"
+        },
+        "seguir": {
+          "word": "seguir",
+          "meaning": "继续，遵循",
+          "en": "to continue",
+          "es": "proseguir con una acción o mantener una conducta",
+          "lemma": "seguir",
+          "pos": "verbo infinitivo"
+        },
+        "según": {
+          "word": "según",
+          "meaning": "根据",
+          "en": "according to",
+          "es": "conforme a o dependiendo de",
+          "lemma": "según",
+          "pos": "preposición"
+        },
+        "siempre": {
+          "word": "siempre",
+          "meaning": "总是",
+          "en": "always",
+          "es": "en todo momento o continuamente",
+          "lemma": "siempre",
+          "pos": "adverbio"
+        },
+        "significa": {
+          "word": "significa",
+          "meaning": "意味着",
+          "en": "means",
+          "es": "tiene determinado sentido o expresa un concepto",
+          "lemma": "significar",
+          "pos": "verbo 3ª persona singular presente indicativo"
+        },
+        "sino": {
+          "word": "sino",
+          "meaning": "而是",
+          "en": "but rather",
+          "es": "expresa oposición o corrección frente a una negación previa",
+          "lemma": "sino",
+          "pos": "conjunción adversativa"
+        },
+        "sirve": {
+          "word": "sirve",
+          "meaning": "用于，有帮助",
+          "en": "serves",
+          "es": "es útil o cumple una función determinada",
+          "lemma": "servir",
+          "pos": "verbo 3ª persona singular presente indicativo"
+        },
+        "solo": {
+          "word": "solo",
+          "meaning": "仅仅，只",
+          "en": "only",
+          "es": "solamente o únicamente",
+          "lemma": "solo",
+          "pos": "adverbio"
+        },
+        "sopa": {
+          "word": "sopa",
+          "meaning": "汤",
+          "en": "soup",
+          "es": "plato de comida líquido elaborado con caldo",
+          "lemma": "sopa",
+          "pos": "sustantivo femenino singular"
+        },
+        "su": {
+          "word": "su",
+          "meaning": "他的/她的/您的/他们的",
+          "en": "his/her/your/their",
+          "es": "adjetivo posesivo correspondiente a la tercera persona",
+          "lemma": "su",
+          "pos": "adjetivo posesivo singular"
+        },
+        "sus": {
+          "word": "sus",
+          "meaning": "他们的/她们的/您的（复数）",
+          "en": "their/his/her/your (plural)",
+          "es": "adjetivo posesivo correspondiente a varias personas o cosas",
+          "lemma": "su",
+          "pos": "adjetivo posesivo plural"
+        },
+        "también": {
+          "word": "también",
+          "meaning": "也",
+          "en": "also",
+          "es": "igualmente o de la misma manera",
+          "lemma": "también",
+          "pos": "adverbio"
+        },
+        "tiempo": {
+          "word": "tiempo",
+          "meaning": "时间",
+          "en": "time",
+          "es": "duración de las cosas o periodo disponible",
+          "lemma": "tiempo",
+          "pos": "sustantivo masculino singular"
+        },
+        "tiene": {
+          "word": "tiene",
+          "meaning": "有",
+          "en": "has",
+          "es": "posee o experimenta algo",
+          "lemma": "tener",
+          "pos": "verbo 3ª persona singular presente indicativo"
+        },
+        "tienen": {
+          "word": "tienen",
+          "meaning": "有",
+          "en": "have",
+          "es": "poseen o experimentan algo",
+          "lemma": "tener",
+          "pos": "verbo 3ª persona plural presente indicativo"
+        },
+        "todo": {
+          "word": "todo",
+          "meaning": "所有，全部",
+          "en": "all / whole",
+          "es": "la totalidad de algo",
+          "lemma": "todo",
+          "pos": "adjetivo / pronombre"
+        },
+        "tradición": {
+          "word": "tradición",
+          "meaning": "传统",
+          "en": "tradition",
+          "es": "transmisión de costumbres y cultura de generación en generación",
+          "lemma": "tradición",
+          "pos": "sustantivo femenino singular"
+        },
+        "utiliza": {
+          "word": "utiliza",
+          "meaning": "使用",
+          "en": "uses",
+          "es": "emplea algo para un fin",
+          "lemma": "utilizar",
+          "pos": "verbo 3ª persona singular presente indicativo"
+        },
+        "varias": {
+          "word": "varias",
+          "meaning": "几个，各种",
+          "en": "several",
+          "es": "más de uno pero sin llegar a ser muchos",
+          "lemma": "vario",
+          "pos": "adjetivo femenino plural"
+        },
+        "vecinos": {
+          "word": "vecinos",
+          "meaning": "邻居",
+          "en": "neighbors",
+          "es": "habitantes que viven cerca unos de otros",
+          "lemma": "vecino",
+          "pos": "sustantivo masculino plural"
+        },
+        "verduras": {
+          "word": "verduras",
+          "meaning": "蔬菜",
+          "en": "vegetables",
+          "es": "hortalizas que se consumen como alimento",
+          "lemma": "verdura",
+          "pos": "sustantivo femenino plural"
+        },
+        "vida": {
+          "word": "vida",
+          "meaning": "生活，生命",
+          "en": "life",
+          "es": "existencia humana o modo de vivir",
+          "lemma": "vida",
+          "pos": "sustantivo femenino singular"
+        },
+        "viven": {
+          "word": "viven",
+          "meaning": "居住，生活",
+          "en": "live",
+          "es": "habitan en un lugar determinado",
+          "lemma": "vivir",
+          "pos": "verbo 3ª persona plural presente indicativo"
+        },
+        "ya": {
+          "word": "ya",
+          "meaning": "已经，不再",
+          "en": "already / no longer",
+          "es": "indica el cambio de una situación anterior",
+          "lemma": "ya",
+          "pos": "adverbio"
+        },
+        "época": {
+          "word": "época",
+          "meaning": "时期，季节",
+          "en": "season / period",
+          "es": "periodo temporal o estación del año",
+          "lemma": "época",
+          "pos": "sustantivo femenino singular"
+        }
+      },
+      "dict": {
+        "y": "和",
+        "o": "或者",
+        "sin": "没有；不……",
+        "muy": "很；非常",
+        "de": "的；从；用于固定搭配",
+        "a": "向；到；在（时间）；引出补语",
+        "en": "在；用；处于",
+        "no": "不；没有；不是",
+        "el": "阳性单数定冠词",
+        "la": "阴性定冠词；她/它（直接宾语代词）",
+        "las": "阴性复数定冠词；她们/它们（直接宾语）",
+        "los": "阳性复数定冠词；他们/它们（直接宾语）",
+        "un": "一个；某个",
+        "una": "一个；某个（阴性）",
+        "acabar": "结束",
+        "acercarse": "接近",
+        "actividad": "活动",
+        "ahora": "现在",
+        "al": "在...时 / 到...去",
+        "algunos": "一些",
+        "alimentos": "食物",
+        "aprendió": "学习，学会",
+        "año": "年",
+        "barrio": "街区，社区",
+        "cada": "每",
+        "cambia": "改变，变化",
+        "casa": "家，房屋",
+        "cocinar": "烹饪，做饭",
+        "come": "吃",
+        "comentando": "评论，讨论",
+        "comida": "聚餐，食物",
+        "como": "作为 / 像",
+        "compartir": "分享",
+        "completo": "完整地，完全",
+        "condimentos": "调味料",
+        "conocer": "了解，认识",
+        "consiste": "在于，由...组成",
+        "costumbres": "习俗，习惯",
+        "cotidiana": "日常的",
+        "cuenta": "讲述，叙述",
+        "cultura": "文化",
+        "cultural": "文化的",
+        "dar": "给予，使",
+        "deciden": "决定",
+        "decidir": "决定",
+        "del": "的（de + el）",
+        "descubren": "发现",
+        "diferentes": "不同的",
+        "disponible": "可用的，有空的",
+        "distintos": "不同的，各种各样的",
+        "durante": "在...期间",
+        "embargo": "然而（sin embargo）",
+        "encuentra": "找到，发现",
+        "encuentro": "聚会，相遇",
+        "encuentros": "聚会，相遇（复数）",
+        "entender": "理解，懂",
+        "escribir": "写，书写",
+        "eso": "这，那（中性代词）",
+        "experiencias": "经历，经验",
+        "explica": "解释",
+        "familia": "家庭",
+        "familias": "家庭（复数）",
+        "ficticio": "虚构的",
+        "forma": "方式，形式",
+        "formas": "方式，形式（复数）",
+        "futuros": "未来的",
+        "ha": "（他/她/它）已经（用于构成复合时态）",
+        "hay": "有（存在）",
+        "historia": "历史，故事",
+        "historias": "故事（复数）",
+        "ideas": "主意，点子",
+        "incluso": "甚至",
+        "ingredientes": "配料，成分",
+        "inicial": "最初的，开始的",
+        "junto": "在……旁边，与……一起",
+        "lleva": "携带，带有，穿着",
+        "llevan": "携带，带有（复数）",
+        "lo": "它，那（中性代词或宾格代词）",
+        "lugar": "地方，场所",
+        "misma": "同一的，相同的（阴性）",
+        "mismo": "同一的，相同的（阳性）",
+        "modificarla": "修改它",
+        "mujer": "女人，妇女",
+        "nombres": "名字，名称",
+        "organizadoras": "组织者（阴性复数）",
+        "organizan": "组织，筹办",
+        "originales": "原本的，最初的，原汁原味的",
+        "otras": "其他的（阴性复数）",
+        "otro": "另一个（阳性单数）",
+        "padre": "父亲",
+        "para": "为了，对于",
+        "parecidos": "相似的",
+        "parte": "部分",
+        "participante": "参与者",
+        "participantes": "参与者（复数）",
+        "país": "国家",
+        "pequeñas": "小的（阴性复数）",
+        "persona": "人",
+        "personales": "个人的",
+        "personas": "人（复数）",
+        "plato": "盘子，一道菜",
+        "platos": "盘子，菜肴（复数）",
+        "por": "通过，因为，由于",
+        "porque": "因为",
+        "preguntan": "询问，提问",
+        "preguntas": "问题",
+        "preparado": "准备好的，做好的",
+        "preparan": "准备，制作（食物）",
+        "presenta": "介绍，呈现",
+        "presentar": "介绍，呈现（动词原形）",
+        "probar": "品尝",
+        "propias": "自己的",
+        "propuesta": "提议",
+        "puede": "能够",
+        "pueden": "能够",
+        "que": "引导从句或连接词",
+        "razones": "理由",
+        "receta": "食谱",
+        "recetas": "食谱",
+        "recuerda": "提醒，记得",
+        "representante": "代表",
+        "reunión": "聚会，会议",
+        "sabores": "味道",
+        "se": "自反代词",
+        "seguir": "继续，遵循",
+        "según": "根据",
+        "siempre": "总是",
+        "significa": "意味着",
+        "sino": "而是",
+        "sirve": "用于，有帮助",
+        "solo": "仅仅，只",
+        "sopa": "汤",
+        "su": "他的/她的/您的/他们的",
+        "sus": "他们的/她们的/您的（复数）",
+        "también": "也",
+        "tiempo": "时间",
+        "tiene": "有",
+        "tienen": "有",
+        "todo": "所有，全部",
+        "tradición": "传统",
+        "utiliza": "使用",
+        "varias": "几个，各种",
+        "vecinos": "邻居",
+        "verduras": "蔬菜",
+        "vida": "生活，生命",
+        "viven": "居住，生活",
+        "ya": "已经，不再",
+        "época": "时期，季节"
+      },
+      "library": "core",
+      "core_key": "B1:4",
+      "id": "core-b1-05",
+      "source": {
+        "name": "原创固定课程 · CEFR/PCIC分级参考（非新闻）",
+        "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm",
+        "date": "2026-11-26"
+      },
+      "cover": "covers/culture.svg",
+      "quality": {
+        "rubric": "CEFR/PCIC-inspired; ChatGPT-authored and self-edited; not independently certified",
+        "estimated_level": "B1",
+        "authored": true
+      },
+      "audio": [
+        "audio/core-b1-05/bc324e37caa9daf3.mp3",
+        "audio/core-b1-05/78eb55a7c8360438.mp3",
+        "audio/core-b1-05/6d68f1b4b251816e.mp3",
+        "audio/core-b1-05/1237e27a9dc8be76.mp3",
+        "audio/core-b1-05/92304e784bb8090a.mp3",
+        "audio/core-b1-05/caa5bcc5d6ef0e77.mp3",
+        "audio/core-b1-05/57843e2fff2bc38e.mp3",
+        "audio/core-b1-05/6f141f3441e545d6.mp3",
+        "audio/core-b1-05/f5d386d99723873e.mp3",
+        "audio/core-b1-05/e44a18b2b4b4bd7a.mp3"
+      ],
+      "curriculum_version": "4.1",
+      "generated_on": "2026-12-20",
+      "date": "2026-12-20",
+      "published_at": "2026-12-19T23:29:57.091920+00:00",
+      "audio_text_sha256": [
+        "429351362cd39b686de37ef872bbddfaa57b33622dfb2f239e36cf798bfafff3",
+        "bcba8201c8ae339cc99f1b92401b5f2a000c6fc9aa54ff1507b987ee81b59c69",
+        "8e2ee04b6146df6c63e94c2f32c0dd685c9a7376b38b55f01c79235c4d0dd77c",
+        "c02faa283f3ce833643a25ce5f4609b7e1bcfdbfc03d9cf10f26bf08d1e975aa",
+        "0c8db10c2e9c094978e3b1dd076cfbaf4560f6db788666e8d7067d2ab21d7b2d",
+        "25a5c631c958ec8ace127412ac40c8d14d4167b78116adc47cdf348fe23931c5",
+        "82b6e4ebb480e949e8fc6a9fb02edc68487adf55a328f2cc4983b97c34ef4b72",
+        "cc397a926140d693475353aad4f4e5d890f3c67cb33c5209dd408f06dbee7991",
+        "1b36f35c79d1006f16f0bea1b7063bd5442c74fcbe7e9cf132562bbc661e681e",
+        "781ba4b8c524557bdc2cfb53817ab38b7f796dadd6f79cf12fb6b98caf0507fe"
+      ]
+    },
+    {
       "id": "bne-2026",
       "title": "西班牙国家图书馆的宝藏",
       "esTitle": "Los tesoros de la Biblioteca Nacional",
@@ -24786,7 +26244,60 @@
       "utiliza": "audio/shared/words/c5dd46ea7541016c.mp3",
       "viajes": "audio/shared/words/f923c572e2c4976a.mp3",
       "vecina": "audio/shared/words/babdf21f2ff22332.mp3",
-      "él": "audio/shared/words/018576b8030e53d8.mp3"
+      "él": "audio/shared/words/018576b8030e53d8.mp3",
+      "acabar": "audio/shared/words/6484627d6363e346.mp3",
+      "alimentos": "audio/shared/words/56a02d5bf086165a.mp3",
+      "aprendió": "audio/shared/words/251186d33811b033.mp3",
+      "cambia": "audio/shared/words/aa40af6e57d25140.mp3",
+      "cocinar": "audio/shared/words/7057dc0f3b02027c.mp3",
+      "come": "audio/shared/words/9c19636ddea25f0a.mp3",
+      "comentando": "audio/shared/words/59d9b523ce79ebaf.mp3",
+      "completo": "audio/shared/words/6c62fe0aa002c927.mp3",
+      "condimentos": "audio/shared/words/867ebe4f0dbfa1a0.mp3",
+      "consiste": "audio/shared/words/0392e38475d78e25.mp3",
+      "costumbres": "audio/shared/words/4a596c3e9a908206.mp3",
+      "cotidiana": "audio/shared/words/4f627b6acf22246b.mp3",
+      "cultural": "audio/shared/words/7e2215a75ae99114.mp3",
+      "deciden": "audio/shared/words/9d54153648a24589.mp3",
+      "disponible": "audio/shared/words/bef24115044ec129.mp3",
+      "diferentes": "audio/shared/words/44403011e4df50d3.mp3",
+      "distintos": "audio/shared/words/8df71e84a14610fe.mp3",
+      "encuentra": "audio/shared/words/3e0467828db63da2.mp3",
+      "encuentros": "audio/shared/words/55db6b0644bc35c0.mp3",
+      "escribir": "audio/shared/words/0d6f33a298ca56d3.mp3",
+      "experiencias": "audio/shared/words/14e95809b4e10c0f.mp3",
+      "explica": "audio/shared/words/8eb699eca6d215b7.mp3",
+      "ficticio": "audio/shared/words/38128efabd3fd4a7.mp3",
+      "familias": "audio/shared/words/138134502249bfe0.mp3",
+      "futuros": "audio/shared/words/fc099ede0adb7573.mp3",
+      "incluso": "audio/shared/words/c373bffb00e51344.mp3",
+      "llevan": "audio/shared/words/ee47d6529f01088d.mp3",
+      "nombres": "audio/shared/words/23bc8c31001b49de.mp3",
+      "modificarla": "audio/shared/words/8e7df047306faf28.mp3",
+      "mujer": "audio/shared/words/b4c0115ed26d715b.mp3",
+      "organizan": "audio/shared/words/2b912c478644538d.mp3",
+      "originales": "audio/shared/words/8099b271719d79e3.mp3",
+      "organizadoras": "audio/shared/words/5883b79ab39b8c7c.mp3",
+      "parte": "audio/shared/words/e5f6a0c82f3e9be5.mp3",
+      "parecidos": "audio/shared/words/04d3a1fdc1b153ec.mp3",
+      "pequeñas": "audio/shared/words/9c51bfe4e60d7712.mp3",
+      "personales": "audio/shared/words/4d83ff296a6acdc0.mp3",
+      "plato": "audio/shared/words/87e4571bc7b47363.mp3",
+      "preguntan": "audio/shared/words/0ab1d12a7914507c.mp3",
+      "preparan": "audio/shared/words/4300655ad8f0b172.mp3",
+      "presenta": "audio/shared/words/4937e1a75318f8eb.mp3",
+      "propuesta": "audio/shared/words/176118aa364215cf.mp3",
+      "razones": "audio/shared/words/ac05cd04e1363bc7.mp3",
+      "receta": "audio/shared/words/262298dc644e7244.mp3",
+      "recetas": "audio/shared/words/fcefae5bd3462eac.mp3",
+      "recuerda": "audio/shared/words/6ae2c27676a050e3.mp3",
+      "representante": "audio/shared/words/6ef74d02da7d311e.mp3",
+      "sabores": "audio/shared/words/666c129d3bd6be00.mp3",
+      "significa": "audio/shared/words/605a4f72370df15c.mp3",
+      "tradición": "audio/shared/words/bb4bcca0b7b5086c.mp3",
+      "sirve": "audio/shared/words/df075481f48f30cf.mp3",
+      "vida": "audio/shared/words/d036968052cedfb0.mp3",
+      "época": "audio/shared/words/9da091933c1a458f.mp3"
     },
     "sentences": {
       "Después voy a una cafetería cerca de la universidad.": "audio/shared/sentences/159a2c64ac779bab.mp3",
@@ -24908,1126 +26419,6 @@
   },
   "audio_recovery_v29": true,
   "teaching_pending": [
-    {
-      "level": "B1",
-      "genre": "report",
-      "title": "课程 B1-05：一道菜如何连接不同家庭的故事",
-      "esTitle": "Recetas que viajan con las personas",
-      "pairs": [
-        [
-          "En un encuentro cultural ficticio, varias familias que viven en el mismo barrio organizan una comida en la que cada una lleva un plato preparado en casa.",
-          "在一场虚构的文化交流活动里，住在同一街区的几户家庭组织了一次聚餐，每家都带来一道自己做的菜。"
-        ],
-        [
-          "La propuesta inicial consiste en compartir no solo los alimentos, sino también la historia de las recetas y las razones por las que las preparan.",
-          "最初的想法不仅是分享食物，还要分享菜谱背后的故事，以及为什么做这些菜。"
-        ],
-        [
-          "Una mujer presenta una sopa que aprendió de su padre y explica que ahora utiliza verduras diferentes porque no siempre encuentra los ingredientes originales.",
-          "一位女士介绍了一道从父亲那里学来的汤，并解释说，由于不总能找到原来的食材，她现在会使用不同蔬菜。"
-        ],
-        [
-          "Otro participante cuenta que en su familia una misma receta cambia según la época del año y el tiempo disponible para cocinar.",
-          "另一位参加者说，在他家里，同一道菜谱会根据季节和可用的烹饪时间发生变化。"
-        ],
-        [
-          "Durante la comida, algunos vecinos preguntan por los condimentos y descubren que hay sabores parecidos en platos que tienen nombres muy distintos.",
-          "吃饭时，一些邻居询问调味料，发现名字差异很大的菜肴也可能有相似的味道。"
-        ],
-        [
-          "Sin embargo, una de las organizadoras recuerda que probar un plato no significa conocer por completo la cultura de la persona que lo ha preparado.",
-          "然而，一位组织者提醒大家，尝一道菜并不意味着已经完整了解做这道菜的人的文化。"
-        ],
-        [
-          "Cada familia tiene sus propias costumbres y puede seguir una tradición, modificarla o incluso decidir que una receta ya no forma parte de su vida cotidiana.",
-          "每个家庭都有自己的习惯，可以延续一种传统、修改它，甚至决定不再让一道菜属于自己的日常生活。"
-        ],
-        [
-          "Por eso, los participantes deciden escribir pequeñas historias junto a las recetas, en lugar de presentar cada plato como representante de todo un país.",
-          "因此，参加者决定在菜谱旁写一些小故事，而不是把每道菜都当作整个国家的代表。"
-        ],
-        [
-          "La actividad sirve para dar a conocer experiencias personales y, al mismo tiempo, para acercarse a otras formas de entender lo que se come.",
-          "这项活动有助于让他人了解个人经历，同时接触不同的饮食理解方式。"
-        ],
-        [
-          "Al acabar la reunión, las personas se llevan ideas para cocinar y preguntas que pueden seguir comentando en futuros encuentros.",
-          "活动结束时，人们带着新的烹饪点子，也带着能在以后聚会继续讨论的问题离开。"
-        ]
-      ],
-      "grammar": "目标：解释一种文化交流现象并避免概括。① razones por las que… 关系从句；② no solo…, sino también… 表示递进；sin embargo 引入限制。语块：dar a conocer 让人了解；acercarse a 接近、了解；formar parte de 属于；en lugar de 代替。迁移：Explica cómo cambia una receta en tu familia y evita presentarla como la única forma correcta. 本文为模拟文化活动，不将菜肴归属或习俗写成未核实事实。",
-      "questions": [
-        {
-          "q": "¿Por qué cambia los ingredientes de su sopa la primera participante?",
-          "options": [
-            "Porque no le gusta cocinar.",
-            "Porque no siempre encuentra los originales.",
-            "Porque la receta exige verduras nuevas cada día."
-          ],
-          "answer": 1,
-          "evidence": "no siempre encuentra los ingredientes originales"
-        },
-        {
-          "q": "¿Qué matiz introduce la organizadora?",
-          "options": [
-            "Todas las recetas deben conservarse sin cambios.",
-            "Solo se puede compartir comida del mismo país.",
-            "Un plato no representa toda la cultura de quien lo prepara."
-          ],
-          "answer": 2,
-          "evidence": "probar un plato no significa conocer por completo la cultura"
-        },
-        {
-          "q": "¿Qué deciden añadir junto a las recetas?",
-          "options": [
-            "Pequeñas historias personales.",
-            "Una clasificación oficial de países.",
-            "Precios de todos los ingredientes."
-          ],
-          "answer": 0,
-          "evidence": "escribir pequeñas historias junto a las recetas"
-        }
-      ],
-      "course": {
-        "level": "B1",
-        "sequence": 4,
-        "unit": 2,
-        "cycle": 1,
-        "phase": "transfer",
-        "unit_title": "Culture and discovery",
-        "grammar": "relative clauses and accessible explanation",
-        "theme": "a cultural tradition explained with sourced facts or labelled fiction",
-        "expressions": "dar a conocer; acercarse a; a diferencia de; servir para",
-        "review_expressions": "darse cuenta; a medida que; acabar por; desde entonces",
-        "objective": "Reuse earlier targets in a different situation"
-      },
-      "lexicon": {
-        "y": {
-          "meaning": "和",
-          "en": "and",
-          "es": "Une palabras o ideas.",
-          "lemma": "y",
-          "pos": "conjunción"
-        },
-        "o": {
-          "lemma": "o",
-          "pos": "conjunción disyuntiva",
-          "meaning": "或者",
-          "en": "or",
-          "es": "Presenta alternativas."
-        },
-        "sin": {
-          "lemma": "sin",
-          "pos": "preposición",
-          "meaning": "没有；不……",
-          "en": "without",
-          "es": "Indica ausencia de algo o de una acción."
-        },
-        "muy": {
-          "lemma": "muy",
-          "pos": "adverbio de grado",
-          "meaning": "很；非常",
-          "en": "very",
-          "es": "Intensifica el significado de un adjetivo o adverbio."
-        },
-        "de": {
-          "lemma": "de",
-          "pos": "preposición",
-          "meaning": "的；从；用于固定搭配",
-          "en": "of; from; in fixed expressions",
-          "es": "Relaciona elementos, indica origen, pertenencia u otras relaciones."
-        },
-        "a": {
-          "lemma": "a",
-          "pos": "preposición",
-          "meaning": "向；到；在（时间）；引出补语",
-          "en": "to; at; marks certain complements",
-          "es": "Indica destino, hora o introduce determinados complementos."
-        },
-        "en": {
-          "lemma": "en",
-          "pos": "preposición",
-          "meaning": "在；用；处于",
-          "en": "in; on; at; by",
-          "es": "Indica lugar, situación, medio u otras relaciones."
-        },
-        "no": {
-          "lemma": "no",
-          "pos": "adverbio de negación",
-          "meaning": "不；没有；不是",
-          "en": "no; not",
-          "es": "Niega una afirmación, acción o idea."
-        },
-        "el": {
-          "lemma": "el",
-          "pos": "artículo determinado masculino singular",
-          "meaning": "阳性单数定冠词",
-          "en": "the",
-          "es": "Determina un nombre masculino singular."
-        },
-        "la": {
-          "lemma": "el / la",
-          "pos": "artículo determinado o pronombre átono femenino",
-          "meaning": "阴性定冠词；她/它（直接宾语代词）",
-          "en": "the; her; it",
-          "es": "Determina un nombre femenino o sustituye un complemento directo femenino."
-        },
-        "las": {
-          "lemma": "el / la",
-          "pos": "artículo determinado o pronombre átono femenino plural",
-          "meaning": "阴性复数定冠词；她们/它们（直接宾语）",
-          "en": "the; them",
-          "es": "Determina nombres femeninos plurales o sustituye un complemento directo femenino plural."
-        },
-        "los": {
-          "lemma": "el",
-          "pos": "artículo determinado o pronombre átono masculino plural",
-          "meaning": "阳性复数定冠词；他们/它们（直接宾语）",
-          "en": "the; them",
-          "es": "Determina nombres masculinos plurales o sustituye un complemento directo masculino plural."
-        },
-        "un": {
-          "lemma": "uno",
-          "pos": "artículo indeterminado masculino singular",
-          "meaning": "一个；某个",
-          "en": "a; one",
-          "es": "Introduce un nombre masculino singular no identificado o indica una unidad."
-        },
-        "una": {
-          "lemma": "uno",
-          "pos": "artículo indeterminado femenino singular",
-          "meaning": "一个；某个（阴性）",
-          "en": "a; one",
-          "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
-        },
-        "acabar": {
-          "word": "acabar",
-          "meaning": "结束",
-          "en": "to finish",
-          "es": "terminar o finalizar una acción o un periodo",
-          "lemma": "acabar",
-          "pos": "verbo infinitivo"
-        },
-        "acercarse": {
-          "word": "acercarse",
-          "meaning": "接近",
-          "en": "to approach",
-          "es": "aproximarse a algo o alguien",
-          "lemma": "acercarse",
-          "pos": "verbo pronominal infinitivo"
-        },
-        "actividad": {
-          "word": "actividad",
-          "meaning": "活动",
-          "en": "activity",
-          "es": "conjunto de operaciones o tareas que se realizan",
-          "lemma": "actividad",
-          "pos": "sustantivo femenino singular"
-        },
-        "ahora": {
-          "word": "ahora",
-          "meaning": "现在",
-          "en": "now",
-          "es": "en el momento presente",
-          "lemma": "ahora",
-          "pos": "adverbio de tiempo"
-        },
-        "al": {
-          "word": "al",
-          "meaning": "在...时 / 到...去",
-          "en": "upon / to the",
-          "es": "contracción de la preposición a y el artículo el",
-          "lemma": "a",
-          "pos": "contracción gramatical"
-        },
-        "algunos": {
-          "word": "algunos",
-          "meaning": "一些",
-          "en": "some",
-          "es": "cierto número de personas o cosas, indeterminado",
-          "lemma": "alguno",
-          "pos": "adjetivo indefinido masculino plural"
-        },
-        "alimentos": {
-          "word": "alimentos",
-          "meaning": "食物",
-          "en": "foods",
-          "es": "sustancias que se comen o beben para nutrirse",
-          "lemma": "alimento",
-          "pos": "sustantivo masculino plural"
-        },
-        "aprendió": {
-          "word": "aprendió",
-          "meaning": "学习，学会",
-          "en": "learned",
-          "es": "adquirió el conocimiento de algo",
-          "lemma": "aprender",
-          "pos": "verbo pretérito indefinido 3ª persona singular"
-        },
-        "año": {
-          "word": "año",
-          "meaning": "年",
-          "en": "year",
-          "es": "periodo de doce meses",
-          "lemma": "año",
-          "pos": "sustantivo masculino singular"
-        },
-        "barrio": {
-          "word": "barrio",
-          "meaning": "街区，社区",
-          "en": "neighborhood",
-          "es": "cada una de las partes en que se dividen los pueblos o ciudades",
-          "lemma": "barrio",
-          "pos": "sustantivo masculino singular"
-        },
-        "cada": {
-          "word": "cada",
-          "meaning": "每",
-          "en": "each",
-          "es": "determina a cada uno de los individuos de un conjunto",
-          "lemma": "cada",
-          "pos": "adjetivo determinante indefinido"
-        },
-        "cambia": {
-          "word": "cambia",
-          "meaning": "改变，变化",
-          "en": "changes",
-          "es": "se transforma o modifica",
-          "lemma": "cambiar",
-          "pos": "verbo presente de indicativo 3ª persona singular"
-        },
-        "casa": {
-          "word": "casa",
-          "meaning": "家，房屋",
-          "en": "home / house",
-          "es": "edificio o lugar para habitar",
-          "lemma": "casa",
-          "pos": "sustantivo femenino singular"
-        },
-        "cocinar": {
-          "word": "cocinar",
-          "meaning": "烹饪，做饭",
-          "en": "to cook",
-          "es": "preparar los alimentos para ser consumidos",
-          "lemma": "cocinar",
-          "pos": "verbo infinitivo"
-        },
-        "come": {
-          "word": "come",
-          "meaning": "吃",
-          "en": "eats",
-          "es": "toma alimento",
-          "lemma": "comer",
-          "pos": "verbo presente de indicativo 3ª persona singular"
-        },
-        "comentando": {
-          "word": "comentando",
-          "meaning": "评论，讨论",
-          "en": "discussing / commenting",
-          "es": "hablando o discutiendo sobre algo",
-          "lemma": "comentar",
-          "pos": "verbo gerundio"
-        },
-        "comida": {
-          "word": "comida",
-          "meaning": "聚餐，食物",
-          "en": "meal / food",
-          "es": "comida como evento de reunión o alimento preparado",
-          "lemma": "comida",
-          "pos": "sustantivo femenino singular"
-        },
-        "como": {
-          "word": "como",
-          "meaning": "作为 / 像",
-          "en": "as / like",
-          "es": "partícula comparativa o de equivalencia",
-          "lemma": "como",
-          "pos": "adverbio / conjunción"
-        },
-        "compartir": {
-          "word": "compartir",
-          "meaning": "分享",
-          "en": "to share",
-          "es": "repartir o utilizar algo en común",
-          "lemma": "compartir",
-          "pos": "verbo infinitivo"
-        },
-        "completo": {
-          "word": "completo",
-          "meaning": "完整地，完全",
-          "en": "completely / full",
-          "es": "de forma total o entera",
-          "lemma": "completo",
-          "pos": "adjetivo / adverbio"
-        },
-        "condimentos": {
-          "word": "condimentos",
-          "meaning": "调味料",
-          "en": "condiments / seasonings",
-          "es": "sustancias que se añaden a la comida para darle sabor",
-          "lemma": "condimento",
-          "pos": "sustantivo masculino plural"
-        },
-        "conocer": {
-          "word": "conocer",
-          "meaning": "了解，认识",
-          "en": "to know / to get to know",
-          "es": "tener noción o información sobre algo o alguien",
-          "lemma": "conocer",
-          "pos": "verbo infinitivo"
-        },
-        "consiste": {
-          "word": "consiste",
-          "meaning": "在于，由...组成",
-          "en": "consists",
-          "es": "basa su esencia o contenido en algo",
-          "lemma": "consistir",
-          "pos": "verbo presente de indicativo 3ª persona singular"
-        },
-        "costumbres": {
-          "word": "costumbres",
-          "meaning": "习俗，习惯",
-          "en": "customs / habits",
-          "es": "hábitos o prácticas tradicionales de una comunidad",
-          "lemma": "costumbre",
-          "pos": "sustantivo femenino plural"
-        },
-        "cotidiana": {
-          "word": "cotidiana",
-          "meaning": "日常的",
-          "en": "daily",
-          "es": "que ocurre con frecuencia todos los días",
-          "lemma": "cotidiano",
-          "pos": "adjetivo femenino singular"
-        },
-        "cuenta": {
-          "word": "cuenta",
-          "meaning": "讲述，叙述",
-          "en": "relates / tells",
-          "es": "narra o relata un hecho",
-          "lemma": "contar",
-          "pos": "verbo presente de indicativo 3ª persona singular"
-        },
-        "cultura": {
-          "word": "cultura",
-          "meaning": "文化",
-          "en": "culture",
-          "es": "conjunto de modos de vida, costumbres y conocimientos de un grupo",
-          "lemma": "cultura",
-          "pos": "sustantivo femenino singular"
-        },
-        "cultural": {
-          "word": "cultural",
-          "meaning": "文化的",
-          "en": "cultural",
-          "es": "relativo a la cultura",
-          "lemma": "cultural",
-          "pos": "adjetivo singular"
-        },
-        "dar": {
-          "word": "dar",
-          "meaning": "给予，使",
-          "en": "to give",
-          "es": "ofrecer o proporcionar algo",
-          "lemma": "dar",
-          "pos": "verbo infinitivo"
-        },
-        "deciden": {
-          "word": "deciden",
-          "meaning": "决定",
-          "en": "decide",
-          "es": "toman una resolución sobre algo",
-          "lemma": "decidir",
-          "pos": "verbo presente de indicativo 3ª persona plural"
-        },
-        "decidir": {
-          "word": "decidir",
-          "meaning": "决定",
-          "en": "to decide",
-          "es": "tomar una determinación",
-          "lemma": "decidir",
-          "pos": "verbo infinitivo"
-        },
-        "del": {
-          "word": "del",
-          "meaning": "的（de + el）",
-          "en": "of the",
-          "es": "contracción de la preposición de y el artículo el",
-          "lemma": "de",
-          "pos": "contracción gramatical"
-        },
-        "descubren": {
-          "word": "descubren",
-          "meaning": "发现",
-          "en": "discover",
-          "es": "hallan o encuentran algo desconocido",
-          "lemma": "descubrir",
-          "pos": "verbo presente de indicativo 3ª persona plural"
-        },
-        "diferentes": {
-          "word": "diferentes",
-          "meaning": "不同的",
-          "en": "different",
-          "es": "que no es igual a otra cosa",
-          "lemma": "diferente",
-          "pos": "adjetivo plural"
-        },
-        "disponible": {
-          "word": "disponible",
-          "meaning": "可用的，有空的",
-          "en": "available",
-          "es": "que se puede utilizar o está listo para su uso",
-          "lemma": "disponible",
-          "pos": "adjetivo singular"
-        },
-        "distintos": {
-          "word": "distintos",
-          "meaning": "不同的，各种各样的",
-          "en": "distinct / different",
-          "es": "que divergen o son diversos entre sí",
-          "lemma": "distinto",
-          "pos": "adjetivo masculino plural"
-        },
-        "durante": {
-          "word": "durante",
-          "meaning": "在...期间",
-          "en": "during",
-          "es": "en el transcurso de un tiempo",
-          "lemma": "durante",
-          "pos": "preposición"
-        },
-        "embargo": {
-          "word": "embargo",
-          "meaning": "然而（sin embargo）",
-          "en": "however",
-          "es": "obstáculo o impedimento (usado en la locución conjuntiva sin embargo)",
-          "lemma": "embargo",
-          "pos": "sustantivo masculino singular"
-        },
-        "encuentra": {
-          "word": "encuentra",
-          "meaning": "找到，发现",
-          "en": "finds",
-          "es": "halla una cosa que se busca",
-          "lemma": "encontrar",
-          "pos": "verbo presente de indicativo 3ª persona singular"
-        },
-        "encuentro": {
-          "word": "encuentro",
-          "meaning": "聚会，相遇",
-          "en": "gathering / encounter",
-          "es": "reunión o acto de juntarse personas",
-          "lemma": "encuentro",
-          "pos": "sustantivo masculino singular"
-        },
-        "encuentros": {
-          "word": "encuentros",
-          "meaning": "聚会，相遇（复数）",
-          "en": "gatherings / encounters",
-          "es": "reuniones o actos de juntarse personas",
-          "lemma": "encuentro",
-          "pos": "sustantivo masculino plural"
-        },
-        "entender": {
-          "word": "entender",
-          "meaning": "理解，懂",
-          "en": "to understand",
-          "es": "comprender el sentido de algo",
-          "lemma": "entender",
-          "pos": "verbo infinitivo"
-        },
-        "escribir": {
-          "word": "escribir",
-          "meaning": "写，书写",
-          "en": "to write",
-          "es": "representar palabras o ideas con letras",
-          "lemma": "escribir",
-          "pos": "verbo infinitivo"
-        },
-        "eso": {
-          "word": "eso",
-          "meaning": "这，那（中性代词）",
-          "en": "that",
-          "es": "pronombre demostrativo neutro que se refiere a algo ya mencionado",
-          "lemma": "ese",
-          "pos": "pronombre demostrativo neutro"
-        },
-        "experiencias": {
-          "word": "experiencias",
-          "meaning": "经历，经验",
-          "en": "experiences",
-          "es": "circunstancias o vivencias personales",
-          "lemma": "experiencia",
-          "pos": "sustantivo femenino plural"
-        },
-        "explica": {
-          "word": "explica",
-          "meaning": "解释",
-          "en": "explains",
-          "es": "da a entender un tema aclarando sus puntos",
-          "lemma": "explicar",
-          "pos": "verbo presente de indicativo 3ª persona singular"
-        },
-        "familia": {
-          "word": "familia",
-          "meaning": "家庭",
-          "en": "family",
-          "es": "grupo de personas parientes que conviven",
-          "lemma": "familia",
-          "pos": "sustantivo femenino singular"
-        },
-        "familias": {
-          "word": "familias",
-          "meaning": "家庭（复数）",
-          "en": "families",
-          "es": "grupos de personas parientes que conviven",
-          "lemma": "familia",
-          "pos": "sustantivo femenino plural"
-        },
-        "ficticio": {
-          "word": "ficticio",
-          "meaning": "虚构的",
-          "en": "fictional",
-          "es": "que es producto de la imaginación y no de la realidad",
-          "lemma": "ficticio",
-          "pos": "adjetivo masculino singular"
-        },
-        "forma": {
-          "word": "forma",
-          "meaning": "方式，形式",
-          "en": "way, form",
-          "es": "modo o manera de hacer algo",
-          "lemma": "forma",
-          "pos": "sustantivo femenino singular"
-        },
-        "formas": {
-          "word": "formas",
-          "meaning": "方式，形式（复数）",
-          "en": "ways, forms",
-          "es": "modo o manera de hacer algo en plural",
-          "lemma": "forma",
-          "pos": "sustantivo femenino plural"
-        },
-        "futuros": {
-          "word": "futuros",
-          "meaning": "未来的",
-          "en": "future",
-          "es": "que ha de suceder en el tiempo posterior al presente",
-          "lemma": "futuro",
-          "pos": "adjetivo masculino plural"
-        },
-        "ha": {
-          "word": "ha",
-          "meaning": "（他/她/它）已经（用于构成复合时态）",
-          "en": "has",
-          "es": "tercera persona del singular del presente de indicativo del verbo auxiliar haber",
-          "lemma": "haber",
-          "pos": "verbo auxiliar 3ª persona singular"
-        },
-        "hay": {
-          "word": "hay",
-          "meaning": "有（存在）",
-          "en": "there is, there are",
-          "es": "forma impersonal del verbo haber que expresa existencia",
-          "lemma": "haber",
-          "pos": "verbo impersonal"
-        },
-        "historia": {
-          "word": "historia",
-          "meaning": "历史，故事",
-          "en": "history, story",
-          "es": "narración de acontecimientos pasados o relato de ficción",
-          "lemma": "historia",
-          "pos": "sustantivo femenino singular"
-        },
-        "historias": {
-          "word": "historias",
-          "meaning": "故事（复数）",
-          "en": "stories",
-          "es": "narraciones o relatos en plural",
-          "lemma": "historia",
-          "pos": "sustantivo femenino plural"
-        },
-        "ideas": {
-          "word": "ideas",
-          "meaning": "主意，点子",
-          "en": "ideas",
-          "es": "pensamientos o plan para realizar algo",
-          "lemma": "idea",
-          "pos": "sustantivo femenino plural"
-        },
-        "incluso": {
-          "word": "incluso",
-          "meaning": "甚至",
-          "en": "even",
-          "es": "expresa inclusión o término imprevisto",
-          "lemma": "incluso",
-          "pos": "adverbio"
-        },
-        "ingredientes": {
-          "word": "ingredientes",
-          "meaning": "配料，成分",
-          "en": "ingredients",
-          "es": "cada una de las sustancias que entran en la composición de un plato",
-          "lemma": "ingrediente",
-          "pos": "sustantivo masculino plural"
-        },
-        "inicial": {
-          "word": "inicial",
-          "meaning": "最初的，开始的",
-          "en": "initial",
-          "es": "que se considera como principio u origen",
-          "lemma": "inicial",
-          "pos": "adjetivo singular"
-        },
-        "junto": {
-          "word": "junto",
-          "meaning": "在……旁边，与……一起",
-          "en": "next to, together",
-          "es": "en compañía o cerca de otra cosa",
-          "lemma": "junto",
-          "pos": "adverbio / adjetivo"
-        },
-        "lleva": {
-          "word": "lleva",
-          "meaning": "携带，带有，穿着",
-          "en": "carries, takes, wears",
-          "es": "conducir algo de un lugar a otro o contenerlo",
-          "lemma": "llevar",
-          "pos": "verbo presente indicativo 3ª persona singular"
-        },
-        "llevan": {
-          "word": "llevan",
-          "meaning": "携带，带有（复数）",
-          "en": "carry, take",
-          "es": "conducir algo de un lugar a otro en plural",
-          "lemma": "llevar",
-          "pos": "verbo presente indicativo 3ª persona plural"
-        },
-        "lo": {
-          "word": "lo",
-          "meaning": "它，那（中性代词或宾格代词）",
-          "en": "it, that",
-          "es": "pronombre personal átono de tercera persona masculino singular o artículo neutro",
-          "lemma": "él / lo",
-          "pos": "pronombre / artículo"
-        },
-        "lugar": {
-          "word": "lugar",
-          "meaning": "地方，场所",
-          "en": "place",
-          "es": "porción de espacio ocupada o por ocupar por algo",
-          "lemma": "lugar",
-          "pos": "sustantivo masculino singular"
-        },
-        "misma": {
-          "word": "misma",
-          "meaning": "同一的，相同的（阴性）",
-          "en": "same",
-          "es": "exactamente igual o idéntica en género femenino",
-          "lemma": "mismo",
-          "pos": "adjetivo femenino singular"
-        },
-        "mismo": {
-          "word": "mismo",
-          "meaning": "同一的，相同的（阳性）",
-          "en": "same",
-          "es": "exactamente igual o idéntico en género masculino",
-          "lemma": "mismo",
-          "pos": "adjetivo masculino singular"
-        },
-        "modificarla": {
-          "word": "modificarla",
-          "meaning": "修改它",
-          "en": "to modify it",
-          "es": "cambiar algo alterando su forma o contenido añadiendo un pronombre",
-          "lemma": "modificar",
-          "pos": "verbo infinitivo con pronombre"
-        },
-        "mujer": {
-          "word": "mujer",
-          "meaning": "女人，妇女",
-          "en": "woman",
-          "es": "persona de sexo femenino",
-          "lemma": "mujer",
-          "pos": "sustantivo femenino singular"
-        },
-        "nombres": {
-          "word": "nombres",
-          "meaning": "名字，名称",
-          "en": "names",
-          "es": "palabras con que se designan los seres o cosas",
-          "lemma": "nombre",
-          "pos": "sustantivo masculino plural"
-        },
-        "organizadoras": {
-          "word": "organizadoras",
-          "meaning": "组织者（阴性复数）",
-          "en": "organizers",
-          "es": "personas de sexo femenino que disponen o preparan algo",
-          "lemma": "organizador",
-          "pos": "sustantivo y adjetivo femenino plural"
-        },
-        "organizan": {
-          "word": "organizan",
-          "meaning": "组织，筹办",
-          "en": "organize",
-          "es": "preparar una cosa pensando en todos los detalles",
-          "lemma": "organizar",
-          "pos": "verbo presente indicativo 3ª persona plural"
-        },
-        "originales": {
-          "word": "originales",
-          "meaning": "原本的，最初的，原汁原味的",
-          "en": "original",
-          "es": "que resulta nuevo, independiente y primitivo en su clase",
-          "lemma": "original",
-          "pos": "adjetivo plural"
-        },
-        "otras": {
-          "word": "otras",
-          "meaning": "其他的（阴性复数）",
-          "en": "other",
-          "es": "que es diferente o adicional en género femenino plural",
-          "lemma": "otro",
-          "pos": "adjetivo / pronombre femenino plural"
-        },
-        "otro": {
-          "word": "otro",
-          "meaning": "另一个（阳性单数）",
-          "en": "other, another",
-          "es": "que es diferente o adicional en género masculino singular",
-          "lemma": "otro",
-          "pos": "adjetivo / pronombre masculino singular"
-        },
-        "padre": {
-          "word": "padre",
-          "meaning": "父亲",
-          "en": "father",
-          "es": "progenitor varón",
-          "lemma": "padre",
-          "pos": "sustantivo masculino singular"
-        },
-        "para": {
-          "word": "para",
-          "meaning": "为了，对于",
-          "en": "for, in order to",
-          "es": "indica el fin o destino de una acción",
-          "lemma": "para",
-          "pos": "preposición"
-        },
-        "parecidos": {
-          "word": "parecidos",
-          "meaning": "相似的",
-          "en": "similar",
-          "es": "que tiene semejanza con algo",
-          "lemma": "parecido",
-          "pos": "adjetivo masculino plural"
-        },
-        "parte": {
-          "word": "parte",
-          "meaning": "部分",
-          "en": "part",
-          "es": "porción de un todo",
-          "lemma": "parte",
-          "pos": "sustantivo femenino singular"
-        },
-        "participante": {
-          "word": "participante",
-          "meaning": "参与者",
-          "en": "participant",
-          "es": "persona que toma parte en un evento o actividad",
-          "lemma": "participante",
-          "pos": "sustantivo singular"
-        },
-        "participantes": {
-          "word": "participantes",
-          "meaning": "参与者（复数）",
-          "en": "participants",
-          "es": "personas que toman parte en un evento o actividad en plural",
-          "lemma": "participante",
-          "pos": "sustantivo plural"
-        },
-        "país": {
-          "word": "país",
-          "meaning": "国家",
-          "en": "country",
-          "es": "nación, región o territorio",
-          "lemma": "país",
-          "pos": "sustantivo masculino singular"
-        },
-        "pequeñas": {
-          "word": "pequeñas",
-          "meaning": "小的（阴性复数）",
-          "en": "small",
-          "es": "que tiene un tamaño reducido en género femenino plural",
-          "lemma": "pequeño",
-          "pos": "adjetivo femenino plural"
-        },
-        "persona": {
-          "word": "persona",
-          "meaning": "人",
-          "en": "person",
-          "es": "individuo de la especie humana",
-          "lemma": "persona",
-          "pos": "sustantivo femenino singular"
-        },
-        "personales": {
-          "word": "personales",
-          "meaning": "个人的",
-          "en": "personal",
-          "es": "perteneciente o relativo a una persona en plural",
-          "lemma": "personal",
-          "pos": "adjetivo plural"
-        },
-        "personas": {
-          "word": "personas",
-          "meaning": "人（复数）",
-          "en": "people, persons",
-          "es": "individuos de la especie humana en plural",
-          "lemma": "persona",
-          "pos": "sustantivo femenino plural"
-        },
-        "plato": {
-          "word": "plato",
-          "meaning": "盘子，一道菜",
-          "en": "plate, dish",
-          "es": "recipiente para comer o alimento preparado de cierta manera",
-          "lemma": "plato",
-          "pos": "sustantivo masculino singular"
-        },
-        "platos": {
-          "word": "platos",
-          "meaning": "盘子，菜肴（复数）",
-          "en": "plates, dishes",
-          "es": "recipientes para comer o alimentos preparados en plural",
-          "lemma": "plato",
-          "pos": "sustantivo masculino plural"
-        },
-        "por": {
-          "word": "por",
-          "meaning": "通过，因为，由于",
-          "en": "by, for, because of",
-          "es": "indica causa, motivo o agente",
-          "lemma": "por",
-          "pos": "preposición"
-        },
-        "porque": {
-          "word": "porque",
-          "meaning": "因为",
-          "en": "because",
-          "es": "conjunción causal que introduce la razón de algo",
-          "lemma": "porque",
-          "pos": "conjunción"
-        },
-        "preguntan": {
-          "word": "preguntan",
-          "meaning": "询问，提问",
-          "en": "ask",
-          "es": "interrogar a alguien para saber algo",
-          "lemma": "preguntar",
-          "pos": "verbo presente indicativo 3ª persona plural"
-        },
-        "preguntas": {
-          "word": "preguntas",
-          "meaning": "问题",
-          "en": "questions",
-          "es": "expresión verbal con que se interroga",
-          "lemma": "pregunta",
-          "pos": "sustantivo femenino plural"
-        },
-        "preparado": {
-          "word": "preparado",
-          "meaning": "准备好的，做好的",
-          "en": "prepared",
-          "es": "que está listo o elaborado previamente",
-          "lemma": "preparar",
-          "pos": "participio / adjetivo masculino singular"
-        },
-        "preparan": {
-          "word": "preparan",
-          "meaning": "准备，制作（食物）",
-          "en": "prepare",
-          "es": "hacer o elaborar algo como comida",
-          "lemma": "preparar",
-          "pos": "verbo presente indicativo 3ª persona plural"
-        },
-        "presenta": {
-          "word": "presenta",
-          "meaning": "介绍，呈现",
-          "en": "presents, introduces",
-          "es": "dar a conocer o exponer algo o a alguien",
-          "lemma": "presentar",
-          "pos": "verbo presente indicativo 3ª persona singular"
-        },
-        "presentar": {
-          "word": "presentar",
-          "meaning": "介绍，呈现（动词原形）",
-          "en": "to present, to introduce",
-          "es": "dar a conocer o exponer algo o a alguien en forma no personal",
-          "lemma": "presentar",
-          "pos": "verbo infinitivo"
-        }
-      },
-      "dict": {
-        "y": "和",
-        "o": "或者",
-        "sin": "没有；不……",
-        "muy": "很；非常",
-        "de": "的；从；用于固定搭配",
-        "a": "向；到；在（时间）；引出补语",
-        "en": "在；用；处于",
-        "no": "不；没有；不是",
-        "el": "阳性单数定冠词",
-        "la": "阴性定冠词；她/它（直接宾语代词）",
-        "las": "阴性复数定冠词；她们/它们（直接宾语）",
-        "los": "阳性复数定冠词；他们/它们（直接宾语）",
-        "un": "一个；某个",
-        "una": "一个；某个（阴性）",
-        "acabar": "结束",
-        "acercarse": "接近",
-        "actividad": "活动",
-        "ahora": "现在",
-        "al": "在...时 / 到...去",
-        "algunos": "一些",
-        "alimentos": "食物",
-        "aprendió": "学习，学会",
-        "año": "年",
-        "barrio": "街区，社区",
-        "cada": "每",
-        "cambia": "改变，变化",
-        "casa": "家，房屋",
-        "cocinar": "烹饪，做饭",
-        "come": "吃",
-        "comentando": "评论，讨论",
-        "comida": "聚餐，食物",
-        "como": "作为 / 像",
-        "compartir": "分享",
-        "completo": "完整地，完全",
-        "condimentos": "调味料",
-        "conocer": "了解，认识",
-        "consiste": "在于，由...组成",
-        "costumbres": "习俗，习惯",
-        "cotidiana": "日常的",
-        "cuenta": "讲述，叙述",
-        "cultura": "文化",
-        "cultural": "文化的",
-        "dar": "给予，使",
-        "deciden": "决定",
-        "decidir": "决定",
-        "del": "的（de + el）",
-        "descubren": "发现",
-        "diferentes": "不同的",
-        "disponible": "可用的，有空的",
-        "distintos": "不同的，各种各样的",
-        "durante": "在...期间",
-        "embargo": "然而（sin embargo）",
-        "encuentra": "找到，发现",
-        "encuentro": "聚会，相遇",
-        "encuentros": "聚会，相遇（复数）",
-        "entender": "理解，懂",
-        "escribir": "写，书写",
-        "eso": "这，那（中性代词）",
-        "experiencias": "经历，经验",
-        "explica": "解释",
-        "familia": "家庭",
-        "familias": "家庭（复数）",
-        "ficticio": "虚构的",
-        "forma": "方式，形式",
-        "formas": "方式，形式（复数）",
-        "futuros": "未来的",
-        "ha": "（他/她/它）已经（用于构成复合时态）",
-        "hay": "有（存在）",
-        "historia": "历史，故事",
-        "historias": "故事（复数）",
-        "ideas": "主意，点子",
-        "incluso": "甚至",
-        "ingredientes": "配料，成分",
-        "inicial": "最初的，开始的",
-        "junto": "在……旁边，与……一起",
-        "lleva": "携带，带有，穿着",
-        "llevan": "携带，带有（复数）",
-        "lo": "它，那（中性代词或宾格代词）",
-        "lugar": "地方，场所",
-        "misma": "同一的，相同的（阴性）",
-        "mismo": "同一的，相同的（阳性）",
-        "modificarla": "修改它",
-        "mujer": "女人，妇女",
-        "nombres": "名字，名称",
-        "organizadoras": "组织者（阴性复数）",
-        "organizan": "组织，筹办",
-        "originales": "原本的，最初的，原汁原味的",
-        "otras": "其他的（阴性复数）",
-        "otro": "另一个（阳性单数）",
-        "padre": "父亲",
-        "para": "为了，对于",
-        "parecidos": "相似的",
-        "parte": "部分",
-        "participante": "参与者",
-        "participantes": "参与者（复数）",
-        "país": "国家",
-        "pequeñas": "小的（阴性复数）",
-        "persona": "人",
-        "personales": "个人的",
-        "personas": "人（复数）",
-        "plato": "盘子，一道菜",
-        "platos": "盘子，菜肴（复数）",
-        "por": "通过，因为，由于",
-        "porque": "因为",
-        "preguntan": "询问，提问",
-        "preguntas": "问题",
-        "preparado": "准备好的，做好的",
-        "preparan": "准备，制作（食物）",
-        "presenta": "介绍，呈现",
-        "presentar": "介绍，呈现（动词原形）"
-      },
-      "library": "core",
-      "core_key": "B1:4",
-      "_rich_v32": true,
-      "id": "core-b1-05",
-      "source": {
-        "name": "原创固定课程 · CEFR/PCIC分级参考（非新闻）",
-        "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm",
-        "date": "2026-11-26"
-      },
-      "cover": "covers/culture.svg",
-      "quality": {
-        "rubric": "CEFR/PCIC-inspired; ChatGPT-authored and self-edited; not independently certified",
-        "estimated_level": "B1",
-        "authored": true
-      },
-      "_reviewed": true,
-      "_source": {
-        "kind": "original",
-        "name": "原创教学",
-        "title": "Recetas que viajan con las personas",
-        "course": {
-          "level": "B1",
-          "sequence": 4,
-          "unit": 2,
-          "cycle": 1,
-          "phase": "transfer",
-          "unit_title": "Culture and discovery",
-          "grammar": "relative clauses and accessible explanation",
-          "theme": "a cultural tradition explained with sourced facts or labelled fiction",
-          "expressions": "dar a conocer; acercarse a; a diferencia de; servir para",
-          "review_expressions": "darse cuenta; a medida que; acabar por; desde entonces",
-          "objective": "Reuse earlier targets in a different situation"
-        }
-      },
-      "audio": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
     {
       "level": "B2",
       "genre": "analysis",
@@ -27795,49 +28186,51 @@
   "course_progress_v33": {
     "A1": 12,
     "A2": 8,
-    "B1": 4,
+    "B1": 5,
     "B2": 0,
     "C1": 0
   },
   "core_rotation_v34": 4,
   "teaching_api": {
-    "date": "2026-12-19",
-    "calls": 5,
-    "core": 2,
-    "news": 3
+    "date": "2026-12-20",
+    "calls": 2,
+    "core": 1,
+    "news": 1
   },
   "course_status_v34": {
     "authored_total": 30,
     "fixed_target": 96,
-    "authored_published": 24,
-    "fixed_published": 24,
+    "authored_published": 25,
+    "fixed_published": 25,
     "daily_retained": 2,
     "per_level": {
       "A1": 12,
       "A2": 8,
-      "B1": 4,
+      "B1": 5,
       "B2": 0,
       "C1": 0
     },
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-19T19:10:23.919520+00:00",
-    "new_published": 0,
-    "new_ids": [],
-    "pending": 6,
-    "api_remaining": 0,
+    "run_at": "2026-12-19T23:29:57.156424+00:00",
+    "new_published": 1,
+    "new_ids": [
+      "core-b1-05"
+    ],
+    "pending": 5,
+    "api_remaining": 3,
     "api_error": "",
     "next_retry_utc": null
   },
   "api_health_v41": {
-    "last_model": "gemini-3.6-flash",
+    "last_model": "gemini-3.8-flash",
     "last_scope": "news",
-    "last_attempt": "2026-12-19T15:35:45.954931+00:00",
+    "last_attempt": "2026-12-19T23:28:35.947152+00:00",
     "consecutive_failures": 0,
     "retry_after": 0,
     "last_error": "",
     "last_http": 200,
-    "last_success": "2026-12-19T15:36:03.206196+00:00"
+    "last_success": "2026-12-19T23:29:43.993236+00:00"
   }
 }
