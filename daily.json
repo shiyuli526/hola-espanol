@@ -24864,6 +24864,1786 @@
       ]
     },
     {
+      "level": "B2",
+      "genre": "analysis",
+      "title": "课程 B2-01：公共空间应该怎样服务不同人群",
+      "esTitle": "Una plaza no se diseña para un solo usuario",
+      "pairs": [
+        [
+          "Imaginemos que un barrio dispone de una plaza poco utilizada y que el ayuntamiento propone transformarla en una zona con árboles, bancos y espacio para actividades vecinales.",
+          "设想某街区有一个利用率不高的广场，市政府提议将它改造成有树木、长椅和社区活动空间的区域。"
+        ],
+        [
+          "A primera vista, la iniciativa parece beneficiosa, siempre que la renovación consiga responder a necesidades que no se reducen a mejorar la apariencia del lugar.",
+          "乍看之下，这项举措似乎有益，前提是改造能够满足不只限于改善外观的需求。"
+        ],
+        [
+          "Para quienes trabajan cerca, podría ser importante disponer de un sitio donde comer o descansar brevemente, mientras que los niños necesitarían un entorno seguro en el que jugar.",
+          "对在附近工作的人来说，有地方吃饭或短暂休息可能很重要，而儿童需要一个能安全玩耍的环境。"
+        ],
+        [
+          "Las personas mayores, por su parte, podrían valorar más la existencia de asientos cómodos, recorridos sin obstáculos y zonas de sombra durante las horas de calor.",
+          "老年人则可能更看重舒适的座椅、没有障碍的通道，以及炎热时段的阴凉区域。"
+        ],
+        [
+          "Cabe señalar, no obstante, que esos intereses no siempre son compatibles: una actividad ruidosa puede resultar atractiva para algunos vecinos y molesta para otros.",
+          "不过，值得指出的是，这些利益并不总是相容：热闹的活动对一些居民有吸引力，却可能打扰另一些人。"
+        ],
+        [
+          "La dificultad no consiste únicamente en encontrar un diseño atractivo, sino en establecer prioridades cuando no es posible satisfacer todas las demandas al mismo tiempo.",
+          "困难不仅在于找到有吸引力的设计，还在于无法同时满足所有需求时确定优先级。"
+        ],
+        [
+          "Una consulta a los residentes podría poner de relieve problemas que no aparecen en los planos, como la dificultad para acceder a determinados edificios o cruzar una calle.",
+          "征询居民意见可能揭示图纸中不显示的问题，例如进入某些建筑或穿过街道的困难。"
+        ],
+        [
+          "Sería un error, sin embargo, tratar esa consulta como una votación en la que la opinión más frecuente se convierte automáticamente en la única decisión aceptable.",
+          "然而，把咨询当作一次投票，让最常见的意见自动成为唯一可接受的决定，是错误的。"
+        ],
+        [
+          "Las necesidades de un grupo pequeño pueden ser relevantes aunque no reciban un apoyo mayoritario, especialmente cuando afectan a la posibilidad de utilizar el espacio en condiciones de igualdad.",
+          "即使未获得多数人支持，小群体的需求也可能很重要，尤其当这些需求影响他们能否平等使用空间时。"
+        ],
+        [
+          "Por ello convendría evaluar las alternativas, justificar los criterios elegidos y revisar el funcionamiento de la plaza una vez que se haya puesto en práctica la reforma.",
+          "因此，最好评估备选方案、说明所选标准的理由，并在改造实施后检查广场的实际运行情况。"
+        ],
+        [
+          "El éxito de la intervención no debería medirse solo por el número de visitantes, sino también por la diversidad de personas que pueden disfrutar del lugar sin dificultades evitables.",
+          "干预的成功不应仅以访客数量衡量，还应看有哪些不同人群能够在不遇到可避免困难的情况下享用这一场所。"
+        ]
+      ],
+      "grammar": "目标：从不同主体的利益建立论证。① siempre que + 虚拟式（consiga）表示前提；aunque + 虚拟式（reciban）承认不确定或不影响论点的让步。② no consiste únicamente en…, sino en… 重新界定问题；no obstante / sin embargo 引出反面论据。语块：poner de relieve 凸显；en condiciones de igualdad 在平等条件下；establecer prioridades 确定优先级；poner en práctica 实施。迁移：Propón una reforma de un espacio de tu barrio, explica a quién beneficia y qué objeción habría que tener en cuenta. 这是虚构案例，不是具体城市项目报道。",
+      "questions": [
+        {
+          "q": "¿En qué condición se presenta inicialmente como positiva la reforma?",
+          "options": [
+            "Que atraiga a todos los turistas posibles.",
+            "Que elimine cualquier actividad ruidosa.",
+            "Que responda a necesidades más allá de la apariencia."
+          ],
+          "answer": 2,
+          "evidence": "siempre que la renovación consiga responder a necesidades que no se reducen a mejorar la apariencia del lugar"
+        },
+        {
+          "q": "¿Por qué no basta con escoger la opinión mayoritaria?",
+          "options": [
+            "Porque las necesidades de grupos pequeños pueden afectar a su acceso en igualdad.",
+            "Porque toda consulta debe decidirse por sorteo.",
+            "Porque la mayoría no tiene derecho a opinar."
+          ],
+          "answer": 0,
+          "evidence": "Las necesidades de un grupo pequeño pueden ser relevantes aunque no reciban un apoyo mayoritario"
+        },
+        {
+          "q": "¿Qué criterio complementa el número de visitantes?",
+          "options": [
+            "La cantidad de árboles dibujados en el plano.",
+            "La diversidad de usuarios que pueden disfrutar del espacio sin obstáculos evitables.",
+            "El precio de los edificios cercanos."
+          ],
+          "answer": 1,
+          "evidence": "la diversidad de personas que pueden disfrutar del lugar sin dificultades evitables"
+        }
+      ],
+      "course": {
+        "level": "B2",
+        "sequence": 0,
+        "unit": 1,
+        "cycle": 1,
+        "phase": "introduce",
+        "unit_title": "Argument and evidence",
+        "grammar": "concession, condition, subjunctive and hedging",
+        "theme": "public space and accessibility",
+        "expressions": "siempre que; cabe señalar; no obstante; poner de relieve",
+        "review_expressions": "",
+        "objective": "Introduce target expressions naturally"
+      },
+      "lexicon": {
+        "y": {
+          "meaning": "和",
+          "en": "and",
+          "es": "Une palabras o ideas.",
+          "lemma": "y",
+          "pos": "conjunción"
+        },
+        "o": {
+          "lemma": "o",
+          "pos": "conjunción disyuntiva",
+          "meaning": "或者",
+          "en": "or",
+          "es": "Presenta alternativas."
+        },
+        "sin": {
+          "lemma": "sin",
+          "pos": "preposición",
+          "meaning": "没有；不……",
+          "en": "without",
+          "es": "Indica ausencia de algo o de una acción."
+        },
+        "de": {
+          "lemma": "de",
+          "pos": "preposición",
+          "meaning": "的；从；用于固定搭配",
+          "en": "of; from; in fixed expressions",
+          "es": "Relaciona elementos, indica origen, pertenencia u otras relaciones."
+        },
+        "a": {
+          "lemma": "a",
+          "pos": "preposición",
+          "meaning": "向；到；在（时间）；引出补语",
+          "en": "to; at; marks certain complements",
+          "es": "Indica destino, hora o introduce determinados complementos."
+        },
+        "en": {
+          "lemma": "en",
+          "pos": "preposición",
+          "meaning": "在；用；处于",
+          "en": "in; on; at; by",
+          "es": "Indica lugar, situación, medio u otras relaciones."
+        },
+        "no": {
+          "lemma": "no",
+          "pos": "adverbio de negación",
+          "meaning": "不；没有；不是",
+          "en": "no; not",
+          "es": "Niega una afirmación, acción o idea."
+        },
+        "el": {
+          "lemma": "el",
+          "pos": "artículo determinado masculino singular",
+          "meaning": "阳性单数定冠词",
+          "en": "the",
+          "es": "Determina un nombre masculino singular."
+        },
+        "la": {
+          "lemma": "el / la",
+          "pos": "artículo determinado o pronombre átono femenino",
+          "meaning": "阴性定冠词；她/它（直接宾语代词）",
+          "en": "the; her; it",
+          "es": "Determina un nombre femenino o sustituye un complemento directo femenino."
+        },
+        "las": {
+          "lemma": "el / la",
+          "pos": "artículo determinado o pronombre átono femenino plural",
+          "meaning": "阴性复数定冠词；她们/它们（直接宾语）",
+          "en": "the; them",
+          "es": "Determina nombres femeninos plurales o sustituye un complemento directo femenino plural."
+        },
+        "los": {
+          "lemma": "el",
+          "pos": "artículo determinado o pronombre átono masculino plural",
+          "meaning": "阳性复数定冠词；他们/它们（直接宾语）",
+          "en": "the; them",
+          "es": "Determina nombres masculinos plurales o sustituye un complemento directo masculino plural."
+        },
+        "un": {
+          "lemma": "uno",
+          "pos": "artículo indeterminado masculino singular",
+          "meaning": "一个；某个",
+          "en": "a; one",
+          "es": "Introduce un nombre masculino singular no identificado o indica una unidad."
+        },
+        "una": {
+          "lemma": "uno",
+          "pos": "artículo indeterminado femenino singular",
+          "meaning": "一个；某个（阴性）",
+          "en": "a; one",
+          "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
+        },
+        "acceder": {
+          "word": "acceder",
+          "meaning": "进入，接近",
+          "en": "to access",
+          "es": "entrar o tener acceso a un lugar",
+          "lemma": "acceder",
+          "pos": "verb (infinitive)"
+        },
+        "aceptable": {
+          "word": "aceptable",
+          "meaning": "可接受的",
+          "en": "acceptable",
+          "es": "que se puede aceptar",
+          "lemma": "aceptable",
+          "pos": "adjective (common gender, singular)"
+        },
+        "actividad": {
+          "word": "actividad",
+          "meaning": "活动",
+          "en": "activity",
+          "es": "facultad de obrar o conjunto de operaciones",
+          "lemma": "actividad",
+          "pos": "noun (feminine, singular)"
+        },
+        "actividades": {
+          "word": "actividades",
+          "meaning": "活动（复数）",
+          "en": "activities",
+          "es": "conjunto de operaciones o tareas",
+          "lemma": "actividad",
+          "pos": "noun (feminine, plural)"
+        },
+        "afectan": {
+          "word": "afectan",
+          "meaning": "影响",
+          "en": "they affect",
+          "es": "producir un efecto sobre alguien o algo",
+          "lemma": "afectar",
+          "pos": "verb (present indicative, 3rd person plural)"
+        },
+        "al": {
+          "word": "al",
+          "meaning": "向，到（a + el）",
+          "en": "to the",
+          "es": "contracción de la preposición a y el artículo el",
+          "lemma": "a",
+          "pos": "contraction (preposition + article, masculine, singular)"
+        },
+        "algunos": {
+          "word": "algunos",
+          "meaning": "一些",
+          "en": "some",
+          "es": "cierto número de personas o cosas",
+          "lemma": "alguno",
+          "pos": "pronoun / adjective (masculine, plural)"
+        },
+        "alternativas": {
+          "word": "alternativas",
+          "meaning": "备选方案",
+          "en": "alternatives",
+          "es": "opciones entre las que se puede elegir",
+          "lemma": "alternativa",
+          "pos": "noun (feminine, plural)"
+        },
+        "aparecen": {
+          "word": "aparecen",
+          "meaning": "出现",
+          "en": "they appear",
+          "es": "manifestarse o dejarse ver",
+          "lemma": "aparecer",
+          "pos": "verb (present indicative, 3rd person plural)"
+        },
+        "apariencia": {
+          "word": "apariencia",
+          "meaning": "外观",
+          "en": "appearance",
+          "es": "aspecto exterior de alguien o algo",
+          "lemma": "apariencia",
+          "pos": "noun (feminine, singular)"
+        },
+        "apoyo": {
+          "word": "apoyo",
+          "meaning": "支持",
+          "en": "support",
+          "es": "favor o protección que se da a alguien",
+          "lemma": "apoyo",
+          "pos": "noun (masculine, singular)"
+        },
+        "asientos": {
+          "word": "asientos",
+          "meaning": "座椅",
+          "en": "seats",
+          "es": "mueble o cosa en que se puede sentar uno",
+          "lemma": "asiento",
+          "pos": "noun (masculine, plural)"
+        },
+        "atractiva": {
+          "word": "atractiva",
+          "meaning": "有吸引力的（阴性）",
+          "en": "attractive",
+          "es": "que tiene atraccion o encanto",
+          "lemma": "atractivo",
+          "pos": "adjective (feminine, singular)"
+        },
+        "atractivo": {
+          "word": "atractivo",
+          "meaning": "有吸引力的（阳性）",
+          "en": "attractive",
+          "es": "que tiene atraccion o encanto",
+          "lemma": "atractivo",
+          "pos": "adjective (masculine, singular)"
+        },
+        "aunque": {
+          "word": "aunque",
+          "meaning": "虽然",
+          "en": "although",
+          "es": "conjunción que denota oposición o dificultad",
+          "lemma": "aunque",
+          "pos": "conjunction"
+        },
+        "automáticamente": {
+          "word": "automáticamente",
+          "meaning": "自动地",
+          "en": "automatically",
+          "es": "de un modo automático",
+          "lemma": "automáticamente",
+          "pos": "adverb"
+        },
+        "ayuntamiento": {
+          "word": "ayuntamiento",
+          "meaning": "市政府",
+          "en": "city council",
+          "es": "corporación municipal encargada de administrar un municipio",
+          "lemma": "ayuntamiento",
+          "pos": "noun (masculine, singular)"
+        },
+        "bancos": {
+          "word": "bancos",
+          "meaning": "长椅",
+          "en": "benches",
+          "es": "asiento largo en que pueden caber varias personas",
+          "lemma": "banco",
+          "pos": "noun (masculine, plural)"
+        },
+        "barrio": {
+          "word": "barrio",
+          "meaning": "街区",
+          "en": "neighborhood",
+          "es": "cada una de las partes en que se dividen los pueblos o ciudades",
+          "lemma": "barrio",
+          "pos": "noun (masculine, singular)"
+        },
+        "beneficiosa": {
+          "word": "beneficiosa",
+          "meaning": "有益的",
+          "en": "beneficial",
+          "es": "que produce beneficio o utilidad",
+          "lemma": "beneficioso",
+          "pos": "adjective (feminine, singular)"
+        },
+        "brevemente": {
+          "word": "brevemente",
+          "meaning": "简短地，短暂地",
+          "en": "briefly",
+          "es": "de manera breve o por poco tiempo",
+          "lemma": "brevemente",
+          "pos": "adverb"
+        },
+        "cabe": {
+          "word": "cabe",
+          "meaning": "值得（用作无人称）",
+          "en": "it is possible / it is fitting",
+          "es": "es admisible o posible",
+          "lemma": "caber",
+          "pos": "verb (present indicative, 3rd person singular)"
+        },
+        "calle": {
+          "word": "calle",
+          "meaning": "街道",
+          "en": "street",
+          "es": "vía pública urbana",
+          "lemma": "calle",
+          "pos": "noun (feminine, singular)"
+        },
+        "calor": {
+          "word": "calor",
+          "meaning": "炎热，热",
+          "en": "heat",
+          "es": "temperatura alta",
+          "lemma": "calor",
+          "pos": "noun (masculine, singular)"
+        },
+        "cerca": {
+          "word": "cerca",
+          "meaning": "附近",
+          "en": "nearby",
+          "es": "a poca distancia",
+          "lemma": "cerca",
+          "pos": "adverb"
+        },
+        "comer": {
+          "word": "comer",
+          "meaning": "吃饭",
+          "en": "to eat",
+          "es": "tomar alimento",
+          "lemma": "comer",
+          "pos": "verb (infinitive)"
+        },
+        "como": {
+          "word": "como",
+          "meaning": "例如，作为",
+          "en": "such as / like",
+          "es": "partícula para introducir ejemplos o comparaciones",
+          "lemma": "como",
+          "pos": "adverb / conjunction"
+        },
+        "compatibles": {
+          "word": "compatibles",
+          "meaning": "相容的",
+          "en": "compatible",
+          "es": "que puede existir o concordar con otra cosa",
+          "lemma": "compatible",
+          "pos": "adjective (common gender, plural)"
+        },
+        "con": {
+          "word": "con",
+          "meaning": "带有，和",
+          "en": "with",
+          "es": "preposición que denota compañía o medio",
+          "lemma": "con",
+          "pos": "preposition"
+        },
+        "condiciones": {
+          "word": "condiciones",
+          "meaning": "条件",
+          "en": "conditions",
+          "es": "circunstancias que afectan a algo",
+          "lemma": "condición",
+          "pos": "noun (feminine, plural)"
+        },
+        "consiga": {
+          "word": "consiga",
+          "meaning": "实现，获得（虚拟式）",
+          "en": "achieves",
+          "es": "conseguir o alcanzar un objetivo",
+          "lemma": "conseguir",
+          "pos": "verb (present subjunctive, 1st/3rd person singular)"
+        },
+        "consiste": {
+          "word": "consiste",
+          "meaning": "在于",
+          "en": "consists",
+          "es": "radicar o basarse en algo",
+          "lemma": "consistir",
+          "pos": "verb (present indicative, 3rd person singular)"
+        },
+        "consulta": {
+          "word": "consulta",
+          "meaning": "征询，咨询",
+          "en": "consultation",
+          "es": "acción de pedir opinión o consejo",
+          "lemma": "consulta",
+          "pos": "noun (feminine, singular)"
+        },
+        "convendría": {
+          "word": "convendría",
+          "meaning": "最好，应当（条件式）",
+          "en": "it would be advisable",
+          "es": "sería útil o conveniente",
+          "lemma": "convenir",
+          "pos": "verb (conditional, 3rd person singular)"
+        },
+        "convierte": {
+          "word": "convierte",
+          "meaning": "变成，转化为",
+          "en": "turns into / becomes",
+          "es": "transformar o mudar una cosa en otra",
+          "lemma": "convertir",
+          "pos": "verb (present indicative, 3rd person singular)"
+        },
+        "criterios": {
+          "word": "criterios",
+          "meaning": "标准",
+          "en": "criteria",
+          "es": "reglas o normas para conocer la verdad o tomar decisiones",
+          "lemma": "criterio",
+          "pos": "noun (masculine, plural)"
+        },
+        "cruzar": {
+          "word": "cruzar",
+          "meaning": "穿过",
+          "en": "to cross",
+          "es": "atravesar un camino o espacio",
+          "lemma": "cruzar",
+          "pos": "verb (infinitive)"
+        },
+        "cuando": {
+          "word": "cuando",
+          "meaning": "当……时",
+          "en": "when",
+          "es": "en el tiempo en que",
+          "lemma": "cuando",
+          "pos": "adverb / conjunction"
+        },
+        "cómodos": {
+          "word": "cómodos",
+          "meaning": "舒适的",
+          "en": "comfortable",
+          "es": "que proporciona comodidad",
+          "lemma": "cómodo",
+          "pos": "adjective (masculine, plural)"
+        },
+        "debería": {
+          "word": "debería",
+          "meaning": "应当",
+          "en": "should",
+          "es": "indica obligación o conveniencia",
+          "lemma": "deber",
+          "pos": "verb (conditional, 3rd person singular)"
+        },
+        "decisión": {
+          "word": "decisión",
+          "meaning": "决定",
+          "en": "decision",
+          "es": "determinación que se toma ante una duda",
+          "lemma": "decisión",
+          "pos": "noun (feminine, singular)"
+        },
+        "del": {
+          "word": "del",
+          "meaning": "……的（de + el）",
+          "en": "of the",
+          "es": "contracción de la preposición de y el artículo el",
+          "lemma": "de",
+          "pos": "contraction (preposition + article, masculine, singular)"
+        },
+        "demandas": {
+          "word": "demandas",
+          "meaning": "需求，请求",
+          "en": "demands",
+          "es": "peticiones o solicitudes",
+          "lemma": "demanda",
+          "pos": "noun (feminine, plural)"
+        },
+        "descansar": {
+          "word": "descansar",
+          "meaning": "休息",
+          "en": "to rest",
+          "es": "reposar para recuperar fuerzas",
+          "lemma": "descansar",
+          "pos": "verb (infinitive)"
+        },
+        "determinados": {
+          "word": "determinados",
+          "meaning": "特定的",
+          "en": "certain / specific",
+          "es": "específicos o concretos",
+          "lemma": "determinado",
+          "pos": "adjective (masculine, plural)"
+        },
+        "dificultad": {
+          "word": "dificultad",
+          "meaning": "困难",
+          "en": "difficulty",
+          "es": "cualidad de difícil o inconveniente",
+          "lemma": "dificultad",
+          "pos": "noun (feminine, singular)"
+        },
+        "dificultades": {
+          "word": "dificultades",
+          "meaning": "困难（复数）",
+          "en": "difficulties",
+          "es": "obstáculos o inconvenientes",
+          "lemma": "dificultad",
+          "pos": "noun (feminine, plural)"
+        },
+        "diseño": {
+          "word": "diseño",
+          "meaning": "设计",
+          "en": "design",
+          "es": "traza o delineación de un edificio o figura",
+          "lemma": "diseño",
+          "pos": "noun (masculine, singular)"
+        },
+        "disfrutar": {
+          "word": "disfrutar",
+          "meaning": "享受",
+          "en": "to enjoy",
+          "es": "experimentar placer o agrado con alguien o algo",
+          "lemma": "disfrutar",
+          "pos": "verbo infinitivo"
+        },
+        "dispone": {
+          "word": "dispone",
+          "meaning": "拥有，配置",
+          "en": "has at one's disposal, possesses",
+          "es": "tener o contar con algo",
+          "lemma": "disponer",
+          "pos": "verbo 3ª persona singular presente indicativo"
+        },
+        "disponer": {
+          "word": "disponer",
+          "meaning": "拥有，配置",
+          "en": "to have available, to arrange",
+          "es": "tener algo a disposición o preparado",
+          "lemma": "disponer",
+          "pos": "verbo infinitivo"
+        },
+        "diversidad": {
+          "word": "diversidad",
+          "meaning": "多样性",
+          "en": "diversity",
+          "es": "variedad y diferencia entre cosas o personas",
+          "lemma": "diversidad",
+          "pos": "sustantivo femenino singular"
+        },
+        "donde": {
+          "word": "donde",
+          "meaning": "在哪里，……的地方",
+          "en": "where",
+          "es": "en el cual, en el que, en el lugar",
+          "lemma": "donde",
+          "pos": "adverbio relativo"
+        },
+        "durante": {
+          "word": "durante",
+          "meaning": "在……期间",
+          "en": "during",
+          "es": "en el transcurso de un tiempo",
+          "lemma": "durante",
+          "pos": "preposición"
+        },
+        "edificios": {
+          "word": "edificios",
+          "meaning": "建筑物",
+          "en": "buildings",
+          "es": "construcciones fijas para habitarlas o usarlas",
+          "lemma": "edificio",
+          "pos": "sustantivo masculino plural"
+        },
+        "elegidos": {
+          "word": "elegidos",
+          "meaning": "被挑选的",
+          "en": "chosen, selected",
+          "es": "seleccionados entre varios",
+          "lemma": "elegido",
+          "pos": "adjetivo / participio masculino plural"
+        },
+        "ello": {
+          "word": "ello",
+          "meaning": "这，此事",
+          "en": "it, this",
+          "es": "pronombre neutro que se refiere a un hecho o concepto previo",
+          "lemma": "ello",
+          "pos": "pronombre personal neutro singular"
+        },
+        "embargo": {
+          "word": "embargo",
+          "meaning": "然而（常见于 sin embargo）",
+          "en": "however",
+          "es": "impedimento o dificultad (usado en locución concesiva)",
+          "lemma": "embargo",
+          "pos": "sustantivo masculino singular"
+        },
+        "encontrar": {
+          "word": "encontrar",
+          "meaning": "找到，发现",
+          "en": "to find",
+          "es": "dar con alguien o algo que se busca",
+          "lemma": "encontrar",
+          "pos": "verbo infinitivo"
+        },
+        "entorno": {
+          "word": "entorno",
+          "meaning": "环境",
+          "en": "environment, surroundings",
+          "es": "ámbito, ambiente o lo que rodea a alguien o algo",
+          "lemma": "entorno",
+          "pos": "sustantivo masculino singular"
+        },
+        "error": {
+          "word": "error",
+          "meaning": "错误",
+          "en": "error, mistake",
+          "es": "cosa hecha incorrectamente o equivocación",
+          "lemma": "error",
+          "pos": "sustantivo masculino singular"
+        },
+        "es": {
+          "word": "es",
+          "meaning": "是",
+          "en": "is",
+          "es": "tercera persona del singular del presente de indicativo del verbo ser",
+          "lemma": "ser",
+          "pos": "verbo 3ª persona singular presente indicativo"
+        },
+        "esa": {
+          "word": "esa",
+          "meaning": "那个",
+          "en": "that",
+          "es": "demostrativo femenino singular que señala algo cercano al oyente",
+          "lemma": "ese",
+          "pos": "adjetivo demostrativo femenino singular"
+        },
+        "esos": {
+          "word": "esos",
+          "meaning": "那些",
+          "en": "those",
+          "es": "demostrativos masculinos plurales que señalan algo cercano al oyente",
+          "lemma": "ese",
+          "pos": "adjetivo demostrativo masculino plural"
+        },
+        "espacio": {
+          "word": "espacio",
+          "meaning": "空间",
+          "en": "space",
+          "es": "superficie o lugar disponible para algo",
+          "lemma": "espacio",
+          "pos": "sustantivo masculino singular"
+        },
+        "especialmente": {
+          "word": "especialmente",
+          "meaning": "尤其，特别",
+          "en": "especially",
+          "es": "de forma especial, particularmente",
+          "lemma": "especialmente",
+          "pos": "adverbio"
+        },
+        "establecer": {
+          "word": "establecer",
+          "meaning": "设立，确立",
+          "en": "to establish",
+          "es": "fundar, instituir o fijar algo",
+          "lemma": "establecer",
+          "pos": "verbo infinitivo"
+        },
+        "evaluar": {
+          "word": "evaluar",
+          "meaning": "评估",
+          "en": "to evaluate",
+          "es": "estimar, apreciar o calcular el valor de algo",
+          "lemma": "evaluar",
+          "pos": "verbo infinitivo"
+        },
+        "evitables": {
+          "word": "evitables",
+          "meaning": "可避免的",
+          "en": "avoidable",
+          "es": "que se puede evitar o eludir",
+          "lemma": "evitable",
+          "pos": "adjetivo plural"
+        },
+        "existencia": {
+          "word": "existencia",
+          "meaning": "存在",
+          "en": "existence",
+          "es": "acto de existir o ser real",
+          "lemma": "existencia",
+          "pos": "sustantivo femenino singular"
+        },
+        "frecuente": {
+          "word": "frecuente",
+          "meaning": "频繁的，常见的",
+          "en": "frequent",
+          "es": "que se hace o sucede con asiduidad",
+          "lemma": "frecuente",
+          "pos": "adjetivo singular"
+        },
+        "funcionamiento": {
+          "word": "funcionamiento",
+          "meaning": "运转，运行",
+          "en": "functioning, operation",
+          "es": "manera en que actúa o funciona algo",
+          "lemma": "funcionamiento",
+          "pos": "sustantivo masculino singular"
+        },
+        "grupo": {
+          "word": "grupo",
+          "meaning": "群体，小组",
+          "en": "group",
+          "es": "conjunto de personas o cosas",
+          "lemma": "grupo",
+          "pos": "sustantivo masculino singular"
+        },
+        "haya": {
+          "word": "haya",
+          "meaning": "已经（用于虚拟式完成时）",
+          "en": "has (subjunctive auxiliary)",
+          "es": "auxiliar en pretérito perfecto simple de subjuntivo del verbo haber",
+          "lemma": "haber",
+          "pos": "verbo 3ª persona singular presente subjuntivo"
+        },
+        "horas": {
+          "word": "horas",
+          "meaning": "小时，时间段",
+          "en": "hours",
+          "es": "periodos de sesenta minutos",
+          "lemma": "hora",
+          "pos": "sustantivo femenino plural"
+        },
+        "igualdad": {
+          "word": "igualdad",
+          "meaning": "平等",
+          "en": "equality",
+          "es": "condición de tener las mismas características o derechos",
+          "lemma": "igualdad",
+          "pos": "sustantivo femenino singular"
+        },
+        "imaginemos": {
+          "word": "imaginemos",
+          "meaning": "让我们设想",
+          "en": "let us imagine",
+          "es": "primera persona del plural del presente de subjuntivo o imperativo de imaginar",
+          "lemma": "imaginar",
+          "pos": "verbo 1ª persona plural presente subjuntivo"
+        },
+        "importante": {
+          "word": "importante",
+          "meaning": "重要的",
+          "en": "important",
+          "es": "que tiene importancia o relevancia",
+          "lemma": "importante",
+          "pos": "adjetivo singular"
+        },
+        "iniciativa": {
+          "word": "iniciativa",
+          "meaning": "倡议，主动性",
+          "en": "initiative",
+          "es": "propuesta o primera acción para iniciar algo",
+          "lemma": "iniciativa",
+          "pos": "sustantivo femenino singular"
+        },
+        "intereses": {
+          "word": "intereses",
+          "meaning": "利益，兴趣",
+          "en": "interests",
+          "es": "inclinaciones del ánimo hacia algo o beneficios",
+          "lemma": "interés",
+          "pos": "sustantivo masculino plural"
+        },
+        "intervención": {
+          "word": "intervención",
+          "meaning": "干预，介入",
+          "en": "intervention",
+          "es": "acción y efecto de intervenir",
+          "lemma": "intervención",
+          "pos": "sustantivo femenino singular"
+        },
+        "jugar": {
+          "word": "jugar",
+          "meaning": "玩耍",
+          "en": "to play",
+          "es": "entretenerse, travesear o practicar un juego",
+          "lemma": "jugar",
+          "pos": "verbo infinitivo"
+        },
+        "justificar": {
+          "word": "justificar",
+          "meaning": "证明……正当，说明理由",
+          "en": "to justify",
+          "es": "demostrar una cosa con razones o documentos",
+          "lemma": "justificar",
+          "pos": "verbo infinitivo"
+        },
+        "lugar": {
+          "word": "lugar",
+          "meaning": "地方",
+          "en": "place",
+          "es": "sitio o espacio ocupado por algo",
+          "lemma": "lugar",
+          "pos": "sustantivo masculino singular"
+        },
+        "mayores": {
+          "word": "mayores",
+          "meaning": "老年人，更大的",
+          "en": "elderly, older",
+          "es": "personas de edad avanzada o de mayor tamaño",
+          "lemma": "mayor",
+          "pos": "adjetivo / sustantivo plural"
+        },
+        "mayoritario": {
+          "word": "mayoritario",
+          "meaning": "多数的，占多数的",
+          "en": "majority",
+          "es": "relativo a la mayoría o que la constituye",
+          "lemma": "mayoritario",
+          "pos": "adjetivo masculino singular"
+        },
+        "medirse": {
+          "word": "medirse",
+          "meaning": "被衡量，被测量",
+          "en": "to be measured",
+          "es": "ser evaluado o comparado con una medida",
+          "lemma": "medir",
+          "pos": "verbo infinitivo pronominal"
+        },
+        "mejorar": {
+          "word": "mejorar",
+          "meaning": "改善，提高",
+          "en": "to improve",
+          "es": "hacer que algo sea mejor",
+          "lemma": "mejorar",
+          "pos": "verbo infinitivo"
+        },
+        "mientras": {
+          "word": "mientras",
+          "meaning": "同时，在……期间",
+          "en": "while",
+          "es": "durante el tiempo en que",
+          "lemma": "mientras",
+          "pos": "conjunción / adverbio"
+        },
+        "mismo": {
+          "word": "mismo",
+          "meaning": "相同的，同一的",
+          "en": "same",
+          "es": "exactamente igual o idéntico",
+          "lemma": "mismo",
+          "pos": "adjetivo singular masculino"
+        },
+        "molesta": {
+          "word": "molesta",
+          "meaning": "烦人的，打扰的",
+          "en": "annoying, bothersome",
+          "es": "que causa molestia o incomodidad",
+          "lemma": "molesto",
+          "pos": "adjetivo femenino singular"
+        },
+        "más": {
+          "word": "más",
+          "meaning": "更，更加",
+          "en": "more",
+          "es": "adverbio de cantidad que indica superioridad",
+          "lemma": "más",
+          "pos": "adverbio"
+        },
+        "necesidades": {
+          "word": "necesidades",
+          "meaning": "需求",
+          "en": "needs",
+          "es": "carencias de aquello que es necesario",
+          "lemma": "necesidad",
+          "pos": "sustantivo femenino plural"
+        },
+        "necesitarían": {
+          "word": "necesitarían",
+          "meaning": "将需要",
+          "en": "would need",
+          "es": "tercera persona del plural del condicional de necesitar",
+          "lemma": "necesitar",
+          "pos": "verbo 3ª persona plural condicional"
+        },
+        "niños": {
+          "word": "niños",
+          "meaning": "儿童，小孩",
+          "en": "children",
+          "es": "personas que están en la infancia",
+          "lemma": "niño",
+          "pos": "sustantivo masculino plural"
+        },
+        "número": {
+          "word": "número",
+          "meaning": "数量，数字",
+          "en": "number",
+          "es": "cantidad de personas o cosas",
+          "lemma": "número",
+          "pos": "sustantivo masculino singular"
+        },
+        "obstante": {
+          "word": "obstante",
+          "meaning": "然而",
+          "en": "however",
+          "es": "A pesar de o sin embargo",
+          "lemma": "obstante",
+          "pos": "adverbio"
+        },
+        "obstáculos": {
+          "word": "obstáculos",
+          "meaning": "障碍",
+          "en": "obstacles",
+          "es": "Impedimentos o dificultades que dificultan o impiden el paso o la realización de algo",
+          "lemma": "obstáculo",
+          "pos": "sustantivo masculino plural"
+        },
+        "opinión": {
+          "word": "opinión",
+          "meaning": "意见",
+          "en": "opinion",
+          "es": "Idea, juicio o concepto que se tiene de algo o alguien",
+          "lemma": "opinión",
+          "pos": "sustantivo femenino singular"
+        },
+        "otros": {
+          "word": "otros",
+          "meaning": "其他",
+          "en": "others",
+          "es": "Personas o cosas distintas de las ya mencionadas",
+          "lemma": "otro",
+          "pos": "pronombre indefinido masculino plural"
+        },
+        "para": {
+          "word": "para",
+          "meaning": "为了",
+          "en": "for",
+          "es": "Preposición que indica fin, destino o propósito",
+          "lemma": "para",
+          "pos": "preposición"
+        },
+        "parece": {
+          "word": "parece",
+          "meaning": "似乎",
+          "en": "seems",
+          "es": "Da la impresión de o muestra cierta apariencia",
+          "lemma": "parecer",
+          "pos": "verbo presente 3ª persona singular"
+        },
+        "parte": {
+          "word": "parte",
+          "meaning": "部分",
+          "en": "part",
+          "es": "Porción o sección de un todo",
+          "lemma": "parte",
+          "pos": "sustantivo femenino singular"
+        },
+        "pequeño": {
+          "word": "pequeño",
+          "meaning": "小的",
+          "en": "small",
+          "es": "De tamaño reducido o menor que lo ordinario",
+          "lemma": "pequeño",
+          "pos": "adjetivo masculino singular"
+        },
+        "personas": {
+          "word": "personas",
+          "meaning": "人",
+          "en": "people",
+          "es": "Individuos de la especie humana",
+          "lemma": "persona",
+          "pos": "sustantivo femenino plural"
+        },
+        "planos": {
+          "word": "planos",
+          "meaning": "图纸",
+          "en": "plans",
+          "es": "Representaciones gráficas de una superficie o un proyecto",
+          "lemma": "plano",
+          "pos": "sustantivo masculino plural"
+        },
+        "plaza": {
+          "word": "plaza",
+          "meaning": "广场",
+          "en": "square",
+          "es": "Lugar público ancho y espacioso dentro de una población",
+          "lemma": "plaza",
+          "pos": "sustantivo femenino singular"
+        },
+        "poco": {
+          "word": "poco",
+          "meaning": "少",
+          "en": "little",
+          "es": "En escasa cantidad o medida",
+          "lemma": "poco",
+          "pos": "adverbio"
+        },
+        "podría": {
+          "word": "podría",
+          "meaning": "可能",
+          "en": "could",
+          "es": "Expresa posibilidad o capacidad condicional",
+          "lemma": "poder",
+          "pos": "verbo condicional 3ª persona singular"
+        },
+        "podrían": {
+          "word": "podrían",
+          "meaning": "可能",
+          "en": "could",
+          "es": "Expresa posibilidad o capacidad condicional plural",
+          "lemma": "poder",
+          "pos": "verbo condicional 3ª persona plural"
+        },
+        "poner": {
+          "word": "poner",
+          "meaning": "放置",
+          "en": "to put",
+          "es": "Colocar algo en un lugar o posición",
+          "lemma": "poner",
+          "pos": "verbo infinitivo"
+        },
+        "por": {
+          "word": "por",
+          "meaning": "由于",
+          "en": "by",
+          "es": "Preposición que indica causa, medio o agente",
+          "lemma": "por",
+          "pos": "preposición"
+        },
+        "posibilidad": {
+          "word": "posibilidad",
+          "meaning": "可能性",
+          "en": "possibility",
+          "es": "Circunstancia de que algo pueda ser o suceder",
+          "lemma": "posibilidad",
+          "pos": "sustantivo femenino singular"
+        },
+        "posible": {
+          "word": "posible",
+          "meaning": "可能的",
+          "en": "possible",
+          "es": "Que puede suceder, existir o realizarse",
+          "lemma": "posible",
+          "pos": "adjetivo singular"
+        },
+        "primera": {
+          "word": "primera",
+          "meaning": "第一",
+          "en": "first",
+          "es": "Que precede a los demás en orden, número o valor",
+          "lemma": "primero",
+          "pos": "adjetivo femenino singular"
+        },
+        "prioridades": {
+          "word": "prioridades",
+          "meaning": "优先事项",
+          "en": "priorities",
+          "es": "Ventaja o preferencia que una cosa tiene respecto a otra",
+          "lemma": "prioridad",
+          "pos": "sustantivo femenino plural"
+        },
+        "problemas": {
+          "word": "problemas",
+          "meaning": "问题",
+          "en": "problems",
+          "es": "Cuestiones que se anhelan resolver o dificultan un logro",
+          "lemma": "problema",
+          "pos": "sustantivo masculino plural"
+        },
+        "propone": {
+          "word": "propone",
+          "meaning": "提议",
+          "en": "proposes",
+          "es": "Expone un plan o idea para que se acepte o considere",
+          "lemma": "proponer",
+          "pos": "verbo presente 3ª persona singular"
+        },
+        "práctica": {
+          "word": "práctica",
+          "meaning": "实践",
+          "en": "practice",
+          "es": "Ejecución real de lo que se expone en teoría",
+          "lemma": "práctica",
+          "pos": "sustantivo femenino singular"
+        },
+        "puede": {
+          "word": "puede",
+          "meaning": "能够",
+          "en": "can",
+          "es": "Tiene la capacidad o facultad de hacer algo",
+          "lemma": "poder",
+          "pos": "verbo presente 3ª persona singular"
+        },
+        "pueden": {
+          "word": "pueden",
+          "meaning": "能够",
+          "en": "can",
+          "es": "Tienen la capacidad o facultad de hacer algo en plural",
+          "lemma": "poder",
+          "pos": "verbo presente 3ª persona plural"
+        },
+        "puesto": {
+          "word": "puesto",
+          "meaning": "既然",
+          "en": "given",
+          "es": "Participio de poner, usado también como conjunción causal equivalente a ya que",
+          "lemma": "poner",
+          "pos": "participio / conjunción"
+        },
+        "que": {
+          "word": "que",
+          "meaning": "那",
+          "en": "that",
+          "es": "Conjunción o pronombre relativo para introducir oraciones",
+          "lemma": "que",
+          "pos": "conjunción / pronombre"
+        },
+        "quienes": {
+          "word": "quienes",
+          "meaning": "那些...的人",
+          "en": "those who",
+          "es": "Pronombre relativo plural que se refiere a personas",
+          "lemma": "quien",
+          "pos": "pronombre relativo plural"
+        },
+        "reciban": {
+          "word": "reciban",
+          "meaning": "收到",
+          "en": "receive",
+          "es": "Obtengan o tomen algo que se les da",
+          "lemma": "recibir",
+          "pos": "verbo presente de subjuntivo 3ª persona plural"
+        },
+        "recorridos": {
+          "word": "recorridos",
+          "meaning": "路线",
+          "en": "routes",
+          "es": "Espacios o caminos recorridos de un lugar a otro",
+          "lemma": "recorrido",
+          "pos": "sustantivo masculino plural"
+        },
+        "reducen": {
+          "word": "reducen",
+          "meaning": "减少",
+          "en": "reduce",
+          "es": "Disminuyen o hacen más pequeño algo",
+          "lemma": "reducir",
+          "pos": "verbo presente 3ª persona plural"
+        },
+        "reforma": {
+          "word": "reforma",
+          "meaning": "改造",
+          "en": "reform",
+          "es": "Modificación de algo para mejorarlo",
+          "lemma": "reforma",
+          "pos": "sustantivo femenino singular"
+        },
+        "relevantes": {
+          "word": "relevantes",
+          "meaning": "重要的",
+          "en": "relevant",
+          "es": "Importantes o significativos",
+          "lemma": "relevante",
+          "pos": "adjetivo plural"
+        },
+        "relieve": {
+          "word": "relieve",
+          "meaning": "突出",
+          "en": "relief",
+          "es": "Cualidad de lo que resalta o se destaca",
+          "lemma": "relieve",
+          "pos": "sustantivo masculino singular"
+        },
+        "renovación": {
+          "word": "renovación",
+          "meaning": "翻新",
+          "en": "renovation",
+          "es": "Acción de renovar o transformar algo para dejarlo como nuevo",
+          "lemma": "renovación",
+          "pos": "sustantivo femenino singular"
+        },
+        "residentes": {
+          "word": "residentes",
+          "meaning": "居民",
+          "en": "residents",
+          "es": "Personas que residen o viven en un lugar",
+          "lemma": "residente",
+          "pos": "sustantivo plural"
+        },
+        "responder": {
+          "word": "responder",
+          "meaning": "满足",
+          "en": "to respond",
+          "es": "Contestar o satisfacer una demanda o necesidad",
+          "lemma": "responder",
+          "pos": "verbo infinitivo"
+        },
+        "resultar": {
+          "word": "resultar",
+          "meaning": "显得",
+          "en": "to turn out",
+          "es": "Tener un determinado resultado o apariencia",
+          "lemma": "resultar",
+          "pos": "verbo infinitivo"
+        },
+        "revisar": {
+          "word": "revisar",
+          "meaning": "检查",
+          "en": "to review",
+          "es": "Examinar algo con atención",
+          "lemma": "revisar",
+          "pos": "verbo infinitivo"
+        },
+        "ruidosa": {
+          "word": "ruidosa",
+          "meaning": "吵闹的",
+          "en": "noisy",
+          "es": "Que produce mucho ruido o escándalo",
+          "lemma": "ruidoso",
+          "pos": "adjetivo femenino singular"
+        },
+        "satisfacer": {
+          "word": "satisfacer",
+          "meaning": "满足",
+          "en": "to satisfy",
+          "es": "Cumplir o llenar una necesidad o deseo",
+          "lemma": "satisfacer",
+          "pos": "verbo infinitivo"
+        },
+        "se": {
+          "word": "se",
+          "meaning": "自己",
+          "en": "oneself",
+          "es": "Pronombre reflexivo o marca de pasiva refleja",
+          "lemma": "él",
+          "pos": "pronombre átono"
+        },
+        "seguro": {
+          "word": "seguro",
+          "meaning": "安全的",
+          "en": "safe",
+          "es": "Libre y exento de todo peligro o riesgo",
+          "lemma": "seguro",
+          "pos": "adjetivo masculino singular"
+        },
+        "ser": {
+          "word": "ser",
+          "meaning": "是",
+          "en": "to be",
+          "es": "Verbo copulativo que indica esencia o naturaleza",
+          "lemma": "ser",
+          "pos": "verbo infinitivo"
+        },
+        "sería": {
+          "word": "sería",
+          "meaning": "将是",
+          "en": "would be",
+          "es": "Forma condicional del verbo ser",
+          "lemma": "ser",
+          "pos": "verbo condicional 3ª persona singular"
+        },
+        "señalar": {
+          "word": "señalar",
+          "meaning": "指出",
+          "en": "to point out",
+          "es": "Llamar la atención sobre algo o mostrarlo claramente",
+          "lemma": "señalar",
+          "pos": "verbo infinitivo"
+        },
+        "siempre": {
+          "word": "siempre",
+          "meaning": "总是",
+          "en": "always",
+          "es": "En todo tiempo o en cualquier ocasión",
+          "lemma": "siempre",
+          "pos": "adverbio"
+        },
+        "sino": {
+          "word": "sino",
+          "meaning": "而是",
+          "en": "but rather",
+          "es": "Introduce una corrección o alternativa frente a una negación previa",
+          "lemma": "sino",
+          "pos": "conjunción adversativa"
+        },
+        "sitio": {
+          "word": "sitio",
+          "meaning": "地点，场所",
+          "en": "place, site",
+          "es": "espacio o lugar en el que se puede hacer algo",
+          "lemma": "sitio",
+          "pos": "nombre masculino singular"
+        },
+        "solo": {
+          "word": "solo",
+          "meaning": "仅仅，只",
+          "en": "only",
+          "es": "únicamente o exclusivamente",
+          "lemma": "sólo",
+          "pos": "adverbio"
+        },
+        "sombra": {
+          "word": "sombra",
+          "meaning": "阴凉，阴影",
+          "en": "shade, shadow",
+          "es": "lugar oscuro donde no llega la luz directa del sol",
+          "lemma": "sombra",
+          "pos": "nombre femenino singular"
+        },
+        "son": {
+          "word": "son",
+          "meaning": "是（第三人称复数）",
+          "en": "are",
+          "es": "tercera persona del plural del presente de indicativo del verbo ser",
+          "lemma": "ser",
+          "pos": "verbo auxiliar/copulativo presente de indicativo 3ª persona plural"
+        },
+        "su": {
+          "word": "su",
+          "meaning": "他的，她的，您的，他们的（物主形容词）",
+          "en": "his, her, your, their",
+          "es": "adjetivo posesivo que indica pertenencia o relación",
+          "lemma": "su",
+          "pos": "adjetivo posesivo singular"
+        },
+        "también": {
+          "word": "también",
+          "meaning": "也",
+          "en": "also, too",
+          "es": "igualmente o de la misma manera",
+          "lemma": "también",
+          "pos": "adverbio"
+        },
+        "tiempo": {
+          "word": "tiempo",
+          "meaning": "时间",
+          "en": "time",
+          "es": "duración de las cosas o periodo en que se realiza una acción",
+          "lemma": "tiempo",
+          "pos": "nombre masculino singular"
+        },
+        "todas": {
+          "word": "todas",
+          "meaning": "所有的，全部的（阴性复数）",
+          "en": "all",
+          "es": "cada una de las personas o cosas de un conjunto sin excepción",
+          "lemma": "todo",
+          "pos": "adjetivo/pronombre indefinido femenino plural"
+        },
+        "trabajan": {
+          "word": "trabajan",
+          "meaning": "工作（第三人称复数）",
+          "en": "work",
+          "es": "tercera persona del plural del presente de indicativo del verbo trabajar",
+          "lemma": "trabajar",
+          "pos": "verbo presente de indicativo 3ª persona plural"
+        },
+        "transformarla": {
+          "word": "transformarla",
+          "meaning": "改造它（动词原形加宾格代词）",
+          "en": "to transform it",
+          "es": "modificar o cambiar algo dándole otra forma, seguido del pronombre la",
+          "lemma": "transformar",
+          "pos": "verbo infinitivo con pronombre enclítico"
+        },
+        "tratar": {
+          "word": "tratar",
+          "meaning": "对待，处理，试图",
+          "en": "to treat, to try",
+          "es": "manejar un asunto o comportarse de una manera determinada",
+          "lemma": "tratar",
+          "pos": "verbo infinitivo"
+        },
+        "utilizada": {
+          "word": "utilizada",
+          "meaning": "被使用的（阴性单数）",
+          "en": "used",
+          "es": "participio femenino singular del verbo utilizar, que se emplea para hacer algo",
+          "lemma": "utilizar",
+          "pos": "participio adjetivo femenino singular"
+        },
+        "utilizar": {
+          "word": "utilizar",
+          "meaning": "使用",
+          "en": "to use",
+          "es": "hacer servir algo para un fin",
+          "lemma": "utilizar",
+          "pos": "verbo infinitivo"
+        },
+        "valorar": {
+          "word": "valorar",
+          "meaning": "评价，看重",
+          "en": "to value, to appreciate",
+          "es": "reconocer el mérito o la importancia de algo",
+          "lemma": "valorar",
+          "pos": "verbo infinitivo"
+        },
+        "vecinales": {
+          "word": "vecinales",
+          "meaning": "社区的，邻里的（复数）",
+          "en": "neighborhood, local",
+          "es": "perteneciente o relativo a los vecinos o al barrio",
+          "lemma": "vecinal",
+          "pos": "adjetivo plural"
+        },
+        "vecinos": {
+          "word": "vecinos",
+          "meaning": "邻居，居民（复数）",
+          "en": "neighbors, residents",
+          "es": "personas que viven en el mismo barrio o comunidad",
+          "lemma": "vecino",
+          "pos": "nombre masculino plural"
+        },
+        "vez": {
+          "word": "vez",
+          "meaning": "次，回，时间点",
+          "en": "time, occasion",
+          "es": "cada una de las ocasiones en que se ejecuta algo",
+          "lemma": "vez",
+          "pos": "nombre femenino singular"
+        },
+        "visitantes": {
+          "word": "visitantes",
+          "meaning": "访客，参观者（复数）",
+          "en": "visitors",
+          "es": "personas que visitan un lugar",
+          "lemma": "visitante",
+          "pos": "nombre masculino y femenino plural"
+        },
+        "vista": {
+          "word": "vista",
+          "meaning": "视线，看法，外观",
+          "en": "sight, view",
+          "es": "percepción a través de los ojos o primera impresión de algo",
+          "lemma": "vista",
+          "pos": "nombre femenino singular"
+        },
+        "votación": {
+          "word": "votación",
+          "meaning": "投票",
+          "en": "voting, vote",
+          "es": "acto mediante el cual se vota para elegir algo o tomar una decisión",
+          "lemma": "votación",
+          "pos": "nombre femenino singular"
+        },
+        "zona": {
+          "word": "zona",
+          "meaning": "区域，地带",
+          "en": "zone, area",
+          "es": "territorio o espacio determinado",
+          "lemma": "zona",
+          "pos": "nombre femenino singular"
+        },
+        "zonas": {
+          "word": "zonas",
+          "meaning": "区域，地带（复数）",
+          "en": "zones, areas",
+          "es": "plural de zona, espacios o territorios determinados",
+          "lemma": "zona",
+          "pos": "nombre femenino plural"
+        },
+        "árboles": {
+          "word": "árboles",
+          "meaning": "树木（复数）",
+          "en": "trees",
+          "es": "plantas perennes de tronco leñoso y elevado",
+          "lemma": "árbol",
+          "pos": "nombre masculino plural"
+        },
+        "éxito": {
+          "word": "éxito",
+          "meaning": "成功",
+          "en": "success",
+          "es": "resultado feliz de un negocio o acción",
+          "lemma": "éxito",
+          "pos": "nombre masculino singular"
+        },
+        "única": {
+          "word": "única",
+          "meaning": "唯一的（阴性单数）",
+          "en": "only, unique",
+          "es": "que es solo uno o no hay otro de su clase",
+          "lemma": "único",
+          "pos": "adjetivo femenino singular"
+        },
+        "únicamente": {
+          "word": "únicamente",
+          "meaning": "仅仅，唯独",
+          "en": "only, solely",
+          "es": "exclusivamente o sin otra cosa",
+          "lemma": "únicamente",
+          "pos": "adverbio"
+        }
+      },
+      "dict": {
+        "y": "和",
+        "o": "或者",
+        "sin": "没有；不……",
+        "de": "的；从；用于固定搭配",
+        "a": "向；到；在（时间）；引出补语",
+        "en": "在；用；处于",
+        "no": "不；没有；不是",
+        "el": "阳性单数定冠词",
+        "la": "阴性定冠词；她/它（直接宾语代词）",
+        "las": "阴性复数定冠词；她们/它们（直接宾语）",
+        "los": "阳性复数定冠词；他们/它们（直接宾语）",
+        "un": "一个；某个",
+        "una": "一个；某个（阴性）",
+        "acceder": "进入，接近",
+        "aceptable": "可接受的",
+        "actividad": "活动",
+        "actividades": "活动（复数）",
+        "afectan": "影响",
+        "al": "向，到（a + el）",
+        "algunos": "一些",
+        "alternativas": "备选方案",
+        "aparecen": "出现",
+        "apariencia": "外观",
+        "apoyo": "支持",
+        "asientos": "座椅",
+        "atractiva": "有吸引力的（阴性）",
+        "atractivo": "有吸引力的（阳性）",
+        "aunque": "虽然",
+        "automáticamente": "自动地",
+        "ayuntamiento": "市政府",
+        "bancos": "长椅",
+        "barrio": "街区",
+        "beneficiosa": "有益的",
+        "brevemente": "简短地，短暂地",
+        "cabe": "值得（用作无人称）",
+        "calle": "街道",
+        "calor": "炎热，热",
+        "cerca": "附近",
+        "comer": "吃饭",
+        "como": "例如，作为",
+        "compatibles": "相容的",
+        "con": "带有，和",
+        "condiciones": "条件",
+        "consiga": "实现，获得（虚拟式）",
+        "consiste": "在于",
+        "consulta": "征询，咨询",
+        "convendría": "最好，应当（条件式）",
+        "convierte": "变成，转化为",
+        "criterios": "标准",
+        "cruzar": "穿过",
+        "cuando": "当……时",
+        "cómodos": "舒适的",
+        "debería": "应当",
+        "decisión": "决定",
+        "del": "……的（de + el）",
+        "demandas": "需求，请求",
+        "descansar": "休息",
+        "determinados": "特定的",
+        "dificultad": "困难",
+        "dificultades": "困难（复数）",
+        "diseño": "设计",
+        "disfrutar": "享受",
+        "dispone": "拥有，配置",
+        "disponer": "拥有，配置",
+        "diversidad": "多样性",
+        "donde": "在哪里，……的地方",
+        "durante": "在……期间",
+        "edificios": "建筑物",
+        "elegidos": "被挑选的",
+        "ello": "这，此事",
+        "embargo": "然而（常见于 sin embargo）",
+        "encontrar": "找到，发现",
+        "entorno": "环境",
+        "error": "错误",
+        "es": "是",
+        "esa": "那个",
+        "esos": "那些",
+        "espacio": "空间",
+        "especialmente": "尤其，特别",
+        "establecer": "设立，确立",
+        "evaluar": "评估",
+        "evitables": "可避免的",
+        "existencia": "存在",
+        "frecuente": "频繁的，常见的",
+        "funcionamiento": "运转，运行",
+        "grupo": "群体，小组",
+        "haya": "已经（用于虚拟式完成时）",
+        "horas": "小时，时间段",
+        "igualdad": "平等",
+        "imaginemos": "让我们设想",
+        "importante": "重要的",
+        "iniciativa": "倡议，主动性",
+        "intereses": "利益，兴趣",
+        "intervención": "干预，介入",
+        "jugar": "玩耍",
+        "justificar": "证明……正当，说明理由",
+        "lugar": "地方",
+        "mayores": "老年人，更大的",
+        "mayoritario": "多数的，占多数的",
+        "medirse": "被衡量，被测量",
+        "mejorar": "改善，提高",
+        "mientras": "同时，在……期间",
+        "mismo": "相同的，同一的",
+        "molesta": "烦人的，打扰的",
+        "más": "更，更加",
+        "necesidades": "需求",
+        "necesitarían": "将需要",
+        "niños": "儿童，小孩",
+        "número": "数量，数字",
+        "obstante": "然而",
+        "obstáculos": "障碍",
+        "opinión": "意见",
+        "otros": "其他",
+        "para": "为了",
+        "parece": "似乎",
+        "parte": "部分",
+        "pequeño": "小的",
+        "personas": "人",
+        "planos": "图纸",
+        "plaza": "广场",
+        "poco": "少",
+        "podría": "可能",
+        "podrían": "可能",
+        "poner": "放置",
+        "por": "由于",
+        "posibilidad": "可能性",
+        "posible": "可能的",
+        "primera": "第一",
+        "prioridades": "优先事项",
+        "problemas": "问题",
+        "propone": "提议",
+        "práctica": "实践",
+        "puede": "能够",
+        "pueden": "能够",
+        "puesto": "既然",
+        "que": "那",
+        "quienes": "那些...的人",
+        "reciban": "收到",
+        "recorridos": "路线",
+        "reducen": "减少",
+        "reforma": "改造",
+        "relevantes": "重要的",
+        "relieve": "突出",
+        "renovación": "翻新",
+        "residentes": "居民",
+        "responder": "满足",
+        "resultar": "显得",
+        "revisar": "检查",
+        "ruidosa": "吵闹的",
+        "satisfacer": "满足",
+        "se": "自己",
+        "seguro": "安全的",
+        "ser": "是",
+        "sería": "将是",
+        "señalar": "指出",
+        "siempre": "总是",
+        "sino": "而是",
+        "sitio": "地点，场所",
+        "solo": "仅仅，只",
+        "sombra": "阴凉，阴影",
+        "son": "是（第三人称复数）",
+        "su": "他的，她的，您的，他们的（物主形容词）",
+        "también": "也",
+        "tiempo": "时间",
+        "todas": "所有的，全部的（阴性复数）",
+        "trabajan": "工作（第三人称复数）",
+        "transformarla": "改造它（动词原形加宾格代词）",
+        "tratar": "对待，处理，试图",
+        "utilizada": "被使用的（阴性单数）",
+        "utilizar": "使用",
+        "valorar": "评价，看重",
+        "vecinales": "社区的，邻里的（复数）",
+        "vecinos": "邻居，居民（复数）",
+        "vez": "次，回，时间点",
+        "visitantes": "访客，参观者（复数）",
+        "vista": "视线，看法，外观",
+        "votación": "投票",
+        "zona": "区域，地带",
+        "zonas": "区域，地带（复数）",
+        "árboles": "树木（复数）",
+        "éxito": "成功",
+        "única": "唯一的（阴性单数）",
+        "únicamente": "仅仅，唯独"
+      },
+      "library": "core",
+      "core_key": "B2:0",
+      "id": "core-b2-01",
+      "source": {
+        "name": "原创固定课程 · CEFR/PCIC分级参考（非新闻）",
+        "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm",
+        "date": "2026-11-26"
+      },
+      "cover": "covers/culture.svg",
+      "quality": {
+        "rubric": "CEFR/PCIC-inspired; ChatGPT-authored and self-edited; not independently certified",
+        "estimated_level": "B2",
+        "authored": true
+      },
+      "audio": [
+        "audio/core-b2-01/81c8c5ff60421320.mp3",
+        "audio/core-b2-01/bdfdaf9ee556af26.mp3",
+        "audio/core-b2-01/1467f2f032f382e1.mp3",
+        "audio/core-b2-01/e8c35e015a817054.mp3",
+        "audio/core-b2-01/3950c3ed152441f7.mp3",
+        "audio/core-b2-01/ce70404b185523c5.mp3",
+        "audio/core-b2-01/54aac8a4f4e223b2.mp3",
+        "audio/core-b2-01/5f741d2ca58dfbd0.mp3",
+        "audio/core-b2-01/ef0e2ec9fb6e4cc2.mp3",
+        "audio/core-b2-01/1e1bc0141421112e.mp3",
+        "audio/core-b2-01/a5b252be72408d9b.mp3"
+      ],
+      "curriculum_version": "4.1",
+      "generated_on": "2026-12-21",
+      "date": "2026-12-21",
+      "published_at": "2026-12-20T23:50:19.393097+00:00",
+      "audio_text_sha256": [
+        "76edf12bdfdcc2e2ab3ecba7082962e35f341275b54dc429e364ad43b03ac52b",
+        "1e1acbaa523f7d53a9dbde31253ba8304cae8b49167293b1749e4d6a435b73d0",
+        "3684cfea93cc801cb3eba34ed04d5f75fe1866f3e68d9f96f2fbb6c173a15f5e",
+        "7f2a528b9e9fa6630923baf0e9c19912a42c1e0e2e0f9e21fe41da066f0a14bc",
+        "ca1ec826af8985d647c0ea414821a7fcf19c15fff73dd1a5f64fbd7feebd2e2d",
+        "368526eccbd53d1af46e8b8443d8f4f0ba02a9e5c41ac33e70d8a03fe38aa10f",
+        "b9b5392bc2fd177f6bf427eecc4984a81d301ead62392e0502e6178f1a8d3771",
+        "603d98a6b66b526aae8a3e3cb8bf742f98256a9340c14c817f94c06a223f6f8b",
+        "9fa78ba1b5a706157c0a72ea4711bee3c0e95aefaba42a306a23cf92be79d43d",
+        "e14222d2314526674f2043cd8150622b01a16a1a97de4cba05e3b20e182a97bb",
+        "b4eb0a4d4fc7c2896f6b8eea7b4d9d43229eee30da99201ecc0b5f2889760f3a"
+      ]
+    },
+    {
       "id": "bne-2026",
       "title": "西班牙国家图书馆的宝藏",
       "esTitle": "Los tesoros de la Biblioteca Nacional",
@@ -26297,7 +28077,107 @@
       "tradición": "audio/shared/words/bb4bcca0b7b5086c.mp3",
       "sirve": "audio/shared/words/df075481f48f30cf.mp3",
       "vida": "audio/shared/words/d036968052cedfb0.mp3",
-      "época": "audio/shared/words/9da091933c1a458f.mp3"
+      "época": "audio/shared/words/9da091933c1a458f.mp3",
+      "acceder": "audio/shared/words/8e23e618ab7b11af.mp3",
+      "aceptable": "audio/shared/words/73ac30c2d7e22810.mp3",
+      "afectan": "audio/shared/words/c2d0b1461877b95d.mp3",
+      "alternativas": "audio/shared/words/86d19641f263656e.mp3",
+      "aparecen": "audio/shared/words/9b3ff7ef334b2a93.mp3",
+      "apariencia": "audio/shared/words/72ef8e2ea9b97fa2.mp3",
+      "apoyo": "audio/shared/words/ba9132d9bd4c2d41.mp3",
+      "asientos": "audio/shared/words/ffa0af5a54c6db51.mp3",
+      "atractivo": "audio/shared/words/261ee6c1c5448e4d.mp3",
+      "atractiva": "audio/shared/words/0b6b9fec982cbed1.mp3",
+      "automáticamente": "audio/shared/words/1fc66a8579ba3edd.mp3",
+      "ayuntamiento": "audio/shared/words/6b7c67abbc437123.mp3",
+      "bancos": "audio/shared/words/d9cbe02fb4d6f16b.mp3",
+      "beneficiosa": "audio/shared/words/a3d65c257947c805.mp3",
+      "cabe": "audio/shared/words/9d3b6f1edc5e1b30.mp3",
+      "brevemente": "audio/shared/words/1f2913f7382bf6e5.mp3",
+      "calor": "audio/shared/words/bd1eec4a7ddbfb49.mp3",
+      "compatibles": "audio/shared/words/91e0aa72ec6841d3.mp3",
+      "condiciones": "audio/shared/words/e85724dafd78270a.mp3",
+      "consiga": "audio/shared/words/9819933a170cd9de.mp3",
+      "convendría": "audio/shared/words/0774ed7995c95782.mp3",
+      "convierte": "audio/shared/words/32a11137fa0671bb.mp3",
+      "consulta": "audio/shared/words/a2e363fb1596b372.mp3",
+      "cruzar": "audio/shared/words/0606b540dff5bdb7.mp3",
+      "criterios": "audio/shared/words/b20572e211a26c77.mp3",
+      "cómodos": "audio/shared/words/8dbb0aa0e0b1206e.mp3",
+      "debería": "audio/shared/words/a531348a53c89065.mp3",
+      "decisión": "audio/shared/words/3271238c5fa5cd24.mp3",
+      "demandas": "audio/shared/words/6569b959e750a8d5.mp3",
+      "determinados": "audio/shared/words/86379ec01cb59f89.mp3",
+      "dificultad": "audio/shared/words/84e76af9445bc228.mp3",
+      "diseño": "audio/shared/words/10908212d4d9b6bd.mp3",
+      "dispone": "audio/shared/words/7fb5349d5c6c13cc.mp3",
+      "disponer": "audio/shared/words/de8c7021709a79ea.mp3",
+      "disfrutar": "audio/shared/words/4fe0ce08459cb2b5.mp3",
+      "diversidad": "audio/shared/words/c3576d21f4f95406.mp3",
+      "edificios": "audio/shared/words/73d5dede634effbf.mp3",
+      "elegidos": "audio/shared/words/51c68bc373c2928b.mp3",
+      "ello": "audio/shared/words/fcba366c2ebf76bf.mp3",
+      "error": "audio/shared/words/ca00fccfb408989e.mp3",
+      "entorno": "audio/shared/words/49cbcb592e998694.mp3",
+      "especialmente": "audio/shared/words/6f7d223cec157077.mp3",
+      "establecer": "audio/shared/words/c4fe22f5ad97cfa3.mp3",
+      "evitables": "audio/shared/words/7a2b3c533ee4d982.mp3",
+      "evaluar": "audio/shared/words/ca4661909823d1e2.mp3",
+      "existencia": "audio/shared/words/81e8dc2f68cd3df2.mp3",
+      "frecuente": "audio/shared/words/dde5234c6c1452b7.mp3",
+      "funcionamiento": "audio/shared/words/f25e42a247449174.mp3",
+      "haya": "audio/shared/words/a21cd2a44006bbf1.mp3",
+      "imaginemos": "audio/shared/words/5a87bf0405cec47d.mp3",
+      "igualdad": "audio/shared/words/ec855c358f68ed3c.mp3",
+      "iniciativa": "audio/shared/words/e7dc689830951b76.mp3",
+      "justificar": "audio/shared/words/8084c9441b105446.mp3",
+      "intervención": "audio/shared/words/68f4e4592ee46d94.mp3",
+      "intereses": "audio/shared/words/2a87f5fd02782b6b.mp3",
+      "mejorar": "audio/shared/words/f68e7d8383d084a6.mp3",
+      "mayoritario": "audio/shared/words/5eb3cdfc2261e046.mp3",
+      "medirse": "audio/shared/words/bcbd871046110675.mp3",
+      "molesta": "audio/shared/words/9150cb088f77c20c.mp3",
+      "necesitarían": "audio/shared/words/925b2f511e6e7e9b.mp3",
+      "necesidades": "audio/shared/words/1de90e6c4971ad4e.mp3",
+      "obstante": "audio/shared/words/7ffea101a04d1cd7.mp3",
+      "niños": "audio/shared/words/7af44bdfd5816e48.mp3",
+      "obstáculos": "audio/shared/words/c1742ebf9ac10fa3.mp3",
+      "opinión": "audio/shared/words/9ea4c003f1e8a50a.mp3",
+      "parece": "audio/shared/words/4788c9ca81d9fdd5.mp3",
+      "planos": "audio/shared/words/6223f923a1e9ca40.mp3",
+      "podrían": "audio/shared/words/9800b95bd8c078e3.mp3",
+      "podría": "audio/shared/words/51b29124f6312e59.mp3",
+      "poner": "audio/shared/words/31ffa9e6f7049117.mp3",
+      "posibilidad": "audio/shared/words/992599c02fc29a77.mp3",
+      "prioridades": "audio/shared/words/b5558d01eb9e0828.mp3",
+      "quienes": "audio/shared/words/ac3798d5b6bff5f5.mp3",
+      "práctica": "audio/shared/words/742c77a37f177765.mp3",
+      "puesto": "audio/shared/words/401c787fa7d31213.mp3",
+      "reciban": "audio/shared/words/7d9b7136734187f7.mp3",
+      "reducen": "audio/shared/words/73fa1b4100136f7f.mp3",
+      "recorridos": "audio/shared/words/3a54e331f9ad4579.mp3",
+      "reforma": "audio/shared/words/a70a29d0f2415f4f.mp3",
+      "relevantes": "audio/shared/words/4a8b9f6bf8122e14.mp3",
+      "relieve": "audio/shared/words/be169a7e712b89de.mp3",
+      "renovación": "audio/shared/words/7e33a3b209ae7cb8.mp3",
+      "residentes": "audio/shared/words/7f69b5f2ca88dff4.mp3",
+      "responder": "audio/shared/words/6dcde155f1f900e1.mp3",
+      "ruidosa": "audio/shared/words/490613588048aa15.mp3",
+      "seguro": "audio/shared/words/b7bc7e4756d0e81f.mp3",
+      "satisfacer": "audio/shared/words/e523bb01c04bc704.mp3",
+      "señalar": "audio/shared/words/cb11c08f9dcfb0e0.mp3",
+      "sombra": "audio/shared/words/d7af574cd5554063.mp3",
+      "transformarla": "audio/shared/words/7cc288b997c650d9.mp3",
+      "tratar": "audio/shared/words/4cab4c2ca2e978fd.mp3",
+      "utilizada": "audio/shared/words/40e3a6f8e706e1bc.mp3",
+      "valorar": "audio/shared/words/85e7d7434f8c363d.mp3",
+      "visitantes": "audio/shared/words/9ed1f180ab8e7228.mp3",
+      "vista": "audio/shared/words/527bc96e01d06a60.mp3",
+      "vecinales": "audio/shared/words/494022c6999d9f93.mp3",
+      "votación": "audio/shared/words/d90a98b36537bb4f.mp3",
+      "éxito": "audio/shared/words/de826342fbb2bc5b.mp3",
+      "única": "audio/shared/words/721efe9282415291.mp3",
+      "únicamente": "audio/shared/words/4c0f4635ce01ff75.mp3"
     },
     "sentences": {
       "Después voy a una cafetería cerca de la universidad.": "audio/shared/sentences/159a2c64ac779bab.mp3",
@@ -26419,1123 +28299,6 @@
   },
   "audio_recovery_v29": true,
   "teaching_pending": [
-    {
-      "level": "B2",
-      "genre": "analysis",
-      "title": "课程 B2-01：公共空间应该怎样服务不同人群",
-      "esTitle": "Una plaza no se diseña para un solo usuario",
-      "pairs": [
-        [
-          "Imaginemos que un barrio dispone de una plaza poco utilizada y que el ayuntamiento propone transformarla en una zona con árboles, bancos y espacio para actividades vecinales.",
-          "设想某街区有一个利用率不高的广场，市政府提议将它改造成有树木、长椅和社区活动空间的区域。"
-        ],
-        [
-          "A primera vista, la iniciativa parece beneficiosa, siempre que la renovación consiga responder a necesidades que no se reducen a mejorar la apariencia del lugar.",
-          "乍看之下，这项举措似乎有益，前提是改造能够满足不只限于改善外观的需求。"
-        ],
-        [
-          "Para quienes trabajan cerca, podría ser importante disponer de un sitio donde comer o descansar brevemente, mientras que los niños necesitarían un entorno seguro en el que jugar.",
-          "对在附近工作的人来说，有地方吃饭或短暂休息可能很重要，而儿童需要一个能安全玩耍的环境。"
-        ],
-        [
-          "Las personas mayores, por su parte, podrían valorar más la existencia de asientos cómodos, recorridos sin obstáculos y zonas de sombra durante las horas de calor.",
-          "老年人则可能更看重舒适的座椅、没有障碍的通道，以及炎热时段的阴凉区域。"
-        ],
-        [
-          "Cabe señalar, no obstante, que esos intereses no siempre son compatibles: una actividad ruidosa puede resultar atractiva para algunos vecinos y molesta para otros.",
-          "不过，值得指出的是，这些利益并不总是相容：热闹的活动对一些居民有吸引力，却可能打扰另一些人。"
-        ],
-        [
-          "La dificultad no consiste únicamente en encontrar un diseño atractivo, sino en establecer prioridades cuando no es posible satisfacer todas las demandas al mismo tiempo.",
-          "困难不仅在于找到有吸引力的设计，还在于无法同时满足所有需求时确定优先级。"
-        ],
-        [
-          "Una consulta a los residentes podría poner de relieve problemas que no aparecen en los planos, como la dificultad para acceder a determinados edificios o cruzar una calle.",
-          "征询居民意见可能揭示图纸中不显示的问题，例如进入某些建筑或穿过街道的困难。"
-        ],
-        [
-          "Sería un error, sin embargo, tratar esa consulta como una votación en la que la opinión más frecuente se convierte automáticamente en la única decisión aceptable.",
-          "然而，把咨询当作一次投票，让最常见的意见自动成为唯一可接受的决定，是错误的。"
-        ],
-        [
-          "Las necesidades de un grupo pequeño pueden ser relevantes aunque no reciban un apoyo mayoritario, especialmente cuando afectan a la posibilidad de utilizar el espacio en condiciones de igualdad.",
-          "即使未获得多数人支持，小群体的需求也可能很重要，尤其当这些需求影响他们能否平等使用空间时。"
-        ],
-        [
-          "Por ello convendría evaluar las alternativas, justificar los criterios elegidos y revisar el funcionamiento de la plaza una vez que se haya puesto en práctica la reforma.",
-          "因此，最好评估备选方案、说明所选标准的理由，并在改造实施后检查广场的实际运行情况。"
-        ],
-        [
-          "El éxito de la intervención no debería medirse solo por el número de visitantes, sino también por la diversidad de personas que pueden disfrutar del lugar sin dificultades evitables.",
-          "干预的成功不应仅以访客数量衡量，还应看有哪些不同人群能够在不遇到可避免困难的情况下享用这一场所。"
-        ]
-      ],
-      "grammar": "目标：从不同主体的利益建立论证。① siempre que + 虚拟式（consiga）表示前提；aunque + 虚拟式（reciban）承认不确定或不影响论点的让步。② no consiste únicamente en…, sino en… 重新界定问题；no obstante / sin embargo 引出反面论据。语块：poner de relieve 凸显；en condiciones de igualdad 在平等条件下；establecer prioridades 确定优先级；poner en práctica 实施。迁移：Propón una reforma de un espacio de tu barrio, explica a quién beneficia y qué objeción habría que tener en cuenta. 这是虚构案例，不是具体城市项目报道。",
-      "questions": [
-        {
-          "q": "¿En qué condición se presenta inicialmente como positiva la reforma?",
-          "options": [
-            "Que atraiga a todos los turistas posibles.",
-            "Que elimine cualquier actividad ruidosa.",
-            "Que responda a necesidades más allá de la apariencia."
-          ],
-          "answer": 2,
-          "evidence": "siempre que la renovación consiga responder a necesidades que no se reducen a mejorar la apariencia del lugar"
-        },
-        {
-          "q": "¿Por qué no basta con escoger la opinión mayoritaria?",
-          "options": [
-            "Porque las necesidades de grupos pequeños pueden afectar a su acceso en igualdad.",
-            "Porque toda consulta debe decidirse por sorteo.",
-            "Porque la mayoría no tiene derecho a opinar."
-          ],
-          "answer": 0,
-          "evidence": "Las necesidades de un grupo pequeño pueden ser relevantes aunque no reciban un apoyo mayoritario"
-        },
-        {
-          "q": "¿Qué criterio complementa el número de visitantes?",
-          "options": [
-            "La cantidad de árboles dibujados en el plano.",
-            "La diversidad de usuarios que pueden disfrutar del espacio sin obstáculos evitables.",
-            "El precio de los edificios cercanos."
-          ],
-          "answer": 1,
-          "evidence": "la diversidad de personas que pueden disfrutar del lugar sin dificultades evitables"
-        }
-      ],
-      "course": {
-        "level": "B2",
-        "sequence": 0,
-        "unit": 1,
-        "cycle": 1,
-        "phase": "introduce",
-        "unit_title": "Argument and evidence",
-        "grammar": "concession, condition, subjunctive and hedging",
-        "theme": "public space and accessibility",
-        "expressions": "siempre que; cabe señalar; no obstante; poner de relieve",
-        "review_expressions": "",
-        "objective": "Introduce target expressions naturally"
-      },
-      "lexicon": {
-        "y": {
-          "meaning": "和",
-          "en": "and",
-          "es": "Une palabras o ideas.",
-          "lemma": "y",
-          "pos": "conjunción"
-        },
-        "o": {
-          "lemma": "o",
-          "pos": "conjunción disyuntiva",
-          "meaning": "或者",
-          "en": "or",
-          "es": "Presenta alternativas."
-        },
-        "sin": {
-          "lemma": "sin",
-          "pos": "preposición",
-          "meaning": "没有；不……",
-          "en": "without",
-          "es": "Indica ausencia de algo o de una acción."
-        },
-        "de": {
-          "lemma": "de",
-          "pos": "preposición",
-          "meaning": "的；从；用于固定搭配",
-          "en": "of; from; in fixed expressions",
-          "es": "Relaciona elementos, indica origen, pertenencia u otras relaciones."
-        },
-        "a": {
-          "lemma": "a",
-          "pos": "preposición",
-          "meaning": "向；到；在（时间）；引出补语",
-          "en": "to; at; marks certain complements",
-          "es": "Indica destino, hora o introduce determinados complementos."
-        },
-        "en": {
-          "lemma": "en",
-          "pos": "preposición",
-          "meaning": "在；用；处于",
-          "en": "in; on; at; by",
-          "es": "Indica lugar, situación, medio u otras relaciones."
-        },
-        "no": {
-          "lemma": "no",
-          "pos": "adverbio de negación",
-          "meaning": "不；没有；不是",
-          "en": "no; not",
-          "es": "Niega una afirmación, acción o idea."
-        },
-        "el": {
-          "lemma": "el",
-          "pos": "artículo determinado masculino singular",
-          "meaning": "阳性单数定冠词",
-          "en": "the",
-          "es": "Determina un nombre masculino singular."
-        },
-        "la": {
-          "lemma": "el / la",
-          "pos": "artículo determinado o pronombre átono femenino",
-          "meaning": "阴性定冠词；她/它（直接宾语代词）",
-          "en": "the; her; it",
-          "es": "Determina un nombre femenino o sustituye un complemento directo femenino."
-        },
-        "las": {
-          "lemma": "el / la",
-          "pos": "artículo determinado o pronombre átono femenino plural",
-          "meaning": "阴性复数定冠词；她们/它们（直接宾语）",
-          "en": "the; them",
-          "es": "Determina nombres femeninos plurales o sustituye un complemento directo femenino plural."
-        },
-        "los": {
-          "lemma": "el",
-          "pos": "artículo determinado o pronombre átono masculino plural",
-          "meaning": "阳性复数定冠词；他们/它们（直接宾语）",
-          "en": "the; them",
-          "es": "Determina nombres masculinos plurales o sustituye un complemento directo masculino plural."
-        },
-        "un": {
-          "lemma": "uno",
-          "pos": "artículo indeterminado masculino singular",
-          "meaning": "一个；某个",
-          "en": "a; one",
-          "es": "Introduce un nombre masculino singular no identificado o indica una unidad."
-        },
-        "una": {
-          "lemma": "uno",
-          "pos": "artículo indeterminado femenino singular",
-          "meaning": "一个；某个（阴性）",
-          "en": "a; one",
-          "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
-        },
-        "acceder": {
-          "word": "acceder",
-          "meaning": "进入，接近",
-          "en": "to access",
-          "es": "entrar o tener acceso a un lugar",
-          "lemma": "acceder",
-          "pos": "verb (infinitive)"
-        },
-        "aceptable": {
-          "word": "aceptable",
-          "meaning": "可接受的",
-          "en": "acceptable",
-          "es": "que se puede aceptar",
-          "lemma": "aceptable",
-          "pos": "adjective (common gender, singular)"
-        },
-        "actividad": {
-          "word": "actividad",
-          "meaning": "活动",
-          "en": "activity",
-          "es": "facultad de obrar o conjunto de operaciones",
-          "lemma": "actividad",
-          "pos": "noun (feminine, singular)"
-        },
-        "actividades": {
-          "word": "actividades",
-          "meaning": "活动（复数）",
-          "en": "activities",
-          "es": "conjunto de operaciones o tareas",
-          "lemma": "actividad",
-          "pos": "noun (feminine, plural)"
-        },
-        "afectan": {
-          "word": "afectan",
-          "meaning": "影响",
-          "en": "they affect",
-          "es": "producir un efecto sobre alguien o algo",
-          "lemma": "afectar",
-          "pos": "verb (present indicative, 3rd person plural)"
-        },
-        "al": {
-          "word": "al",
-          "meaning": "向，到（a + el）",
-          "en": "to the",
-          "es": "contracción de la preposición a y el artículo el",
-          "lemma": "a",
-          "pos": "contraction (preposition + article, masculine, singular)"
-        },
-        "algunos": {
-          "word": "algunos",
-          "meaning": "一些",
-          "en": "some",
-          "es": "cierto número de personas o cosas",
-          "lemma": "alguno",
-          "pos": "pronoun / adjective (masculine, plural)"
-        },
-        "alternativas": {
-          "word": "alternativas",
-          "meaning": "备选方案",
-          "en": "alternatives",
-          "es": "opciones entre las que se puede elegir",
-          "lemma": "alternativa",
-          "pos": "noun (feminine, plural)"
-        },
-        "aparecen": {
-          "word": "aparecen",
-          "meaning": "出现",
-          "en": "they appear",
-          "es": "manifestarse o dejarse ver",
-          "lemma": "aparecer",
-          "pos": "verb (present indicative, 3rd person plural)"
-        },
-        "apariencia": {
-          "word": "apariencia",
-          "meaning": "外观",
-          "en": "appearance",
-          "es": "aspecto exterior de alguien o algo",
-          "lemma": "apariencia",
-          "pos": "noun (feminine, singular)"
-        },
-        "apoyo": {
-          "word": "apoyo",
-          "meaning": "支持",
-          "en": "support",
-          "es": "favor o protección que se da a alguien",
-          "lemma": "apoyo",
-          "pos": "noun (masculine, singular)"
-        },
-        "asientos": {
-          "word": "asientos",
-          "meaning": "座椅",
-          "en": "seats",
-          "es": "mueble o cosa en que se puede sentar uno",
-          "lemma": "asiento",
-          "pos": "noun (masculine, plural)"
-        },
-        "atractiva": {
-          "word": "atractiva",
-          "meaning": "有吸引力的（阴性）",
-          "en": "attractive",
-          "es": "que tiene atraccion o encanto",
-          "lemma": "atractivo",
-          "pos": "adjective (feminine, singular)"
-        },
-        "atractivo": {
-          "word": "atractivo",
-          "meaning": "有吸引力的（阳性）",
-          "en": "attractive",
-          "es": "que tiene atraccion o encanto",
-          "lemma": "atractivo",
-          "pos": "adjective (masculine, singular)"
-        },
-        "aunque": {
-          "word": "aunque",
-          "meaning": "虽然",
-          "en": "although",
-          "es": "conjunción que denota oposición o dificultad",
-          "lemma": "aunque",
-          "pos": "conjunction"
-        },
-        "automáticamente": {
-          "word": "automáticamente",
-          "meaning": "自动地",
-          "en": "automatically",
-          "es": "de un modo automático",
-          "lemma": "automáticamente",
-          "pos": "adverb"
-        },
-        "ayuntamiento": {
-          "word": "ayuntamiento",
-          "meaning": "市政府",
-          "en": "city council",
-          "es": "corporación municipal encargada de administrar un municipio",
-          "lemma": "ayuntamiento",
-          "pos": "noun (masculine, singular)"
-        },
-        "bancos": {
-          "word": "bancos",
-          "meaning": "长椅",
-          "en": "benches",
-          "es": "asiento largo en que pueden caber varias personas",
-          "lemma": "banco",
-          "pos": "noun (masculine, plural)"
-        },
-        "barrio": {
-          "word": "barrio",
-          "meaning": "街区",
-          "en": "neighborhood",
-          "es": "cada una de las partes en que se dividen los pueblos o ciudades",
-          "lemma": "barrio",
-          "pos": "noun (masculine, singular)"
-        },
-        "beneficiosa": {
-          "word": "beneficiosa",
-          "meaning": "有益的",
-          "en": "beneficial",
-          "es": "que produce beneficio o utilidad",
-          "lemma": "beneficioso",
-          "pos": "adjective (feminine, singular)"
-        },
-        "brevemente": {
-          "word": "brevemente",
-          "meaning": "简短地，短暂地",
-          "en": "briefly",
-          "es": "de manera breve o por poco tiempo",
-          "lemma": "brevemente",
-          "pos": "adverb"
-        },
-        "cabe": {
-          "word": "cabe",
-          "meaning": "值得（用作无人称）",
-          "en": "it is possible / it is fitting",
-          "es": "es admisible o posible",
-          "lemma": "caber",
-          "pos": "verb (present indicative, 3rd person singular)"
-        },
-        "calle": {
-          "word": "calle",
-          "meaning": "街道",
-          "en": "street",
-          "es": "vía pública urbana",
-          "lemma": "calle",
-          "pos": "noun (feminine, singular)"
-        },
-        "calor": {
-          "word": "calor",
-          "meaning": "炎热，热",
-          "en": "heat",
-          "es": "temperatura alta",
-          "lemma": "calor",
-          "pos": "noun (masculine, singular)"
-        },
-        "cerca": {
-          "word": "cerca",
-          "meaning": "附近",
-          "en": "nearby",
-          "es": "a poca distancia",
-          "lemma": "cerca",
-          "pos": "adverb"
-        },
-        "comer": {
-          "word": "comer",
-          "meaning": "吃饭",
-          "en": "to eat",
-          "es": "tomar alimento",
-          "lemma": "comer",
-          "pos": "verb (infinitive)"
-        },
-        "como": {
-          "word": "como",
-          "meaning": "例如，作为",
-          "en": "such as / like",
-          "es": "partícula para introducir ejemplos o comparaciones",
-          "lemma": "como",
-          "pos": "adverb / conjunction"
-        },
-        "compatibles": {
-          "word": "compatibles",
-          "meaning": "相容的",
-          "en": "compatible",
-          "es": "que puede existir o concordar con otra cosa",
-          "lemma": "compatible",
-          "pos": "adjective (common gender, plural)"
-        },
-        "con": {
-          "word": "con",
-          "meaning": "带有，和",
-          "en": "with",
-          "es": "preposición que denota compañía o medio",
-          "lemma": "con",
-          "pos": "preposition"
-        },
-        "condiciones": {
-          "word": "condiciones",
-          "meaning": "条件",
-          "en": "conditions",
-          "es": "circunstancias que afectan a algo",
-          "lemma": "condición",
-          "pos": "noun (feminine, plural)"
-        },
-        "consiga": {
-          "word": "consiga",
-          "meaning": "实现，获得（虚拟式）",
-          "en": "achieves",
-          "es": "conseguir o alcanzar un objetivo",
-          "lemma": "conseguir",
-          "pos": "verb (present subjunctive, 1st/3rd person singular)"
-        },
-        "consiste": {
-          "word": "consiste",
-          "meaning": "在于",
-          "en": "consists",
-          "es": "radicar o basarse en algo",
-          "lemma": "consistir",
-          "pos": "verb (present indicative, 3rd person singular)"
-        },
-        "consulta": {
-          "word": "consulta",
-          "meaning": "征询，咨询",
-          "en": "consultation",
-          "es": "acción de pedir opinión o consejo",
-          "lemma": "consulta",
-          "pos": "noun (feminine, singular)"
-        },
-        "convendría": {
-          "word": "convendría",
-          "meaning": "最好，应当（条件式）",
-          "en": "it would be advisable",
-          "es": "sería útil o conveniente",
-          "lemma": "convenir",
-          "pos": "verb (conditional, 3rd person singular)"
-        },
-        "convierte": {
-          "word": "convierte",
-          "meaning": "变成，转化为",
-          "en": "turns into / becomes",
-          "es": "transformar o mudar una cosa en otra",
-          "lemma": "convertir",
-          "pos": "verb (present indicative, 3rd person singular)"
-        },
-        "criterios": {
-          "word": "criterios",
-          "meaning": "标准",
-          "en": "criteria",
-          "es": "reglas o normas para conocer la verdad o tomar decisiones",
-          "lemma": "criterio",
-          "pos": "noun (masculine, plural)"
-        },
-        "cruzar": {
-          "word": "cruzar",
-          "meaning": "穿过",
-          "en": "to cross",
-          "es": "atravesar un camino o espacio",
-          "lemma": "cruzar",
-          "pos": "verb (infinitive)"
-        },
-        "cuando": {
-          "word": "cuando",
-          "meaning": "当……时",
-          "en": "when",
-          "es": "en el tiempo en que",
-          "lemma": "cuando",
-          "pos": "adverb / conjunction"
-        },
-        "cómodos": {
-          "word": "cómodos",
-          "meaning": "舒适的",
-          "en": "comfortable",
-          "es": "que proporciona comodidad",
-          "lemma": "cómodo",
-          "pos": "adjective (masculine, plural)"
-        },
-        "debería": {
-          "word": "debería",
-          "meaning": "应当",
-          "en": "should",
-          "es": "indica obligación o conveniencia",
-          "lemma": "deber",
-          "pos": "verb (conditional, 3rd person singular)"
-        },
-        "decisión": {
-          "word": "decisión",
-          "meaning": "决定",
-          "en": "decision",
-          "es": "determinación que se toma ante una duda",
-          "lemma": "decisión",
-          "pos": "noun (feminine, singular)"
-        },
-        "del": {
-          "word": "del",
-          "meaning": "……的（de + el）",
-          "en": "of the",
-          "es": "contracción de la preposición de y el artículo el",
-          "lemma": "de",
-          "pos": "contraction (preposition + article, masculine, singular)"
-        },
-        "demandas": {
-          "word": "demandas",
-          "meaning": "需求，请求",
-          "en": "demands",
-          "es": "peticiones o solicitudes",
-          "lemma": "demanda",
-          "pos": "noun (feminine, plural)"
-        },
-        "descansar": {
-          "word": "descansar",
-          "meaning": "休息",
-          "en": "to rest",
-          "es": "reposar para recuperar fuerzas",
-          "lemma": "descansar",
-          "pos": "verb (infinitive)"
-        },
-        "determinados": {
-          "word": "determinados",
-          "meaning": "特定的",
-          "en": "certain / specific",
-          "es": "específicos o concretos",
-          "lemma": "determinado",
-          "pos": "adjective (masculine, plural)"
-        },
-        "dificultad": {
-          "word": "dificultad",
-          "meaning": "困难",
-          "en": "difficulty",
-          "es": "cualidad de difícil o inconveniente",
-          "lemma": "dificultad",
-          "pos": "noun (feminine, singular)"
-        },
-        "dificultades": {
-          "word": "dificultades",
-          "meaning": "困难（复数）",
-          "en": "difficulties",
-          "es": "obstáculos o inconvenientes",
-          "lemma": "dificultad",
-          "pos": "noun (feminine, plural)"
-        },
-        "diseño": {
-          "word": "diseño",
-          "meaning": "设计",
-          "en": "design",
-          "es": "traza o delineación de un edificio o figura",
-          "lemma": "diseño",
-          "pos": "noun (masculine, singular)"
-        },
-        "disfrutar": {
-          "word": "disfrutar",
-          "meaning": "享受",
-          "en": "to enjoy",
-          "es": "experimentar placer o agrado con alguien o algo",
-          "lemma": "disfrutar",
-          "pos": "verbo infinitivo"
-        },
-        "dispone": {
-          "word": "dispone",
-          "meaning": "拥有，配置",
-          "en": "has at one's disposal, possesses",
-          "es": "tener o contar con algo",
-          "lemma": "disponer",
-          "pos": "verbo 3ª persona singular presente indicativo"
-        },
-        "disponer": {
-          "word": "disponer",
-          "meaning": "拥有，配置",
-          "en": "to have available, to arrange",
-          "es": "tener algo a disposición o preparado",
-          "lemma": "disponer",
-          "pos": "verbo infinitivo"
-        },
-        "diversidad": {
-          "word": "diversidad",
-          "meaning": "多样性",
-          "en": "diversity",
-          "es": "variedad y diferencia entre cosas o personas",
-          "lemma": "diversidad",
-          "pos": "sustantivo femenino singular"
-        },
-        "donde": {
-          "word": "donde",
-          "meaning": "在哪里，……的地方",
-          "en": "where",
-          "es": "en el cual, en el que, en el lugar",
-          "lemma": "donde",
-          "pos": "adverbio relativo"
-        },
-        "durante": {
-          "word": "durante",
-          "meaning": "在……期间",
-          "en": "during",
-          "es": "en el transcurso de un tiempo",
-          "lemma": "durante",
-          "pos": "preposición"
-        },
-        "edificios": {
-          "word": "edificios",
-          "meaning": "建筑物",
-          "en": "buildings",
-          "es": "construcciones fijas para habitarlas o usarlas",
-          "lemma": "edificio",
-          "pos": "sustantivo masculino plural"
-        },
-        "elegidos": {
-          "word": "elegidos",
-          "meaning": "被挑选的",
-          "en": "chosen, selected",
-          "es": "seleccionados entre varios",
-          "lemma": "elegido",
-          "pos": "adjetivo / participio masculino plural"
-        },
-        "ello": {
-          "word": "ello",
-          "meaning": "这，此事",
-          "en": "it, this",
-          "es": "pronombre neutro que se refiere a un hecho o concepto previo",
-          "lemma": "ello",
-          "pos": "pronombre personal neutro singular"
-        },
-        "embargo": {
-          "word": "embargo",
-          "meaning": "然而（常见于 sin embargo）",
-          "en": "however",
-          "es": "impedimento o dificultad (usado en locución concesiva)",
-          "lemma": "embargo",
-          "pos": "sustantivo masculino singular"
-        },
-        "encontrar": {
-          "word": "encontrar",
-          "meaning": "找到，发现",
-          "en": "to find",
-          "es": "dar con alguien o algo que se busca",
-          "lemma": "encontrar",
-          "pos": "verbo infinitivo"
-        },
-        "entorno": {
-          "word": "entorno",
-          "meaning": "环境",
-          "en": "environment, surroundings",
-          "es": "ámbito, ambiente o lo que rodea a alguien o algo",
-          "lemma": "entorno",
-          "pos": "sustantivo masculino singular"
-        },
-        "error": {
-          "word": "error",
-          "meaning": "错误",
-          "en": "error, mistake",
-          "es": "cosa hecha incorrectamente o equivocación",
-          "lemma": "error",
-          "pos": "sustantivo masculino singular"
-        },
-        "es": {
-          "word": "es",
-          "meaning": "是",
-          "en": "is",
-          "es": "tercera persona del singular del presente de indicativo del verbo ser",
-          "lemma": "ser",
-          "pos": "verbo 3ª persona singular presente indicativo"
-        },
-        "esa": {
-          "word": "esa",
-          "meaning": "那个",
-          "en": "that",
-          "es": "demostrativo femenino singular que señala algo cercano al oyente",
-          "lemma": "ese",
-          "pos": "adjetivo demostrativo femenino singular"
-        },
-        "esos": {
-          "word": "esos",
-          "meaning": "那些",
-          "en": "those",
-          "es": "demostrativos masculinos plurales que señalan algo cercano al oyente",
-          "lemma": "ese",
-          "pos": "adjetivo demostrativo masculino plural"
-        },
-        "espacio": {
-          "word": "espacio",
-          "meaning": "空间",
-          "en": "space",
-          "es": "superficie o lugar disponible para algo",
-          "lemma": "espacio",
-          "pos": "sustantivo masculino singular"
-        },
-        "especialmente": {
-          "word": "especialmente",
-          "meaning": "尤其，特别",
-          "en": "especially",
-          "es": "de forma especial, particularmente",
-          "lemma": "especialmente",
-          "pos": "adverbio"
-        },
-        "establecer": {
-          "word": "establecer",
-          "meaning": "设立，确立",
-          "en": "to establish",
-          "es": "fundar, instituir o fijar algo",
-          "lemma": "establecer",
-          "pos": "verbo infinitivo"
-        },
-        "evaluar": {
-          "word": "evaluar",
-          "meaning": "评估",
-          "en": "to evaluate",
-          "es": "estimar, apreciar o calcular el valor de algo",
-          "lemma": "evaluar",
-          "pos": "verbo infinitivo"
-        },
-        "evitables": {
-          "word": "evitables",
-          "meaning": "可避免的",
-          "en": "avoidable",
-          "es": "que se puede evitar o eludir",
-          "lemma": "evitable",
-          "pos": "adjetivo plural"
-        },
-        "existencia": {
-          "word": "existencia",
-          "meaning": "存在",
-          "en": "existence",
-          "es": "acto de existir o ser real",
-          "lemma": "existencia",
-          "pos": "sustantivo femenino singular"
-        },
-        "frecuente": {
-          "word": "frecuente",
-          "meaning": "频繁的，常见的",
-          "en": "frequent",
-          "es": "que se hace o sucede con asiduidad",
-          "lemma": "frecuente",
-          "pos": "adjetivo singular"
-        },
-        "funcionamiento": {
-          "word": "funcionamiento",
-          "meaning": "运转，运行",
-          "en": "functioning, operation",
-          "es": "manera en que actúa o funciona algo",
-          "lemma": "funcionamiento",
-          "pos": "sustantivo masculino singular"
-        },
-        "grupo": {
-          "word": "grupo",
-          "meaning": "群体，小组",
-          "en": "group",
-          "es": "conjunto de personas o cosas",
-          "lemma": "grupo",
-          "pos": "sustantivo masculino singular"
-        },
-        "haya": {
-          "word": "haya",
-          "meaning": "已经（用于虚拟式完成时）",
-          "en": "has (subjunctive auxiliary)",
-          "es": "auxiliar en pretérito perfecto simple de subjuntivo del verbo haber",
-          "lemma": "haber",
-          "pos": "verbo 3ª persona singular presente subjuntivo"
-        },
-        "horas": {
-          "word": "horas",
-          "meaning": "小时，时间段",
-          "en": "hours",
-          "es": "periodos de sesenta minutos",
-          "lemma": "hora",
-          "pos": "sustantivo femenino plural"
-        },
-        "igualdad": {
-          "word": "igualdad",
-          "meaning": "平等",
-          "en": "equality",
-          "es": "condición de tener las mismas características o derechos",
-          "lemma": "igualdad",
-          "pos": "sustantivo femenino singular"
-        },
-        "imaginemos": {
-          "word": "imaginemos",
-          "meaning": "让我们设想",
-          "en": "let us imagine",
-          "es": "primera persona del plural del presente de subjuntivo o imperativo de imaginar",
-          "lemma": "imaginar",
-          "pos": "verbo 1ª persona plural presente subjuntivo"
-        },
-        "importante": {
-          "word": "importante",
-          "meaning": "重要的",
-          "en": "important",
-          "es": "que tiene importancia o relevancia",
-          "lemma": "importante",
-          "pos": "adjetivo singular"
-        },
-        "iniciativa": {
-          "word": "iniciativa",
-          "meaning": "倡议，主动性",
-          "en": "initiative",
-          "es": "propuesta o primera acción para iniciar algo",
-          "lemma": "iniciativa",
-          "pos": "sustantivo femenino singular"
-        },
-        "intereses": {
-          "word": "intereses",
-          "meaning": "利益，兴趣",
-          "en": "interests",
-          "es": "inclinaciones del ánimo hacia algo o beneficios",
-          "lemma": "interés",
-          "pos": "sustantivo masculino plural"
-        },
-        "intervención": {
-          "word": "intervención",
-          "meaning": "干预，介入",
-          "en": "intervention",
-          "es": "acción y efecto de intervenir",
-          "lemma": "intervención",
-          "pos": "sustantivo femenino singular"
-        },
-        "jugar": {
-          "word": "jugar",
-          "meaning": "玩耍",
-          "en": "to play",
-          "es": "entretenerse, travesear o practicar un juego",
-          "lemma": "jugar",
-          "pos": "verbo infinitivo"
-        },
-        "justificar": {
-          "word": "justificar",
-          "meaning": "证明……正当，说明理由",
-          "en": "to justify",
-          "es": "demostrar una cosa con razones o documentos",
-          "lemma": "justificar",
-          "pos": "verbo infinitivo"
-        },
-        "lugar": {
-          "word": "lugar",
-          "meaning": "地方",
-          "en": "place",
-          "es": "sitio o espacio ocupado por algo",
-          "lemma": "lugar",
-          "pos": "sustantivo masculino singular"
-        },
-        "mayores": {
-          "word": "mayores",
-          "meaning": "老年人，更大的",
-          "en": "elderly, older",
-          "es": "personas de edad avanzada o de mayor tamaño",
-          "lemma": "mayor",
-          "pos": "adjetivo / sustantivo plural"
-        },
-        "mayoritario": {
-          "word": "mayoritario",
-          "meaning": "多数的，占多数的",
-          "en": "majority",
-          "es": "relativo a la mayoría o que la constituye",
-          "lemma": "mayoritario",
-          "pos": "adjetivo masculino singular"
-        },
-        "medirse": {
-          "word": "medirse",
-          "meaning": "被衡量，被测量",
-          "en": "to be measured",
-          "es": "ser evaluado o comparado con una medida",
-          "lemma": "medir",
-          "pos": "verbo infinitivo pronominal"
-        },
-        "mejorar": {
-          "word": "mejorar",
-          "meaning": "改善，提高",
-          "en": "to improve",
-          "es": "hacer que algo sea mejor",
-          "lemma": "mejorar",
-          "pos": "verbo infinitivo"
-        },
-        "mientras": {
-          "word": "mientras",
-          "meaning": "同时，在……期间",
-          "en": "while",
-          "es": "durante el tiempo en que",
-          "lemma": "mientras",
-          "pos": "conjunción / adverbio"
-        },
-        "mismo": {
-          "word": "mismo",
-          "meaning": "相同的，同一的",
-          "en": "same",
-          "es": "exactamente igual o idéntico",
-          "lemma": "mismo",
-          "pos": "adjetivo singular masculino"
-        },
-        "molesta": {
-          "word": "molesta",
-          "meaning": "烦人的，打扰的",
-          "en": "annoying, bothersome",
-          "es": "que causa molestia o incomodidad",
-          "lemma": "molesto",
-          "pos": "adjetivo femenino singular"
-        },
-        "más": {
-          "word": "más",
-          "meaning": "更，更加",
-          "en": "more",
-          "es": "adverbio de cantidad que indica superioridad",
-          "lemma": "más",
-          "pos": "adverbio"
-        },
-        "necesidades": {
-          "word": "necesidades",
-          "meaning": "需求",
-          "en": "needs",
-          "es": "carencias de aquello que es necesario",
-          "lemma": "necesidad",
-          "pos": "sustantivo femenino plural"
-        },
-        "necesitarían": {
-          "word": "necesitarían",
-          "meaning": "将需要",
-          "en": "would need",
-          "es": "tercera persona del plural del condicional de necesitar",
-          "lemma": "necesitar",
-          "pos": "verbo 3ª persona plural condicional"
-        },
-        "niños": {
-          "word": "niños",
-          "meaning": "儿童，小孩",
-          "en": "children",
-          "es": "personas que están en la infancia",
-          "lemma": "niño",
-          "pos": "sustantivo masculino plural"
-        },
-        "número": {
-          "word": "número",
-          "meaning": "数量，数字",
-          "en": "number",
-          "es": "cantidad de personas o cosas",
-          "lemma": "número",
-          "pos": "sustantivo masculino singular"
-        }
-      },
-      "dict": {
-        "y": "和",
-        "o": "或者",
-        "sin": "没有；不……",
-        "de": "的；从；用于固定搭配",
-        "a": "向；到；在（时间）；引出补语",
-        "en": "在；用；处于",
-        "no": "不；没有；不是",
-        "el": "阳性单数定冠词",
-        "la": "阴性定冠词；她/它（直接宾语代词）",
-        "las": "阴性复数定冠词；她们/它们（直接宾语）",
-        "los": "阳性复数定冠词；他们/它们（直接宾语）",
-        "un": "一个；某个",
-        "una": "一个；某个（阴性）",
-        "acceder": "进入，接近",
-        "aceptable": "可接受的",
-        "actividad": "活动",
-        "actividades": "活动（复数）",
-        "afectan": "影响",
-        "al": "向，到（a + el）",
-        "algunos": "一些",
-        "alternativas": "备选方案",
-        "aparecen": "出现",
-        "apariencia": "外观",
-        "apoyo": "支持",
-        "asientos": "座椅",
-        "atractiva": "有吸引力的（阴性）",
-        "atractivo": "有吸引力的（阳性）",
-        "aunque": "虽然",
-        "automáticamente": "自动地",
-        "ayuntamiento": "市政府",
-        "bancos": "长椅",
-        "barrio": "街区",
-        "beneficiosa": "有益的",
-        "brevemente": "简短地，短暂地",
-        "cabe": "值得（用作无人称）",
-        "calle": "街道",
-        "calor": "炎热，热",
-        "cerca": "附近",
-        "comer": "吃饭",
-        "como": "例如，作为",
-        "compatibles": "相容的",
-        "con": "带有，和",
-        "condiciones": "条件",
-        "consiga": "实现，获得（虚拟式）",
-        "consiste": "在于",
-        "consulta": "征询，咨询",
-        "convendría": "最好，应当（条件式）",
-        "convierte": "变成，转化为",
-        "criterios": "标准",
-        "cruzar": "穿过",
-        "cuando": "当……时",
-        "cómodos": "舒适的",
-        "debería": "应当",
-        "decisión": "决定",
-        "del": "……的（de + el）",
-        "demandas": "需求，请求",
-        "descansar": "休息",
-        "determinados": "特定的",
-        "dificultad": "困难",
-        "dificultades": "困难（复数）",
-        "diseño": "设计",
-        "disfrutar": "享受",
-        "dispone": "拥有，配置",
-        "disponer": "拥有，配置",
-        "diversidad": "多样性",
-        "donde": "在哪里，……的地方",
-        "durante": "在……期间",
-        "edificios": "建筑物",
-        "elegidos": "被挑选的",
-        "ello": "这，此事",
-        "embargo": "然而（常见于 sin embargo）",
-        "encontrar": "找到，发现",
-        "entorno": "环境",
-        "error": "错误",
-        "es": "是",
-        "esa": "那个",
-        "esos": "那些",
-        "espacio": "空间",
-        "especialmente": "尤其，特别",
-        "establecer": "设立，确立",
-        "evaluar": "评估",
-        "evitables": "可避免的",
-        "existencia": "存在",
-        "frecuente": "频繁的，常见的",
-        "funcionamiento": "运转，运行",
-        "grupo": "群体，小组",
-        "haya": "已经（用于虚拟式完成时）",
-        "horas": "小时，时间段",
-        "igualdad": "平等",
-        "imaginemos": "让我们设想",
-        "importante": "重要的",
-        "iniciativa": "倡议，主动性",
-        "intereses": "利益，兴趣",
-        "intervención": "干预，介入",
-        "jugar": "玩耍",
-        "justificar": "证明……正当，说明理由",
-        "lugar": "地方",
-        "mayores": "老年人，更大的",
-        "mayoritario": "多数的，占多数的",
-        "medirse": "被衡量，被测量",
-        "mejorar": "改善，提高",
-        "mientras": "同时，在……期间",
-        "mismo": "相同的，同一的",
-        "molesta": "烦人的，打扰的",
-        "más": "更，更加",
-        "necesidades": "需求",
-        "necesitarían": "将需要",
-        "niños": "儿童，小孩",
-        "número": "数量，数字"
-      },
-      "library": "core",
-      "core_key": "B2:0",
-      "_rich_v32": true,
-      "id": "core-b2-01",
-      "source": {
-        "name": "原创固定课程 · CEFR/PCIC分级参考（非新闻）",
-        "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm",
-        "date": "2026-11-26"
-      },
-      "cover": "covers/culture.svg",
-      "quality": {
-        "rubric": "CEFR/PCIC-inspired; ChatGPT-authored and self-edited; not independently certified",
-        "estimated_level": "B2",
-        "authored": true
-      },
-      "_reviewed": true,
-      "_source": {
-        "kind": "original",
-        "name": "原创教学",
-        "title": "Una plaza no se diseña para un solo usuario",
-        "course": {
-          "level": "B2",
-          "sequence": 0,
-          "unit": 1,
-          "cycle": 1,
-          "phase": "introduce",
-          "unit_title": "Argument and evidence",
-          "grammar": "concession, condition, subjunctive and hedging",
-          "theme": "public space and accessibility",
-          "expressions": "siempre que; cabe señalar; no obstante; poner de relieve",
-          "review_expressions": "",
-          "objective": "Introduce target expressions naturally"
-        }
-      },
-      "audio": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
     {
       "level": "C1",
       "genre": "essay",
@@ -28619,48 +29382,49 @@
     "A1": 12,
     "A2": 8,
     "B1": 5,
-    "B2": 0,
+    "B2": 1,
     "C1": 0
   },
   "core_rotation_v34": 4,
   "teaching_api": {
-    "date": "2026-12-20",
-    "calls": 5,
-    "core": 2,
-    "news": 3
+    "date": "2026-12-21",
+    "calls": 2,
+    "core": 2
   },
   "course_status_v34": {
     "authored_total": 30,
     "fixed_target": 96,
-    "authored_published": 25,
-    "fixed_published": 25,
+    "authored_published": 26,
+    "fixed_published": 26,
     "daily_retained": 2,
     "per_level": {
       "A1": 12,
       "A2": 8,
       "B1": 5,
-      "B2": 0,
+      "B2": 1,
       "C1": 0
     },
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-20T19:23:57.341796+00:00",
-    "new_published": 0,
-    "new_ids": [],
-    "pending": 5,
-    "api_remaining": 0,
+    "run_at": "2026-12-20T23:50:19.455919+00:00",
+    "new_published": 1,
+    "new_ids": [
+      "core-b2-01"
+    ],
+    "pending": 4,
+    "api_remaining": 3,
     "api_error": "",
     "next_retry_utc": null
   },
   "api_health_v41": {
-    "last_model": "gemini-3.8-flash",
-    "last_scope": "news",
-    "last_attempt": "2026-12-20T15:48:24.904972+00:00",
+    "last_model": "gemini-3.5-flash-lite",
+    "last_scope": "core",
+    "last_attempt": "2026-12-20T23:50:03.096747+00:00",
     "consecutive_failures": 0,
     "retry_after": 0,
     "last_error": "",
     "last_http": 200,
-    "last_success": "2026-12-20T15:49:05.868931+00:00"
+    "last_success": "2026-12-20T23:50:07.449874+00:00"
   }
 }
