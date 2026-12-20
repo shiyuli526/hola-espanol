@@ -26991,6 +26991,390 @@
           "es": "traza o delineación de un edificio o figura",
           "lemma": "diseño",
           "pos": "noun (masculine, singular)"
+        },
+        "disfrutar": {
+          "word": "disfrutar",
+          "meaning": "享受",
+          "en": "to enjoy",
+          "es": "experimentar placer o agrado con alguien o algo",
+          "lemma": "disfrutar",
+          "pos": "verbo infinitivo"
+        },
+        "dispone": {
+          "word": "dispone",
+          "meaning": "拥有，配置",
+          "en": "has at one's disposal, possesses",
+          "es": "tener o contar con algo",
+          "lemma": "disponer",
+          "pos": "verbo 3ª persona singular presente indicativo"
+        },
+        "disponer": {
+          "word": "disponer",
+          "meaning": "拥有，配置",
+          "en": "to have available, to arrange",
+          "es": "tener algo a disposición o preparado",
+          "lemma": "disponer",
+          "pos": "verbo infinitivo"
+        },
+        "diversidad": {
+          "word": "diversidad",
+          "meaning": "多样性",
+          "en": "diversity",
+          "es": "variedad y diferencia entre cosas o personas",
+          "lemma": "diversidad",
+          "pos": "sustantivo femenino singular"
+        },
+        "donde": {
+          "word": "donde",
+          "meaning": "在哪里，……的地方",
+          "en": "where",
+          "es": "en el cual, en el que, en el lugar",
+          "lemma": "donde",
+          "pos": "adverbio relativo"
+        },
+        "durante": {
+          "word": "durante",
+          "meaning": "在……期间",
+          "en": "during",
+          "es": "en el transcurso de un tiempo",
+          "lemma": "durante",
+          "pos": "preposición"
+        },
+        "edificios": {
+          "word": "edificios",
+          "meaning": "建筑物",
+          "en": "buildings",
+          "es": "construcciones fijas para habitarlas o usarlas",
+          "lemma": "edificio",
+          "pos": "sustantivo masculino plural"
+        },
+        "elegidos": {
+          "word": "elegidos",
+          "meaning": "被挑选的",
+          "en": "chosen, selected",
+          "es": "seleccionados entre varios",
+          "lemma": "elegido",
+          "pos": "adjetivo / participio masculino plural"
+        },
+        "ello": {
+          "word": "ello",
+          "meaning": "这，此事",
+          "en": "it, this",
+          "es": "pronombre neutro que se refiere a un hecho o concepto previo",
+          "lemma": "ello",
+          "pos": "pronombre personal neutro singular"
+        },
+        "embargo": {
+          "word": "embargo",
+          "meaning": "然而（常见于 sin embargo）",
+          "en": "however",
+          "es": "impedimento o dificultad (usado en locución concesiva)",
+          "lemma": "embargo",
+          "pos": "sustantivo masculino singular"
+        },
+        "encontrar": {
+          "word": "encontrar",
+          "meaning": "找到，发现",
+          "en": "to find",
+          "es": "dar con alguien o algo que se busca",
+          "lemma": "encontrar",
+          "pos": "verbo infinitivo"
+        },
+        "entorno": {
+          "word": "entorno",
+          "meaning": "环境",
+          "en": "environment, surroundings",
+          "es": "ámbito, ambiente o lo que rodea a alguien o algo",
+          "lemma": "entorno",
+          "pos": "sustantivo masculino singular"
+        },
+        "error": {
+          "word": "error",
+          "meaning": "错误",
+          "en": "error, mistake",
+          "es": "cosa hecha incorrectamente o equivocación",
+          "lemma": "error",
+          "pos": "sustantivo masculino singular"
+        },
+        "es": {
+          "word": "es",
+          "meaning": "是",
+          "en": "is",
+          "es": "tercera persona del singular del presente de indicativo del verbo ser",
+          "lemma": "ser",
+          "pos": "verbo 3ª persona singular presente indicativo"
+        },
+        "esa": {
+          "word": "esa",
+          "meaning": "那个",
+          "en": "that",
+          "es": "demostrativo femenino singular que señala algo cercano al oyente",
+          "lemma": "ese",
+          "pos": "adjetivo demostrativo femenino singular"
+        },
+        "esos": {
+          "word": "esos",
+          "meaning": "那些",
+          "en": "those",
+          "es": "demostrativos masculinos plurales que señalan algo cercano al oyente",
+          "lemma": "ese",
+          "pos": "adjetivo demostrativo masculino plural"
+        },
+        "espacio": {
+          "word": "espacio",
+          "meaning": "空间",
+          "en": "space",
+          "es": "superficie o lugar disponible para algo",
+          "lemma": "espacio",
+          "pos": "sustantivo masculino singular"
+        },
+        "especialmente": {
+          "word": "especialmente",
+          "meaning": "尤其，特别",
+          "en": "especially",
+          "es": "de forma especial, particularmente",
+          "lemma": "especialmente",
+          "pos": "adverbio"
+        },
+        "establecer": {
+          "word": "establecer",
+          "meaning": "设立，确立",
+          "en": "to establish",
+          "es": "fundar, instituir o fijar algo",
+          "lemma": "establecer",
+          "pos": "verbo infinitivo"
+        },
+        "evaluar": {
+          "word": "evaluar",
+          "meaning": "评估",
+          "en": "to evaluate",
+          "es": "estimar, apreciar o calcular el valor de algo",
+          "lemma": "evaluar",
+          "pos": "verbo infinitivo"
+        },
+        "evitables": {
+          "word": "evitables",
+          "meaning": "可避免的",
+          "en": "avoidable",
+          "es": "que se puede evitar o eludir",
+          "lemma": "evitable",
+          "pos": "adjetivo plural"
+        },
+        "existencia": {
+          "word": "existencia",
+          "meaning": "存在",
+          "en": "existence",
+          "es": "acto de existir o ser real",
+          "lemma": "existencia",
+          "pos": "sustantivo femenino singular"
+        },
+        "frecuente": {
+          "word": "frecuente",
+          "meaning": "频繁的，常见的",
+          "en": "frequent",
+          "es": "que se hace o sucede con asiduidad",
+          "lemma": "frecuente",
+          "pos": "adjetivo singular"
+        },
+        "funcionamiento": {
+          "word": "funcionamiento",
+          "meaning": "运转，运行",
+          "en": "functioning, operation",
+          "es": "manera en que actúa o funciona algo",
+          "lemma": "funcionamiento",
+          "pos": "sustantivo masculino singular"
+        },
+        "grupo": {
+          "word": "grupo",
+          "meaning": "群体，小组",
+          "en": "group",
+          "es": "conjunto de personas o cosas",
+          "lemma": "grupo",
+          "pos": "sustantivo masculino singular"
+        },
+        "haya": {
+          "word": "haya",
+          "meaning": "已经（用于虚拟式完成时）",
+          "en": "has (subjunctive auxiliary)",
+          "es": "auxiliar en pretérito perfecto simple de subjuntivo del verbo haber",
+          "lemma": "haber",
+          "pos": "verbo 3ª persona singular presente subjuntivo"
+        },
+        "horas": {
+          "word": "horas",
+          "meaning": "小时，时间段",
+          "en": "hours",
+          "es": "periodos de sesenta minutos",
+          "lemma": "hora",
+          "pos": "sustantivo femenino plural"
+        },
+        "igualdad": {
+          "word": "igualdad",
+          "meaning": "平等",
+          "en": "equality",
+          "es": "condición de tener las mismas características o derechos",
+          "lemma": "igualdad",
+          "pos": "sustantivo femenino singular"
+        },
+        "imaginemos": {
+          "word": "imaginemos",
+          "meaning": "让我们设想",
+          "en": "let us imagine",
+          "es": "primera persona del plural del presente de subjuntivo o imperativo de imaginar",
+          "lemma": "imaginar",
+          "pos": "verbo 1ª persona plural presente subjuntivo"
+        },
+        "importante": {
+          "word": "importante",
+          "meaning": "重要的",
+          "en": "important",
+          "es": "que tiene importancia o relevancia",
+          "lemma": "importante",
+          "pos": "adjetivo singular"
+        },
+        "iniciativa": {
+          "word": "iniciativa",
+          "meaning": "倡议，主动性",
+          "en": "initiative",
+          "es": "propuesta o primera acción para iniciar algo",
+          "lemma": "iniciativa",
+          "pos": "sustantivo femenino singular"
+        },
+        "intereses": {
+          "word": "intereses",
+          "meaning": "利益，兴趣",
+          "en": "interests",
+          "es": "inclinaciones del ánimo hacia algo o beneficios",
+          "lemma": "interés",
+          "pos": "sustantivo masculino plural"
+        },
+        "intervención": {
+          "word": "intervención",
+          "meaning": "干预，介入",
+          "en": "intervention",
+          "es": "acción y efecto de intervenir",
+          "lemma": "intervención",
+          "pos": "sustantivo femenino singular"
+        },
+        "jugar": {
+          "word": "jugar",
+          "meaning": "玩耍",
+          "en": "to play",
+          "es": "entretenerse, travesear o practicar un juego",
+          "lemma": "jugar",
+          "pos": "verbo infinitivo"
+        },
+        "justificar": {
+          "word": "justificar",
+          "meaning": "证明……正当，说明理由",
+          "en": "to justify",
+          "es": "demostrar una cosa con razones o documentos",
+          "lemma": "justificar",
+          "pos": "verbo infinitivo"
+        },
+        "lugar": {
+          "word": "lugar",
+          "meaning": "地方",
+          "en": "place",
+          "es": "sitio o espacio ocupado por algo",
+          "lemma": "lugar",
+          "pos": "sustantivo masculino singular"
+        },
+        "mayores": {
+          "word": "mayores",
+          "meaning": "老年人，更大的",
+          "en": "elderly, older",
+          "es": "personas de edad avanzada o de mayor tamaño",
+          "lemma": "mayor",
+          "pos": "adjetivo / sustantivo plural"
+        },
+        "mayoritario": {
+          "word": "mayoritario",
+          "meaning": "多数的，占多数的",
+          "en": "majority",
+          "es": "relativo a la mayoría o que la constituye",
+          "lemma": "mayoritario",
+          "pos": "adjetivo masculino singular"
+        },
+        "medirse": {
+          "word": "medirse",
+          "meaning": "被衡量，被测量",
+          "en": "to be measured",
+          "es": "ser evaluado o comparado con una medida",
+          "lemma": "medir",
+          "pos": "verbo infinitivo pronominal"
+        },
+        "mejorar": {
+          "word": "mejorar",
+          "meaning": "改善，提高",
+          "en": "to improve",
+          "es": "hacer que algo sea mejor",
+          "lemma": "mejorar",
+          "pos": "verbo infinitivo"
+        },
+        "mientras": {
+          "word": "mientras",
+          "meaning": "同时，在……期间",
+          "en": "while",
+          "es": "durante el tiempo en que",
+          "lemma": "mientras",
+          "pos": "conjunción / adverbio"
+        },
+        "mismo": {
+          "word": "mismo",
+          "meaning": "相同的，同一的",
+          "en": "same",
+          "es": "exactamente igual o idéntico",
+          "lemma": "mismo",
+          "pos": "adjetivo singular masculino"
+        },
+        "molesta": {
+          "word": "molesta",
+          "meaning": "烦人的，打扰的",
+          "en": "annoying, bothersome",
+          "es": "que causa molestia o incomodidad",
+          "lemma": "molesto",
+          "pos": "adjetivo femenino singular"
+        },
+        "más": {
+          "word": "más",
+          "meaning": "更，更加",
+          "en": "more",
+          "es": "adverbio de cantidad que indica superioridad",
+          "lemma": "más",
+          "pos": "adverbio"
+        },
+        "necesidades": {
+          "word": "necesidades",
+          "meaning": "需求",
+          "en": "needs",
+          "es": "carencias de aquello que es necesario",
+          "lemma": "necesidad",
+          "pos": "sustantivo femenino plural"
+        },
+        "necesitarían": {
+          "word": "necesitarían",
+          "meaning": "将需要",
+          "en": "would need",
+          "es": "tercera persona del plural del condicional de necesitar",
+          "lemma": "necesitar",
+          "pos": "verbo 3ª persona plural condicional"
+        },
+        "niños": {
+          "word": "niños",
+          "meaning": "儿童，小孩",
+          "en": "children",
+          "es": "personas que están en la infancia",
+          "lemma": "niño",
+          "pos": "sustantivo masculino plural"
+        },
+        "número": {
+          "word": "número",
+          "meaning": "数量，数字",
+          "en": "number",
+          "es": "cantidad de personas o cosas",
+          "lemma": "número",
+          "pos": "sustantivo masculino singular"
         }
       },
       "dict": {
@@ -27054,7 +27438,55 @@
         "determinados": "特定的",
         "dificultad": "困难",
         "dificultades": "困难（复数）",
-        "diseño": "设计"
+        "diseño": "设计",
+        "disfrutar": "享受",
+        "dispone": "拥有，配置",
+        "disponer": "拥有，配置",
+        "diversidad": "多样性",
+        "donde": "在哪里，……的地方",
+        "durante": "在……期间",
+        "edificios": "建筑物",
+        "elegidos": "被挑选的",
+        "ello": "这，此事",
+        "embargo": "然而（常见于 sin embargo）",
+        "encontrar": "找到，发现",
+        "entorno": "环境",
+        "error": "错误",
+        "es": "是",
+        "esa": "那个",
+        "esos": "那些",
+        "espacio": "空间",
+        "especialmente": "尤其，特别",
+        "establecer": "设立，确立",
+        "evaluar": "评估",
+        "evitables": "可避免的",
+        "existencia": "存在",
+        "frecuente": "频繁的，常见的",
+        "funcionamiento": "运转，运行",
+        "grupo": "群体，小组",
+        "haya": "已经（用于虚拟式完成时）",
+        "horas": "小时，时间段",
+        "igualdad": "平等",
+        "imaginemos": "让我们设想",
+        "importante": "重要的",
+        "iniciativa": "倡议，主动性",
+        "intereses": "利益，兴趣",
+        "intervención": "干预，介入",
+        "jugar": "玩耍",
+        "justificar": "证明……正当，说明理由",
+        "lugar": "地方",
+        "mayores": "老年人，更大的",
+        "mayoritario": "多数的，占多数的",
+        "medirse": "被衡量，被测量",
+        "mejorar": "改善，提高",
+        "mientras": "同时，在……期间",
+        "mismo": "相同的，同一的",
+        "molesta": "烦人的，打扰的",
+        "más": "更，更加",
+        "necesidades": "需求",
+        "necesitarían": "将需要",
+        "niños": "儿童，小孩",
+        "número": "数量，数字"
       },
       "library": "core",
       "core_key": "B2:0",
@@ -28193,9 +28625,9 @@
   "core_rotation_v34": 4,
   "teaching_api": {
     "date": "2026-12-20",
-    "calls": 2,
-    "core": 1,
-    "news": 1
+    "calls": 4,
+    "core": 2,
+    "news": 2
   },
   "course_status_v34": {
     "authored_total": 30,
@@ -28213,24 +28645,22 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-19T23:29:57.156424+00:00",
-    "new_published": 1,
-    "new_ids": [
-      "core-b1-05"
-    ],
+    "run_at": "2026-12-20T12:17:06.768564+00:00",
+    "new_published": 0,
+    "new_ids": [],
     "pending": 5,
-    "api_remaining": 3,
+    "api_remaining": 1,
     "api_error": "",
     "next_retry_utc": null
   },
   "api_health_v41": {
     "last_model": "gemini-3.8-flash",
     "last_scope": "news",
-    "last_attempt": "2026-12-19T23:28:35.947152+00:00",
+    "last_attempt": "2026-12-20T12:15:46.702275+00:00",
     "consecutive_failures": 0,
     "retry_after": 0,
     "last_error": "",
     "last_http": 200,
-    "last_success": "2026-12-19T23:29:43.993236+00:00"
+    "last_success": "2026-12-20T12:17:06.613471+00:00"
   }
 }
