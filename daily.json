@@ -28885,6 +28885,390 @@
           "es": "indecisión o falta de certeza sobre algo",
           "lemma": "duda",
           "pos": "sustantivo femenino singular"
+        },
+        "durante": {
+          "word": "durante",
+          "meaning": "在...期间",
+          "en": "during",
+          "es": "durante el transcurso de un tiempo",
+          "lemma": "durante",
+          "pos": "preposición"
+        },
+        "ejemplos": {
+          "word": "ejemplos",
+          "meaning": "例子",
+          "en": "examples",
+          "es": "casos concretos que sirven para ilustrar algo",
+          "lemma": "ejemplo",
+          "pos": "sustantivo masculino plural"
+        },
+        "ejercicio": {
+          "word": "ejercicio",
+          "meaning": "练习，演练",
+          "en": "exercise, practice",
+          "es": "actividad o práctica realizada con un fin determinado",
+          "lemma": "ejercicio",
+          "pos": "sustantivo masculino singular"
+        },
+        "empresa": {
+          "word": "empresa",
+          "meaning": "企业，公司",
+          "en": "company, enterprise",
+          "es": "organización dedicada a actividades industriales o mercantiles",
+          "lemma": "empresa",
+          "pos": "sustantivo femenino singular"
+        },
+        "empresas": {
+          "word": "empresas",
+          "meaning": "企业（复数）",
+          "en": "companies, enterprises",
+          "es": "organizaciones dedicadas a actividades industriales o mercantiles",
+          "lemma": "empresa",
+          "pos": "sustantivo femenino plural"
+        },
+        "entonces": {
+          "word": "entonces",
+          "meaning": "那么，因此",
+          "en": "then, so",
+          "es": "en consecuencia o por lo tanto",
+          "lemma": "entonces",
+          "pos": "adverbio"
+        },
+        "entorno": {
+          "word": "entorno",
+          "meaning": "环境",
+          "en": "environment, surroundings",
+          "es": "ambiente o circunstancias que rodean a alguien o algo",
+          "lemma": "entorno",
+          "pos": "sustantivo masculino singular"
+        },
+        "enviarles": {
+          "word": "enviarles",
+          "meaning": "向他们发送",
+          "en": "to send them",
+          "es": "hacer llegar algo a ellos",
+          "lemma": "enviar",
+          "pos": "verbo infinitivo con pronombre"
+        },
+        "equipo": {
+          "word": "equipo",
+          "meaning": "团队，队伍",
+          "en": "team",
+          "es": "grupo de personas organizadas para realizar una tarea",
+          "lemma": "equipo",
+          "pos": "sustantivo masculino singular"
+        },
+        "es": {
+          "word": "es",
+          "meaning": "是",
+          "en": "is",
+          "es": "tercera persona del singular del presente de indicativo del verbo ser",
+          "lemma": "ser",
+          "pos": "verbo copulativo 3ª persona singular presente indicativo"
+        },
+        "especifica": {
+          "word": "especifica",
+          "meaning": "明确规定，具体说明",
+          "en": "specifies",
+          "es": "determina o declara con claridad algo",
+          "lemma": "especificar",
+          "pos": "verbo 3ª persona singular presente indicativo"
+        },
+        "esperar": {
+          "word": "esperar",
+          "meaning": "等待",
+          "en": "to wait, to expect",
+          "es": "permanecer en un sitio hasta que ocurra algo",
+          "lemma": "esperar",
+          "pos": "verbo infinitivo"
+        },
+        "están": {
+          "word": "están",
+          "meaning": "在，处于（复数）",
+          "en": "are",
+          "es": "tercera persona del plural del presente de indicativo del verbo estar",
+          "lemma": "estar",
+          "pos": "verbo auxiliar o copulativo 3ª persona plural presente indicativo"
+        },
+        "explican": {
+          "word": "explican",
+          "meaning": "解释，说明",
+          "en": "explain",
+          "es": "declarar o exponer cualquier materia para que se entienda",
+          "lemma": "explicar",
+          "pos": "verbo 3ª persona plural presente indicativo"
+        },
+        "ficticia": {
+          "word": "ficticia",
+          "meaning": "虚构的",
+          "en": "fictional, fictitious",
+          "es": "que es producto de la imaginación y no real",
+          "lemma": "ficticio",
+          "pos": "adjetivo femenino singular"
+        },
+        "fin": {
+          "word": "fin",
+          "meaning": "目的，尽头",
+          "en": "end, purpose",
+          "es": "meta o propósito con que se hace algo",
+          "lemma": "fin",
+          "pos": "sustantivo masculino singular"
+        },
+        "general": {
+          "word": "general",
+          "meaning": "普遍的，总体的",
+          "en": "general",
+          "es": "común o frecuente, que se extiende a todos",
+          "lemma": "general",
+          "pos": "adjetivo singular"
+        },
+        "grupo": {
+          "word": "grupo",
+          "meaning": "群，组",
+          "en": "group",
+          "es": "conjunto de personas que forman un todo",
+          "lemma": "grupo",
+          "pos": "sustantivo masculino singular"
+        },
+        "habituales": {
+          "word": "habituales",
+          "meaning": "惯常的，通常的",
+          "en": "habitual, usual",
+          "es": "que se hace con frecuencia o por costumbre",
+          "lemma": "habitual",
+          "pos": "adjetivo plural"
+        },
+        "habría": {
+          "word": "habría",
+          "meaning": "会有，本会",
+          "en": "would have",
+          "es": "auxiliar condicional simple del verbo haber",
+          "lemma": "haber",
+          "pos": "verbo auxiliar 3ª persona singular condicional"
+        },
+        "han": {
+          "word": "han",
+          "meaning": "已经（助动词）",
+          "en": "have",
+          "es": "tercera persona del plural del presente de indicativo del verbo haber como auxiliar",
+          "lemma": "haber",
+          "pos": "verbo auxiliar 3ª persona plural presente indicativo"
+        },
+        "identificar": {
+          "word": "identificar",
+          "meaning": "识别，确定",
+          "en": "to identify",
+          "es": "reconocer y determinar la identidad de algo",
+          "lemma": "identificar",
+          "pos": "verbo infinitivo"
+        },
+        "independientemente": {
+          "word": "independientemente",
+          "meaning": "独立地，不论",
+          "en": "independently, regardless",
+          "es": "sin depender de otra cosa o persona",
+          "lemma": "independientemente",
+          "pos": "adverbio"
+        },
+        "información": {
+          "word": "información",
+          "meaning": "信息",
+          "en": "information",
+          "es": "conjunto de datos procesados que informan sobre algo",
+          "lemma": "información",
+          "pos": "sustantivo femenino singular"
+        },
+        "interrupciones": {
+          "word": "interrupciones",
+          "meaning": "中断，打扰",
+          "en": "interruptions",
+          "es": "acciones de interrumpir o cesar temporalmente una actividad",
+          "lemma": "interrupción",
+          "pos": "sustantivo femenino plural"
+        },
+        "introduce": {
+          "word": "introduce",
+          "meaning": "引入，推行",
+          "en": "introduces",
+          "es": "meter o hacer entrar algo nuevo en un ámbito",
+          "lemma": "introducir",
+          "pos": "verbo 3ª persona singular presente indicativo"
+        },
+        "les": {
+          "word": "les",
+          "meaning": "给他们，向他们",
+          "en": "to them",
+          "es": "pronombre personal dativo plural",
+          "lemma": "él",
+          "pos": "pronombre personal 3ª persona plural"
+        },
+        "llevar": {
+          "word": "llevar",
+          "meaning": "耗费，携带",
+          "en": "to take, to carry",
+          "es": "demandar o requerir un tiempo o esfuerzo",
+          "lemma": "llevar",
+          "pos": "verbo infinitivo"
+        },
+        "lo": {
+          "word": "lo",
+          "meaning": "这，那个（中性代词/b. 宾格代词）",
+          "en": "it / what",
+          "es": "pronombre átono de tercera persona o artículo neutro",
+          "lemma": "él",
+          "pos": "pronombre personal átono / artículo neutro"
+        },
+        "lugar": {
+          "word": "lugar",
+          "meaning": "地方，场所",
+          "en": "place, location",
+          "es": "parte o espacio ocupado por algo",
+          "lemma": "lugar",
+          "pos": "sustantivo masculino singular"
+        },
+        "mantener": {
+          "word": "mantener",
+          "meaning": "保持，维持",
+          "en": "to maintain, to keep",
+          "es": "hacer que algo se conserve en su ser o estado",
+          "lemma": "mantener",
+          "pos": "verbo infinitivo"
+        },
+        "mejor": {
+          "word": "mejor",
+          "meaning": "更好的",
+          "en": "better",
+          "es": "que supera a otra cosa en calidad o bondad",
+          "lemma": "mejor",
+          "pos": "adjetivo comparativo singular"
+        },
+        "mensaje": {
+          "word": "mensaje",
+          "meaning": "消息，短信",
+          "en": "message",
+          "es": "recado o comunicación que se envía a alguien",
+          "lemma": "mensaje",
+          "pos": "sustantivo masculino singular"
+        },
+        "mes": {
+          "word": "mes",
+          "meaning": "个月",
+          "en": "month",
+          "es": "cada uno de los doce periodos de tiempo en que se divide el año",
+          "lemma": "mes",
+          "pos": "sustantivo masculino singular"
+        },
+        "miembro": {
+          "word": "miembro",
+          "meaning": "成员",
+          "en": "member",
+          "es": "persona que forma parte de un conjunto o comunidad",
+          "lemma": "miembro",
+          "pos": "sustantivo masculino singular"
+        },
+        "miembros": {
+          "word": "miembros",
+          "meaning": "成员（复数）",
+          "en": "members",
+          "es": "personas que forman parte de un conjunto o comunidad",
+          "lemma": "miembro",
+          "pos": "sustantivo masculino plural"
+        },
+        "modalidad": {
+          "word": "modalidad",
+          "meaning": "形式，模式",
+          "en": "modality, mode",
+          "es": "modo o forma de ser o de realizarse algo",
+          "lemma": "modalidad",
+          "pos": "sustantivo femenino singular"
+        },
+        "momentos": {
+          "word": "momentos",
+          "meaning": "时刻，时间",
+          "en": "moments, times",
+          "es": "porciones breves de tiempo",
+          "lemma": "momento",
+          "pos": "sustantivo masculino plural"
+        },
+        "más": {
+          "word": "más",
+          "meaning": "更，更加",
+          "en": "more",
+          "es": "adverbio de cantidad que indica superioridad",
+          "lemma": "más",
+          "pos": "adverbio"
+        },
+        "necesariamente": {
+          "word": "necesariamente",
+          "meaning": "必然地，必定",
+          "en": "necessarily",
+          "es": "de modo forzoso e inevitable",
+          "lemma": "necesariamente",
+          "pos": "adverbio"
+        },
+        "necesario": {
+          "word": "necesario",
+          "meaning": "必要的",
+          "en": "necessary",
+          "es": "indispensable para algo",
+          "lemma": "necesario",
+          "pos": "adjetivo masculino singular"
+        },
+        "ni": {
+          "word": "ni",
+          "meaning": "也不",
+          "en": "nor, neither",
+          "es": "conjunción negativa empleada para coordinar frases",
+          "lemma": "ni",
+          "pos": "conjunción"
+        },
+        "obstante": {
+          "word": "obstante",
+          "meaning": "然而，不过（与no obstante连用）",
+          "en": "however",
+          "es": "con valor adversativo en la locución no obstante",
+          "lemma": "obstante",
+          "pos": "preposición / participio"
+        },
+        "ocurrir": {
+          "word": "ocurrir",
+          "meaning": "发生",
+          "en": "to occur, to happen",
+          "es": "suceder o acontecer un hecho",
+          "lemma": "ocurrir",
+          "pos": "verbo infinitivo"
+        },
+        "oficina": {
+          "word": "oficina",
+          "meaning": "办公室",
+          "en": "office",
+          "es": "local destinado a trabajo administrativo",
+          "lemma": "oficina",
+          "pos": "sustantivo femenino singular"
+        },
+        "opiniones": {
+          "word": "opiniones",
+          "meaning": "意见，看法",
+          "en": "opinions",
+          "es": "juicios o conceptos que se tienen sobre algo",
+          "lemma": "opinión",
+          "pos": "sustantivo femenino plural"
+        },
+        "organización": {
+          "word": "organización",
+          "meaning": "组织，安排",
+          "en": "organization",
+          "es": "disposición o estructura de los elementos de un todo",
+          "lemma": "organización",
+          "pos": "sustantivo femenino singular"
+        },
+        "organizativos": {
+          "word": "organizativos",
+          "meaning": "组织的，编制的",
+          "en": "organizational",
+          "es": "relativo a la organización",
+          "lemma": "organizativo",
+          "pos": "adjetivo masculino plural"
         }
       },
       "dict": {
@@ -28950,7 +29334,55 @@
         "distancia": "远程，距离",
         "distinguir": "区分，辨别",
         "documento": "文件，文档",
-        "duda": "疑问，怀疑"
+        "duda": "疑问，怀疑",
+        "durante": "在...期间",
+        "ejemplos": "例子",
+        "ejercicio": "练习，演练",
+        "empresa": "企业，公司",
+        "empresas": "企业（复数）",
+        "entonces": "那么，因此",
+        "entorno": "环境",
+        "enviarles": "向他们发送",
+        "equipo": "团队，队伍",
+        "es": "是",
+        "especifica": "明确规定，具体说明",
+        "esperar": "等待",
+        "están": "在，处于（复数）",
+        "explican": "解释，说明",
+        "ficticia": "虚构的",
+        "fin": "目的，尽头",
+        "general": "普遍的，总体的",
+        "grupo": "群，组",
+        "habituales": "惯常的，通常的",
+        "habría": "会有，本会",
+        "han": "已经（助动词）",
+        "identificar": "识别，确定",
+        "independientemente": "独立地，不论",
+        "información": "信息",
+        "interrupciones": "中断，打扰",
+        "introduce": "引入，推行",
+        "les": "给他们，向他们",
+        "llevar": "耗费，携带",
+        "lo": "这，那个（中性代词/b. 宾格代词）",
+        "lugar": "地方，场所",
+        "mantener": "保持，维持",
+        "mejor": "更好的",
+        "mensaje": "消息，短信",
+        "mes": "个月",
+        "miembro": "成员",
+        "miembros": "成员（复数）",
+        "modalidad": "形式，模式",
+        "momentos": "时刻，时间",
+        "más": "更，更加",
+        "necesariamente": "必然地，必定",
+        "necesario": "必要的",
+        "ni": "也不",
+        "obstante": "然而，不过（与no obstante连用）",
+        "ocurrir": "发生",
+        "oficina": "办公室",
+        "opiniones": "意见，看法",
+        "organización": "组织，安排",
+        "organizativos": "组织的，编制的"
       },
       "library": "core",
       "core_key": "B2:1",
@@ -29819,10 +30251,10 @@
   },
   "core_rotation_v34": 4,
   "teaching_api": {
-    "date": "2026-12-22",
-    "calls": 5,
-    "core": 2,
-    "news": 3
+    "date": "2026-12-23",
+    "calls": 2,
+    "core": 1,
+    "news": 1
   },
   "course_status_v34": {
     "authored_total": 30,
@@ -29840,22 +30272,22 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-22T20:53:15.944118+00:00",
+    "run_at": "2026-12-23T00:44:17.083741+00:00",
     "new_published": 0,
     "new_ids": [],
     "pending": 4,
-    "api_remaining": 0,
-    "api_error": "",
-    "next_retry_utc": null
+    "api_remaining": 3,
+    "api_error": "HTTP 503",
+    "next_retry_utc": "2026-12-23T01:14:16.937234+00:00"
   },
   "api_health_v41": {
     "last_model": "gemini-3.8-flash",
     "last_scope": "news",
-    "last_attempt": "2026-12-22T17:40:45.566712+00:00",
-    "consecutive_failures": 0,
-    "retry_after": 0,
-    "last_error": "",
-    "last_http": 200,
-    "last_success": "2026-12-22T17:41:48.311272+00:00"
+    "last_attempt": "2026-12-23T00:44:13.847793+00:00",
+    "consecutive_failures": 1,
+    "retry_after": 1797988456.937234,
+    "last_error": "HTTP 503",
+    "last_http": 503,
+    "last_success": "2026-12-23T00:44:11.771131+00:00"
   }
 }
