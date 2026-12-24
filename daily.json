@@ -30100,6 +30100,259 @@
   "audio_recovery_v29": true,
   "teaching_pending": [
     {
+      "level": "B2",
+      "genre": "analysis",
+      "title": "课程 B2-03：面对两种有道理的观点如何判断",
+      "esTitle": "Cuando dos buenos argumentos conducen a decisiones distintas",
+      "pairs": [
+        [
+          "En una reunión de un centro educativo imaginario se debate si la sala principal de estudio debería permanecer abierta hasta más tarde durante la época de exámenes.",
+          "在一家虚构教育机构的会议上，人们讨论考试期间主自习室是否应开放到更晚。"
+        ],
+        [
+          "Los partidarios de ampliar el horario sostienen que algunos estudiantes no disponen de un lugar adecuado para estudiar en casa y necesitan alternativas al terminar sus obligaciones diarias.",
+          "支持延长开放的人认为，一些学生家里没有合适的学习场所，需要在完成日常事务后有其他选择。"
+        ],
+        [
+          "Quienes se oponen no necesariamente niegan esa dificultad, sino que advierten de que prolongar la apertura exigiría reorganizar el trabajo del personal y asumir costes adicionales.",
+          "反对者并不一定否认这一困难，而是提醒说，延长开放需要重新安排员工工作，并承担额外成本。"
+        ],
+        [
+          "Ambas posiciones podrían ser razonables, siempre que sus argumentos se refieran a necesidades reales y no a suposiciones que nadie haya intentado comprobar.",
+          "只要双方论据涉及真实需求，而非无人核实过的假设，两种立场都可能合理。"
+        ],
+        [
+          "Antes de decidir, cabe señalar la diferencia entre una afirmación general, como que muchos estudiantes aprovecharían el servicio, y una estimación basada en información recogida de manera sistemática.",
+          "决策前，值得指出笼统断言（如许多学生会利用该服务）与根据系统收集的信息作出的估计之间的区别。"
+        ],
+        [
+          "El centro podría, por ejemplo, preguntar qué franjas horarias son más necesarias y examinar qué recursos permitirían atenderlas sin perjudicar de forma injustificada otras actividades.",
+          "例如，机构可以询问哪些时间段需求更大，并考察哪些资源能够在不无理损害其他活动的情况下满足这些需求。"
+        ],
+        [
+          "No obstante, tampoco sería suficiente limitarse a contar las respuestas favorables: habría que considerar si quienes no contestan a la consulta tienen necesidades diferentes.",
+          "然而，仅统计赞成答复也不够：还应考虑没有回复咨询的人是否有不同需求。"
+        ],
+        [
+          "Una alternativa sería poner en marcha una ampliación limitada del horario y utilizar los resultados de esa experiencia para revisar la medida antes de convertirla en permanente.",
+          "一种备选方案是先进行有限度的延时开放，利用试行结果复核措施，再决定是否长期实施。"
+        ],
+        [
+          "El valor de esta estrategia reside en que permite aprender de las consecuencias de una decisión sin presuponer que se dispone desde el principio de toda la información necesaria.",
+          "这种策略的价值在于可以从决策后果中学习，而不预设从一开始就掌握了全部必要信息。"
+        ],
+        [
+          "Por supuesto, una prueba también tiene limitaciones: si se realiza en una semana poco representativa, sus resultados podrían ofrecer una imagen incompleta de la demanda.",
+          "当然，试行也有局限：如果在缺乏代表性的一周进行，结果可能无法完整反映需求。"
+        ],
+        [
+          "En definitiva, evaluar argumentos no consiste en elegir de inmediato al grupo que parece tener razón, sino en aclarar qué datos, qué criterios y qué incertidumbres deben orientar la decisión.",
+          "归根结底，评估论据不是立刻选择看起来正确的一方，而是明确哪些数据、标准及不确定性应当指导决策。"
+        ]
+      ],
+      "grammar": "目标：比较两个可辩护观点，区分假设与信息。① sostener que + 陈述式表达立场；siempre que + 虚拟式设定条件。② no necesariamente… sino… 修正对另一方的理解；habría que + 原形表达审慎建议。语块：asumir costes 承担成本；limitarse a 仅限于；poner en marcha 启动；residir en 在于。迁移：Defiende una medida que conozcas, formula la mejor objeción y explica qué información cambiaría tu postura. 本文为假设案例。",
+      "questions": [
+        {
+          "q": "¿Qué distingue al texto de una defensa unilateral de la ampliación?",
+          "options": [
+            "Afirma que todo coste es irrelevante.",
+            "Reconoce necesidades de los estudiantes y costes de la medida.",
+            "Considera que quienes discrepan no valoran la educación."
+          ],
+          "answer": 1,
+          "evidence": "Ambas posiciones podrían ser razonables"
+        },
+        {
+          "q": "¿Por qué propone una ampliación limitada antes de hacerla permanente?",
+          "options": [
+            "Para aprender de sus consecuencias y revisar la decisión.",
+            "Para evitar obtener datos sobre el uso.",
+            "Para garantizar que nunca habrá más costes."
+          ],
+          "answer": 0,
+          "evidence": "utilizar los resultados de esa experiencia para revisar la medida antes de convertirla en permanente"
+        },
+        {
+          "q": "¿Qué debilidad podría tener esa prueba?",
+          "options": [
+            "Recoger información de demasiadas fuentes.",
+            "No convertir de inmediato la medida en permanente.",
+            "Realizarse en una semana que no represente la demanda habitual."
+          ],
+          "answer": 2,
+          "evidence": "si se realiza en una semana poco representativa"
+        }
+      ],
+      "course": {
+        "level": "B2",
+        "sequence": 2,
+        "unit": 1,
+        "cycle": 1,
+        "phase": "retrieve",
+        "unit_title": "Argument and evidence",
+        "grammar": "concession, condition, subjunctive and hedging",
+        "theme": "evaluating competing arguments",
+        "expressions": "siempre que; cabe señalar; no obstante; poner de relieve",
+        "review_expressions": "",
+        "objective": "Integrate unit targets and previous knowledge in a new task"
+      },
+      "lexicon": {
+        "y": {
+          "meaning": "和",
+          "en": "and",
+          "es": "Une palabras o ideas.",
+          "lemma": "y",
+          "pos": "conjunción"
+        },
+        "sin": {
+          "lemma": "sin",
+          "pos": "preposición",
+          "meaning": "没有；不……",
+          "en": "without",
+          "es": "Indica ausencia de algo o de una acción."
+        },
+        "hasta": {
+          "lemma": "hasta",
+          "pos": "preposición",
+          "meaning": "直到；到",
+          "en": "until; to",
+          "es": "Indica un límite espacial o temporal."
+        },
+        "de": {
+          "lemma": "de",
+          "pos": "preposición",
+          "meaning": "的；从；用于固定搭配",
+          "en": "of; from; in fixed expressions",
+          "es": "Relaciona elementos, indica origen, pertenencia u otras relaciones."
+        },
+        "a": {
+          "lemma": "a",
+          "pos": "preposición",
+          "meaning": "向；到；在（时间）；引出补语",
+          "en": "to; at; marks certain complements",
+          "es": "Indica destino, hora o introduce determinados complementos."
+        },
+        "en": {
+          "lemma": "en",
+          "pos": "preposición",
+          "meaning": "在；用；处于",
+          "en": "in; on; at; by",
+          "es": "Indica lugar, situación, medio u otras relaciones."
+        },
+        "no": {
+          "lemma": "no",
+          "pos": "adverbio de negación",
+          "meaning": "不；没有；不是",
+          "en": "no; not",
+          "es": "Niega una afirmación, acción o idea."
+        },
+        "el": {
+          "lemma": "el",
+          "pos": "artículo determinado masculino singular",
+          "meaning": "阳性单数定冠词",
+          "en": "the",
+          "es": "Determina un nombre masculino singular."
+        },
+        "la": {
+          "lemma": "el / la",
+          "pos": "artículo determinado o pronombre átono femenino",
+          "meaning": "阴性定冠词；她/它（直接宾语代词）",
+          "en": "the; her; it",
+          "es": "Determina un nombre femenino o sustituye un complemento directo femenino."
+        },
+        "las": {
+          "lemma": "el / la",
+          "pos": "artículo determinado o pronombre átono femenino plural",
+          "meaning": "阴性复数定冠词；她们/它们（直接宾语）",
+          "en": "the; them",
+          "es": "Determina nombres femeninos plurales o sustituye un complemento directo femenino plural."
+        },
+        "los": {
+          "lemma": "el",
+          "pos": "artículo determinado o pronombre átono masculino plural",
+          "meaning": "阳性复数定冠词；他们/它们（直接宾语）",
+          "en": "the; them",
+          "es": "Determina nombres masculinos plurales o sustituye un complemento directo masculino plural."
+        },
+        "un": {
+          "lemma": "uno",
+          "pos": "artículo indeterminado masculino singular",
+          "meaning": "一个；某个",
+          "en": "a; one",
+          "es": "Introduce un nombre masculino singular no identificado o indica una unidad."
+        },
+        "una": {
+          "lemma": "uno",
+          "pos": "artículo indeterminado femenino singular",
+          "meaning": "一个；某个（阴性）",
+          "en": "a; one",
+          "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
+        }
+      },
+      "dict": {
+        "y": "和",
+        "sin": "没有；不……",
+        "hasta": "直到；到",
+        "de": "的；从；用于固定搭配",
+        "a": "向；到；在（时间）；引出补语",
+        "en": "在；用；处于",
+        "no": "不；没有；不是",
+        "el": "阳性单数定冠词",
+        "la": "阴性定冠词；她/它（直接宾语代词）",
+        "las": "阴性复数定冠词；她们/它们（直接宾语）",
+        "los": "阳性复数定冠词；他们/它们（直接宾语）",
+        "un": "一个；某个",
+        "una": "一个；某个（阴性）"
+      },
+      "library": "core",
+      "core_key": "B2:2",
+      "_rich_v32": true,
+      "id": "core-b2-03",
+      "source": {
+        "name": "原创固定课程 · CEFR/PCIC分级参考（非新闻）",
+        "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm",
+        "date": "2026-11-26"
+      },
+      "cover": "covers/culture.svg",
+      "quality": {
+        "rubric": "CEFR/PCIC-inspired; ChatGPT-authored and self-edited; not independently certified",
+        "estimated_level": "B2",
+        "authored": true
+      },
+      "_reviewed": true,
+      "_source": {
+        "kind": "original",
+        "name": "原创教学",
+        "title": "Cuando dos buenos argumentos conducen a decisiones distintas",
+        "course": {
+          "level": "B2",
+          "sequence": 2,
+          "unit": 1,
+          "cycle": 1,
+          "phase": "retrieve",
+          "unit_title": "Argument and evidence",
+          "grammar": "concession, condition, subjunctive and hedging",
+          "theme": "evaluating competing arguments",
+          "expressions": "siempre que; cabe señalar; no obstante; poner de relieve",
+          "review_expressions": "",
+          "objective": "Integrate unit targets and previous knowledge in a new task"
+        }
+      },
+      "audio": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
       "level": "C1",
       "genre": "essay",
       "title": "课程 C1-01：翻译中真正困难的是语气与语域",
@@ -30368,259 +30621,6 @@
       },
       "audio": [
         "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
-      "level": "B2",
-      "genre": "analysis",
-      "title": "课程 B2-03：面对两种有道理的观点如何判断",
-      "esTitle": "Cuando dos buenos argumentos conducen a decisiones distintas",
-      "pairs": [
-        [
-          "En una reunión de un centro educativo imaginario se debate si la sala principal de estudio debería permanecer abierta hasta más tarde durante la época de exámenes.",
-          "在一家虚构教育机构的会议上，人们讨论考试期间主自习室是否应开放到更晚。"
-        ],
-        [
-          "Los partidarios de ampliar el horario sostienen que algunos estudiantes no disponen de un lugar adecuado para estudiar en casa y necesitan alternativas al terminar sus obligaciones diarias.",
-          "支持延长开放的人认为，一些学生家里没有合适的学习场所，需要在完成日常事务后有其他选择。"
-        ],
-        [
-          "Quienes se oponen no necesariamente niegan esa dificultad, sino que advierten de que prolongar la apertura exigiría reorganizar el trabajo del personal y asumir costes adicionales.",
-          "反对者并不一定否认这一困难，而是提醒说，延长开放需要重新安排员工工作，并承担额外成本。"
-        ],
-        [
-          "Ambas posiciones podrían ser razonables, siempre que sus argumentos se refieran a necesidades reales y no a suposiciones que nadie haya intentado comprobar.",
-          "只要双方论据涉及真实需求，而非无人核实过的假设，两种立场都可能合理。"
-        ],
-        [
-          "Antes de decidir, cabe señalar la diferencia entre una afirmación general, como que muchos estudiantes aprovecharían el servicio, y una estimación basada en información recogida de manera sistemática.",
-          "决策前，值得指出笼统断言（如许多学生会利用该服务）与根据系统收集的信息作出的估计之间的区别。"
-        ],
-        [
-          "El centro podría, por ejemplo, preguntar qué franjas horarias son más necesarias y examinar qué recursos permitirían atenderlas sin perjudicar de forma injustificada otras actividades.",
-          "例如，机构可以询问哪些时间段需求更大，并考察哪些资源能够在不无理损害其他活动的情况下满足这些需求。"
-        ],
-        [
-          "No obstante, tampoco sería suficiente limitarse a contar las respuestas favorables: habría que considerar si quienes no contestan a la consulta tienen necesidades diferentes.",
-          "然而，仅统计赞成答复也不够：还应考虑没有回复咨询的人是否有不同需求。"
-        ],
-        [
-          "Una alternativa sería poner en marcha una ampliación limitada del horario y utilizar los resultados de esa experiencia para revisar la medida antes de convertirla en permanente.",
-          "一种备选方案是先进行有限度的延时开放，利用试行结果复核措施，再决定是否长期实施。"
-        ],
-        [
-          "El valor de esta estrategia reside en que permite aprender de las consecuencias de una decisión sin presuponer que se dispone desde el principio de toda la información necesaria.",
-          "这种策略的价值在于可以从决策后果中学习，而不预设从一开始就掌握了全部必要信息。"
-        ],
-        [
-          "Por supuesto, una prueba también tiene limitaciones: si se realiza en una semana poco representativa, sus resultados podrían ofrecer una imagen incompleta de la demanda.",
-          "当然，试行也有局限：如果在缺乏代表性的一周进行，结果可能无法完整反映需求。"
-        ],
-        [
-          "En definitiva, evaluar argumentos no consiste en elegir de inmediato al grupo que parece tener razón, sino en aclarar qué datos, qué criterios y qué incertidumbres deben orientar la decisión.",
-          "归根结底，评估论据不是立刻选择看起来正确的一方，而是明确哪些数据、标准及不确定性应当指导决策。"
-        ]
-      ],
-      "grammar": "目标：比较两个可辩护观点，区分假设与信息。① sostener que + 陈述式表达立场；siempre que + 虚拟式设定条件。② no necesariamente… sino… 修正对另一方的理解；habría que + 原形表达审慎建议。语块：asumir costes 承担成本；limitarse a 仅限于；poner en marcha 启动；residir en 在于。迁移：Defiende una medida que conozcas, formula la mejor objeción y explica qué información cambiaría tu postura. 本文为假设案例。",
-      "questions": [
-        {
-          "q": "¿Qué distingue al texto de una defensa unilateral de la ampliación?",
-          "options": [
-            "Afirma que todo coste es irrelevante.",
-            "Reconoce necesidades de los estudiantes y costes de la medida.",
-            "Considera que quienes discrepan no valoran la educación."
-          ],
-          "answer": 1,
-          "evidence": "Ambas posiciones podrían ser razonables"
-        },
-        {
-          "q": "¿Por qué propone una ampliación limitada antes de hacerla permanente?",
-          "options": [
-            "Para aprender de sus consecuencias y revisar la decisión.",
-            "Para evitar obtener datos sobre el uso.",
-            "Para garantizar que nunca habrá más costes."
-          ],
-          "answer": 0,
-          "evidence": "utilizar los resultados de esa experiencia para revisar la medida antes de convertirla en permanente"
-        },
-        {
-          "q": "¿Qué debilidad podría tener esa prueba?",
-          "options": [
-            "Recoger información de demasiadas fuentes.",
-            "No convertir de inmediato la medida en permanente.",
-            "Realizarse en una semana que no represente la demanda habitual."
-          ],
-          "answer": 2,
-          "evidence": "si se realiza en una semana poco representativa"
-        }
-      ],
-      "course": {
-        "level": "B2",
-        "sequence": 2,
-        "unit": 1,
-        "cycle": 1,
-        "phase": "retrieve",
-        "unit_title": "Argument and evidence",
-        "grammar": "concession, condition, subjunctive and hedging",
-        "theme": "evaluating competing arguments",
-        "expressions": "siempre que; cabe señalar; no obstante; poner de relieve",
-        "review_expressions": "",
-        "objective": "Integrate unit targets and previous knowledge in a new task"
-      },
-      "lexicon": {
-        "y": {
-          "meaning": "和",
-          "en": "and",
-          "es": "Une palabras o ideas.",
-          "lemma": "y",
-          "pos": "conjunción"
-        },
-        "sin": {
-          "lemma": "sin",
-          "pos": "preposición",
-          "meaning": "没有；不……",
-          "en": "without",
-          "es": "Indica ausencia de algo o de una acción."
-        },
-        "hasta": {
-          "lemma": "hasta",
-          "pos": "preposición",
-          "meaning": "直到；到",
-          "en": "until; to",
-          "es": "Indica un límite espacial o temporal."
-        },
-        "de": {
-          "lemma": "de",
-          "pos": "preposición",
-          "meaning": "的；从；用于固定搭配",
-          "en": "of; from; in fixed expressions",
-          "es": "Relaciona elementos, indica origen, pertenencia u otras relaciones."
-        },
-        "a": {
-          "lemma": "a",
-          "pos": "preposición",
-          "meaning": "向；到；在（时间）；引出补语",
-          "en": "to; at; marks certain complements",
-          "es": "Indica destino, hora o introduce determinados complementos."
-        },
-        "en": {
-          "lemma": "en",
-          "pos": "preposición",
-          "meaning": "在；用；处于",
-          "en": "in; on; at; by",
-          "es": "Indica lugar, situación, medio u otras relaciones."
-        },
-        "no": {
-          "lemma": "no",
-          "pos": "adverbio de negación",
-          "meaning": "不；没有；不是",
-          "en": "no; not",
-          "es": "Niega una afirmación, acción o idea."
-        },
-        "el": {
-          "lemma": "el",
-          "pos": "artículo determinado masculino singular",
-          "meaning": "阳性单数定冠词",
-          "en": "the",
-          "es": "Determina un nombre masculino singular."
-        },
-        "la": {
-          "lemma": "el / la",
-          "pos": "artículo determinado o pronombre átono femenino",
-          "meaning": "阴性定冠词；她/它（直接宾语代词）",
-          "en": "the; her; it",
-          "es": "Determina un nombre femenino o sustituye un complemento directo femenino."
-        },
-        "las": {
-          "lemma": "el / la",
-          "pos": "artículo determinado o pronombre átono femenino plural",
-          "meaning": "阴性复数定冠词；她们/它们（直接宾语）",
-          "en": "the; them",
-          "es": "Determina nombres femeninos plurales o sustituye un complemento directo femenino plural."
-        },
-        "los": {
-          "lemma": "el",
-          "pos": "artículo determinado o pronombre átono masculino plural",
-          "meaning": "阳性复数定冠词；他们/它们（直接宾语）",
-          "en": "the; them",
-          "es": "Determina nombres masculinos plurales o sustituye un complemento directo masculino plural."
-        },
-        "un": {
-          "lemma": "uno",
-          "pos": "artículo indeterminado masculino singular",
-          "meaning": "一个；某个",
-          "en": "a; one",
-          "es": "Introduce un nombre masculino singular no identificado o indica una unidad."
-        },
-        "una": {
-          "lemma": "uno",
-          "pos": "artículo indeterminado femenino singular",
-          "meaning": "一个；某个（阴性）",
-          "en": "a; one",
-          "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
-        }
-      },
-      "dict": {
-        "y": "和",
-        "sin": "没有；不……",
-        "hasta": "直到；到",
-        "de": "的；从；用于固定搭配",
-        "a": "向；到；在（时间）；引出补语",
-        "en": "在；用；处于",
-        "no": "不；没有；不是",
-        "el": "阳性单数定冠词",
-        "la": "阴性定冠词；她/它（直接宾语代词）",
-        "las": "阴性复数定冠词；她们/它们（直接宾语）",
-        "los": "阳性复数定冠词；他们/它们（直接宾语）",
-        "un": "一个；某个",
-        "una": "一个；某个（阴性）"
-      },
-      "library": "core",
-      "core_key": "B2:2",
-      "_rich_v32": true,
-      "id": "core-b2-03",
-      "source": {
-        "name": "原创固定课程 · CEFR/PCIC分级参考（非新闻）",
-        "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm",
-        "date": "2026-11-26"
-      },
-      "cover": "covers/culture.svg",
-      "quality": {
-        "rubric": "CEFR/PCIC-inspired; ChatGPT-authored and self-edited; not independently certified",
-        "estimated_level": "B2",
-        "authored": true
-      },
-      "_reviewed": true,
-      "_source": {
-        "kind": "original",
-        "name": "原创教学",
-        "title": "Cuando dos buenos argumentos conducen a decisiones distintas",
-        "course": {
-          "level": "B2",
-          "sequence": 2,
-          "unit": 1,
-          "cycle": 1,
-          "phase": "retrieve",
-          "unit_title": "Argument and evidence",
-          "grammar": "concession, condition, subjunctive and hedging",
-          "theme": "evaluating competing arguments",
-          "expressions": "siempre que; cabe señalar; no obstante; poner de relieve",
-          "review_expressions": "",
-          "objective": "Integrate unit targets and previous knowledge in a new task"
-        }
-      },
-      "audio": [
         "",
         "",
         "",
@@ -30919,9 +30919,9 @@
   "core_rotation_v34": 4,
   "teaching_api": {
     "date": "2026-12-24",
-    "calls": 4,
+    "calls": 5,
     "core": 2,
-    "news": 2
+    "news": 3
   },
   "course_status_v34": {
     "authored_total": 30,
@@ -30939,24 +30939,22 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-24T17:26:34.369948+00:00",
-    "new_published": 1,
-    "new_ids": [
-      "core-b2-02"
-    ],
+    "run_at": "2026-12-24T20:43:27.986882+00:00",
+    "new_published": 0,
+    "new_ids": [],
     "pending": 3,
-    "api_remaining": 1,
-    "api_error": "HTTP 503",
-    "next_retry_utc": "2026-12-24T17:56:08.035470+00:00"
+    "api_remaining": 0,
+    "api_error": "",
+    "next_retry_utc": null
   },
   "api_health_v41": {
-    "last_model": "gemini-3.8-flash",
+    "last_model": "gemini-3.6-flash",
     "last_scope": "news",
-    "last_attempt": "2026-12-24T17:26:00.158396+00:00",
-    "consecutive_failures": 1,
-    "retry_after": 1798134968.03547,
-    "last_error": "HTTP 503",
-    "last_http": 503,
-    "last_success": "2026-12-24T17:25:56.941357+00:00"
+    "last_attempt": "2026-12-24T20:43:12.640819+00:00",
+    "consecutive_failures": 0,
+    "retry_after": 0,
+    "last_error": "",
+    "last_http": 200,
+    "last_success": "2026-12-24T20:43:27.697141+00:00"
   }
 }
