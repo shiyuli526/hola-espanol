@@ -29269,6 +29269,390 @@
           "es": "relativo a la organización",
           "lemma": "organizativo",
           "pos": "adjetivo masculino plural"
+        },
+        "otra": {
+          "word": "otra",
+          "meaning": "另一个",
+          "en": "other",
+          "es": "persona o cosa diferente de la que se habla",
+          "lemma": "otro",
+          "pos": "pronambre indefinido femenino singular"
+        },
+        "otros": {
+          "word": "otros",
+          "meaning": "其他人",
+          "en": "others",
+          "es": "otras personas o cosas diferentes",
+          "lemma": "otro",
+          "pos": "pronombre indefinido masculino plural"
+        },
+        "parte": {
+          "word": "parte",
+          "meaning": "部分",
+          "en": "part",
+          "es": "porción de un todo",
+          "lemma": "parte",
+          "pos": "sustantivo femenino singular"
+        },
+        "participación": {
+          "word": "participación",
+          "meaning": "参与",
+          "en": "participation",
+          "es": "acción de participar",
+          "lemma": "participación",
+          "pos": "sustantivo femenino singular"
+        },
+        "participantes": {
+          "word": "participantes",
+          "meaning": "参与者",
+          "en": "participants",
+          "es": "personas que participan en algo",
+          "lemma": "participante",
+          "pos": "sustantivo común plural"
+        },
+        "perdido": {
+          "word": "perdido",
+          "meaning": "失去的",
+          "en": "lost",
+          "es": "que se ha dejado de tener",
+          "lemma": "perder",
+          "pos": "participio masculino singular"
+        },
+        "permite": {
+          "word": "permite",
+          "meaning": "允许",
+          "en": "allows",
+          "es": "hacer posible algo",
+          "lemma": "permitir",
+          "pos": "verbo presente de indicativo 3ª persona singular"
+        },
+        "permitido": {
+          "word": "permitido",
+          "meaning": "允许的",
+          "en": "allowed",
+          "es": "que está consentido o autorizado",
+          "lemma": "permitir",
+          "pos": "participio masculino singular"
+        },
+        "personas": {
+          "word": "personas",
+          "meaning": "人",
+          "en": "people",
+          "es": "individuos de la especie humana",
+          "lemma": "persona",
+          "pos": "sustantivo femenino plural"
+        },
+        "podría": {
+          "word": "podría",
+          "meaning": "可能",
+          "en": "could",
+          "es": "expresa posibilidad de realizar una acción",
+          "lemma": "poder",
+          "pos": "verbo condicional simple 3ª persona singular"
+        },
+        "ponen": {
+          "word": "ponen",
+          "meaning": "放置，展现",
+          "en": "put",
+          "es": "colocar o manifestar algo",
+          "lemma": "poner",
+          "pos": "verbo presente de indicativo 3ª persona plural"
+        },
+        "por": {
+          "word": "por",
+          "meaning": "由，通过，为了",
+          "en": "by, for",
+          "es": "indica causa, medio o agente",
+          "lemma": "por",
+          "pos": "preposición"
+        },
+        "posibilidad": {
+          "word": "posibilidad",
+          "meaning": "可能性",
+          "en": "possibility",
+          "es": "aptitud o potencia para hacer algo",
+          "lemma": "posibilidad",
+          "pos": "sustantivo femenino singular"
+        },
+        "positivamente": {
+          "word": "positivamente",
+          "meaning": "积极地",
+          "en": "positively",
+          "es": "de manera favorable",
+          "lemma": "positivamente",
+          "pos": "adverbio de modo"
+        },
+        "presencial": {
+          "word": "presencial",
+          "meaning": "现场的",
+          "en": "in-person",
+          "es": "que se realiza con la presencia física",
+          "lemma": "presencial",
+          "pos": "adjetivo de una terminación singular"
+        },
+        "pretende": {
+          "word": "pretende",
+          "meaning": "企图，打算",
+          "en": "intends",
+          "es": "tener el propósito de hacer algo",
+          "lemma": "pretender",
+          "pos": "verbo presente de indicativo 3ª persona singular"
+        },
+        "principio": {
+          "word": "principio",
+          "meaning": "开始",
+          "en": "beginning",
+          "es": "primer momento de un período",
+          "lemma": "principio",
+          "pos": "sustantivo masculino singular"
+        },
+        "probar": {
+          "word": "probar",
+          "meaning": "尝试",
+          "en": "to test, to try",
+          "es": "intentar o experimentar algo",
+          "lemma": "probar",
+          "pos": "verbo en infinitivo"
+        },
+        "problemas": {
+          "word": "problemas",
+          "meaning": "问题",
+          "en": "problems",
+          "es": "cuestiones que se deben solucionar",
+          "lemma": "problema",
+          "pos": "sustantivo masculino plural"
+        },
+        "productividad": {
+          "word": "productividad",
+          "meaning": "生产力",
+          "en": "productivity",
+          "es": "capacidad de producción",
+          "lemma": "productividad",
+          "pos": "sustantivo femenino singular"
+        },
+        "propias": {
+          "word": "propias",
+          "meaning": "自身的",
+          "en": "own",
+          "es": "pertenecientes a alguien o características de algo",
+          "lemma": "propio",
+          "pos": "adjetivo femenino plural"
+        },
+        "propósito": {
+          "word": "propósito",
+          "meaning": "目的",
+          "en": "purpose",
+          "es": "objetivo o intención de hacer algo",
+          "lemma": "propósito",
+          "pos": "sustantivo masculino singular"
+        },
+        "prueba": {
+          "word": "prueba",
+          "meaning": "测试",
+          "en": "test",
+          "es": "experimento para comprobar el funcionamiento de algo",
+          "lemma": "prueba",
+          "pos": "sustantivo femenino singular"
+        },
+        "puede": {
+          "word": "puede",
+          "meaning": "能够",
+          "en": "can",
+          "es": "tener la capacidad o facultad de hacer algo",
+          "lemma": "poder",
+          "pos": "verbo presente de indicativo 3ª persona singular"
+        },
+        "que": {
+          "word": "que",
+          "meaning": "引导词/代词：哪个，什么，各项连词",
+          "en": "that, which, who",
+          "es": "pronombre relativo o conjunción",
+          "lemma": "que",
+          "pos": "conjunción / pronombre relativo"
+        },
+        "quién": {
+          "word": "quién",
+          "meaning": "谁",
+          "en": "who",
+          "es": "pronombre interrogativo o exclamativo de persona",
+          "lemma": "quién",
+          "pos": "pronombre interrogativo singular"
+        },
+        "qué": {
+          "word": "qué",
+          "meaning": "什么",
+          "en": "what",
+          "es": "pronombre interrogativo para inanimados",
+          "lemma": "qué",
+          "pos": "pronombre interrogativo / exclamativo"
+        },
+        "realizar": {
+          "word": "realizar",
+          "meaning": "执行，进行",
+          "en": "to carry out",
+          "es": "efectuar o hacer una acción",
+          "lemma": "realizar",
+          "pos": "verbo en infinitivo"
+        },
+        "reducir": {
+          "word": "reducir",
+          "meaning": "减少",
+          "en": "to reduce",
+          "es": "disminuir la cantidad o tamaño",
+          "lemma": "reducir",
+          "pos": "verbo en infinitivo"
+        },
+        "registrar": {
+          "word": "registrar",
+          "meaning": "记录",
+          "en": "to record",
+          "es": "anotar datos para tener constancia de ellos",
+          "lemma": "registrar",
+          "pos": "verbo en infinitivo"
+        },
+        "relieve": {
+          "word": "relieve",
+          "meaning": "突显",
+          "en": "relief, prominence",
+          "es": "importancia o notoriedad que se da a algo",
+          "lemma": "relieve",
+          "pos": "sustantivo masculino singular"
+        },
+        "requieran": {
+          "word": "requieran",
+          "meaning": "需要",
+          "en": "require",
+          "es": "necesitar algo",
+          "lemma": "requerir",
+          "pos": "verbo presente de subjuntivo 3ª persona plural"
+        },
+        "reserva": {
+          "word": "reserva",
+          "meaning": "预留",
+          "en": "reserves, sets aside",
+          "es": "guardar algo para el futuro",
+          "lemma": "reservar",
+          "pos": "verbo presente de indicativo 3ª persona singular"
+        },
+        "resolver": {
+          "word": "resolver",
+          "meaning": "解决",
+          "en": "to solve",
+          "es": "encontrar una solución a un problema",
+          "lemma": "resolver",
+          "pos": "verbo en infinitivo"
+        },
+        "responsabilidades": {
+          "word": "responsabilidades",
+          "meaning": "责任",
+          "en": "responsibilities",
+          "es": "obligaciones de una persona",
+          "lemma": "responsabilidad",
+          "pos": "sustantivo femenino plural"
+        },
+        "respuesta": {
+          "word": "respuesta",
+          "meaning": "回答",
+          "en": "response",
+          "es": "contestación a una pregunta o duda",
+          "lemma": "respuesta",
+          "pos": "sustantivo femenino singular"
+        },
+        "resto": {
+          "word": "resto",
+          "meaning": "其余",
+          "en": "rest, remainder",
+          "es": "aquello que queda de un todo",
+          "lemma": "resto",
+          "pos": "sustantivo masculino singular"
+        },
+        "reuniones": {
+          "word": "reuniones",
+          "meaning": "会议",
+          "en": "meetings",
+          "es": "agrupación de personas para tratar un asunto",
+          "lemma": "reunión",
+          "pos": "sustantivo femenino plural"
+        },
+        "saben": {
+          "word": "saben",
+          "meaning": "知道",
+          "en": "know",
+          "es": "tener conocimiento de algo",
+          "lemma": "saber",
+          "pos": "verbo presente de indicativo 3ª persona plural"
+        },
+        "se": {
+          "word": "se",
+          "meaning": "自己，被动词标志",
+          "en": "reflexive pronoun",
+          "es": "pronombre personal átono reflexivo o impersonal",
+          "lemma": "él / se",
+          "pos": "pronombre átono"
+        },
+        "sea": {
+          "word": "sea",
+          "meaning": "是",
+          "en": "be",
+          "es": "forma del verbo ser",
+          "lemma": "ser",
+          "pos": "verbo presente de subjuntivo 3ª persona singular"
+        },
+        "semanales": {
+          "word": "semanales",
+          "meaning": "每周的",
+          "en": "weekly",
+          "es": "que ocurre cada semana",
+          "lemma": "semanal",
+          "pos": "adjetivo plural"
+        },
+        "señalan": {
+          "word": "señalan",
+          "meaning": "指出",
+          "en": "point out",
+          "es": "llamar la atención sobre algo o indicar",
+          "lemma": "señalar",
+          "pos": "verbo presente de indicativo 3ª persona plural"
+        },
+        "si": {
+          "word": "si",
+          "meaning": "如果",
+          "en": "if",
+          "es": "conjunción condicional",
+          "lemma": "si",
+          "pos": "conjunción"
+        },
+        "siempre": {
+          "word": "siempre",
+          "meaning": "总是",
+          "en": "always",
+          "es": "en todo momento",
+          "lemma": "siempre",
+          "pos": "adverbio de tiempo"
+        },
+        "simultánea": {
+          "word": "simultánea",
+          "meaning": "同时的",
+          "en": "simultaneous",
+          "es": "que ocurre al mismo tiempo",
+          "lemma": "simultáneo",
+          "pos": "adjetivo femenino singular"
+        },
+        "sino": {
+          "word": "sino",
+          "meaning": "而是",
+          "en": "but rather",
+          "es": "introduce un contraste frente a una negación previa",
+          "lemma": "sino",
+          "pos": "conjunción adversativa"
+        },
+        "situaciones": {
+          "word": "situaciones",
+          "meaning": "情况",
+          "en": "situations",
+          "es": "circunstancias en las que se encuentra alguien",
+          "lemma": "situación",
+          "pos": "sustantivo femenino plural"
         }
       },
       "dict": {
@@ -29382,7 +29766,55 @@
         "oficina": "办公室",
         "opiniones": "意见，看法",
         "organización": "组织，安排",
-        "organizativos": "组织的，编制的"
+        "organizativos": "组织的，编制的",
+        "otra": "另一个",
+        "otros": "其他人",
+        "parte": "部分",
+        "participación": "参与",
+        "participantes": "参与者",
+        "perdido": "失去的",
+        "permite": "允许",
+        "permitido": "允许的",
+        "personas": "人",
+        "podría": "可能",
+        "ponen": "放置，展现",
+        "por": "由，通过，为了",
+        "posibilidad": "可能性",
+        "positivamente": "积极地",
+        "presencial": "现场的",
+        "pretende": "企图，打算",
+        "principio": "开始",
+        "probar": "尝试",
+        "problemas": "问题",
+        "productividad": "生产力",
+        "propias": "自身的",
+        "propósito": "目的",
+        "prueba": "测试",
+        "puede": "能够",
+        "que": "引导词/代词：哪个，什么，各项连词",
+        "quién": "谁",
+        "qué": "什么",
+        "realizar": "执行，进行",
+        "reducir": "减少",
+        "registrar": "记录",
+        "relieve": "突显",
+        "requieran": "需要",
+        "reserva": "预留",
+        "resolver": "解决",
+        "responsabilidades": "责任",
+        "respuesta": "回答",
+        "resto": "其余",
+        "reuniones": "会议",
+        "saben": "知道",
+        "se": "自己，被动词标志",
+        "sea": "是",
+        "semanales": "每周的",
+        "señalan": "指出",
+        "si": "如果",
+        "siempre": "总是",
+        "simultánea": "同时的",
+        "sino": "而是",
+        "situaciones": "情况"
       },
       "library": "core",
       "core_key": "B2:1",
@@ -30251,10 +30683,10 @@
   },
   "core_rotation_v34": 4,
   "teaching_api": {
-    "date": "2026-12-23",
-    "calls": 5,
-    "core": 2,
-    "news": 3
+    "date": "2026-12-24",
+    "calls": 2,
+    "core": 1,
+    "news": 1
   },
   "course_status_v34": {
     "authored_total": 30,
@@ -30272,22 +30704,22 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-24T00:46:12.132700+00:00",
+    "run_at": "2026-12-24T13:53:39.439424+00:00",
     "new_published": 0,
     "new_ids": [],
     "pending": 4,
-    "api_remaining": 5,
-    "api_error": "ReadTimeout",
-    "next_retry_utc": "2026-12-24T00:48:24.269478+00:00"
+    "api_remaining": 3,
+    "api_error": "",
+    "next_retry_utc": null
   },
   "api_health_v41": {
-    "last_model": "gemini-3.6-flash",
+    "last_model": "gemini-3.8-flash",
     "last_scope": "news",
-    "last_attempt": "2026-12-23T20:45:54.135213+00:00",
-    "consecutive_failures": 4,
-    "retry_after": 1798073304.269478,
-    "last_error": "ReadTimeout",
-    "last_http": null,
-    "last_success": "2026-12-23T00:44:11.771131+00:00"
+    "last_attempt": "2026-12-24T13:52:31.425541+00:00",
+    "consecutive_failures": 0,
+    "retry_after": 0,
+    "last_error": "",
+    "last_http": 200,
+    "last_success": "2026-12-24T13:53:39.270125+00:00"
   }
 }
