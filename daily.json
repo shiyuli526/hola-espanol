@@ -30272,11 +30272,11 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-23T20:48:24.458744+00:00",
+    "run_at": "2026-12-24T00:46:12.132700+00:00",
     "new_published": 0,
     "new_ids": [],
     "pending": 4,
-    "api_remaining": 0,
+    "api_remaining": 5,
     "api_error": "ReadTimeout",
     "next_retry_utc": "2026-12-24T00:48:24.269478+00:00"
   },
