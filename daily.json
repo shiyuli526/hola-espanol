@@ -26644,6 +26644,1721 @@
       ]
     },
     {
+      "level": "B2",
+      "genre": "report",
+      "title": "课程 B2-02：远程办公与协作如何找到平衡",
+      "esTitle": "Trabajar a distancia sin perder el contacto",
+      "pairs": [
+        [
+          "En una empresa ficticia, un equipo de ocho personas decide probar durante un mes una organización en la que cada trabajador puede realizar parte de sus tareas desde casa.",
+          "在一家虚构的企业中，一个八人团队决定试行一个月的安排，让每名员工可以在家完成部分工作。"
+        ],
+        [
+          "El propósito de la prueba no es demostrar que una modalidad sea necesariamente superior a otra, sino averiguar qué tipo de tareas se adapta mejor a cada entorno.",
+          "试行的目的并非证明某种模式必然优于另一种，而是了解哪类任务更适合不同环境。"
+        ],
+        [
+          "Al principio, varios miembros valoran positivamente la posibilidad de concentrarse sin las interrupciones habituales de la oficina y de reducir el tiempo dedicado a los desplazamientos.",
+          "起初，几名成员认可能够避免办公室常见打扰、集中注意力，并减少通勤时间的机会。"
+        ],
+        [
+          "Otros señalan, no obstante, que resolver una duda breve puede llevar más tiempo cuando no saben si sus compañeros están disponibles o si conviene enviarles un mensaje.",
+          "不过，另一些人指出，如果不知道同事是否有空、是否适合发消息，解决一个简单疑问可能需要更久。"
+        ],
+        [
+          "Con el fin de distinguir las dificultades propias del trabajo a distancia de las que dependen de la organización del equipo, se acuerda registrar algunos ejemplos concretos.",
+          "为了区分远程工作本身的困难和团队组织方式造成的困难，大家约定记录一些具体案例。"
+        ],
+        [
+          "Durante las reuniones semanales, los participantes describen situaciones en las que han perdido tiempo y explican qué información les habría permitido actuar sin tener que esperar una respuesta.",
+          "每周会议中，参加者描述浪费时间的情境，并解释哪些信息本可以让他们无需等回复就采取行动。"
+        ],
+        [
+          "Los ejemplos ponen de relieve que parte de los problemas se debe a que las responsabilidades no están suficientemente claras, algo que también podría ocurrir en la oficina.",
+          "这些例子揭示，部分问题是职责不够清晰造成的，而这在办公室也可能发生。"
+        ],
+        [
+          "El equipo introduce entonces un documento común en el que se especifica quién debe tomar determinadas decisiones y cuándo es necesario consultar al resto de los compañeros.",
+          "团队因此引入一份共享文档，明确谁负责作出某些决定，以及什么时候需要咨询其他同事。"
+        ],
+        [
+          "También reserva momentos de coincidencia presencial, siempre que las tareas requieran una conversación compleja o la participación simultánea de varias personas.",
+          "团队还为需要复杂对话或多人同时参与的任务预留现场共同工作的时间。"
+        ],
+        [
+          "Al terminar la prueba, no se pretende convertir las opiniones de ocho personas en una conclusión aplicable a todas las empresas ni dar por demostrado un aumento general de productividad.",
+          "试行结束时，团队并不打算把八个人的意见变成适用于所有企业的结论，也不想就此认定生产力普遍提高。"
+        ],
+        [
+          "Lo que sí permite el ejercicio es identificar cambios organizativos que convendría mantener, independientemente del lugar desde el que trabaje cada miembro del grupo.",
+          "这次试行确实有助于找出值得保留的组织改进，不论团队成员在哪里工作。"
+        ]
+      ],
+      "grammar": "目标：理解试行方案、证据及其限制。① con el fin de + 原形表示目的；habría permitido 表示对过去的假设性可能。② independientemente de… 与 siempre que + 虚拟式表达条件或不受某因素影响。语块：dar por demostrado 认定已获证明；poner de relieve 揭示；depender de 取决于；adaptarse a 适应。迁移：Explica qué tareas harías desde casa y cuáles reservarías para una reunión presencial; añade una limitación a tu propuesta. 案例为虚构，不是实证研究。",
+      "questions": [
+        {
+          "q": "¿Qué pretende averiguar el equipo con la prueba?",
+          "options": [
+            "Qué tareas se adaptan mejor a cada entorno.",
+            "Que todos los trabajadores son más productivos en casa.",
+            "Cuánto dinero cuesta cerrar la oficina."
+          ],
+          "answer": 0,
+          "evidence": "averiguar qué tipo de tareas se adapta mejor a cada entorno"
+        },
+        {
+          "q": "¿Qué problema organizativo identifican?",
+          "options": [
+            "La empresa carece de ordenadores.",
+            "Las reuniones nunca se celebran.",
+            "Las responsabilidades no están suficientemente claras."
+          ],
+          "answer": 2,
+          "evidence": "parte de los problemas se debe a que las responsabilidades no están suficientemente claras"
+        },
+        {
+          "q": "¿Qué conclusión evita deliberadamente el texto?",
+          "options": [
+            "Reconocer que existen problemas de coordinación.",
+            "Generalizar la experiencia a todas las empresas.",
+            "Proponer documentación compartida."
+          ],
+          "answer": 1,
+          "evidence": "no se pretende convertir las opiniones de ocho personas en una conclusión aplicable a todas las empresas"
+        }
+      ],
+      "course": {
+        "level": "B2",
+        "sequence": 1,
+        "unit": 1,
+        "cycle": 1,
+        "phase": "transfer",
+        "unit_title": "Argument and evidence",
+        "grammar": "concession, condition, subjunctive and hedging",
+        "theme": "remote work and collaboration",
+        "expressions": "siempre que; cabe señalar; no obstante; poner de relieve",
+        "review_expressions": "",
+        "objective": "Reuse earlier targets in a different situation"
+      },
+      "lexicon": {
+        "y": {
+          "meaning": "和",
+          "en": "and",
+          "es": "Une palabras o ideas.",
+          "lemma": "y",
+          "pos": "conjunción"
+        },
+        "o": {
+          "lemma": "o",
+          "pos": "conjunción disyuntiva",
+          "meaning": "或者",
+          "en": "or",
+          "es": "Presenta alternativas."
+        },
+        "sí": {
+          "lemma": "sí",
+          "pos": "adverbio de afirmación",
+          "meaning": "是的；对",
+          "en": "yes",
+          "es": "Expresa una respuesta afirmativa."
+        },
+        "sin": {
+          "lemma": "sin",
+          "pos": "preposición",
+          "meaning": "没有；不……",
+          "en": "without",
+          "es": "Indica ausencia de algo o de una acción."
+        },
+        "ocho": {
+          "lemma": "ocho",
+          "pos": "numeral cardinal",
+          "meaning": "八",
+          "en": "eight",
+          "es": "Número que sigue al siete."
+        },
+        "de": {
+          "lemma": "de",
+          "pos": "preposición",
+          "meaning": "的；从；用于固定搭配",
+          "en": "of; from; in fixed expressions",
+          "es": "Relaciona elementos, indica origen, pertenencia u otras relaciones."
+        },
+        "a": {
+          "lemma": "a",
+          "pos": "preposición",
+          "meaning": "向；到；在（时间）；引出补语",
+          "en": "to; at; marks certain complements",
+          "es": "Indica destino, hora o introduce determinados complementos."
+        },
+        "en": {
+          "lemma": "en",
+          "pos": "preposición",
+          "meaning": "在；用；处于",
+          "en": "in; on; at; by",
+          "es": "Indica lugar, situación, medio u otras relaciones."
+        },
+        "no": {
+          "lemma": "no",
+          "pos": "adverbio de negación",
+          "meaning": "不；没有；不是",
+          "en": "no; not",
+          "es": "Niega una afirmación, acción o idea."
+        },
+        "el": {
+          "lemma": "el",
+          "pos": "artículo determinado masculino singular",
+          "meaning": "阳性单数定冠词",
+          "en": "the",
+          "es": "Determina un nombre masculino singular."
+        },
+        "la": {
+          "lemma": "el / la",
+          "pos": "artículo determinado o pronombre átono femenino",
+          "meaning": "阴性定冠词；她/它（直接宾语代词）",
+          "en": "the; her; it",
+          "es": "Determina un nombre femenino o sustituye un complemento directo femenino."
+        },
+        "las": {
+          "lemma": "el / la",
+          "pos": "artículo determinado o pronombre átono femenino plural",
+          "meaning": "阴性复数定冠词；她们/它们（直接宾语）",
+          "en": "the; them",
+          "es": "Determina nombres femeninos plurales o sustituye un complemento directo femenino plural."
+        },
+        "los": {
+          "lemma": "el",
+          "pos": "artículo determinado o pronombre átono masculino plural",
+          "meaning": "阳性复数定冠词；他们/它们（直接宾语）",
+          "en": "the; them",
+          "es": "Determina nombres masculinos plurales o sustituye un complemento directo masculino plural."
+        },
+        "un": {
+          "lemma": "uno",
+          "pos": "artículo indeterminado masculino singular",
+          "meaning": "一个；某个",
+          "en": "a; one",
+          "es": "Introduce un nombre masculino singular no identificado o indica una unidad."
+        },
+        "una": {
+          "lemma": "uno",
+          "pos": "artículo indeterminado femenino singular",
+          "meaning": "一个；某个（阴性）",
+          "en": "a; one",
+          "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
+        },
+        "actuar": {
+          "word": "actuar",
+          "meaning": "采取行动",
+          "en": "to act",
+          "es": "obrar o proceder de una manera determinada",
+          "lemma": "actuar",
+          "pos": "verbo infinitivo"
+        },
+        "acuerda": {
+          "word": "acuerda",
+          "meaning": "商定，约定",
+          "en": "agrees",
+          "es": "decidir algo de común acuerdo entre varios",
+          "lemma": "acordar",
+          "pos": "verbo presente 3ª persona singular"
+        },
+        "adapta": {
+          "word": "adapta",
+          "meaning": "适合，适应",
+          "en": "adapts",
+          "es": "ajustar una cosa a otra o a una nueva situación",
+          "lemma": "adaptar",
+          "pos": "verbo presente 3ª persona singular"
+        },
+        "al": {
+          "word": "al",
+          "meaning": "到……，向……（a + el）",
+          "en": "to the",
+          "es": "contracción de la preposición a y el artículo el",
+          "lemma": "a",
+          "pos": "contracción gramatical"
+        },
+        "algo": {
+          "word": "algo",
+          "meaning": "某事，某些东西",
+          "en": "something",
+          "es": "cosa indeterminada o no especificada",
+          "lemma": "algo",
+          "pos": "pronombre indefinido"
+        },
+        "algunos": {
+          "word": "algunos",
+          "meaning": "一些，某些",
+          "en": "some",
+          "es": "varias personas o cosas de un conjunto indefinido",
+          "lemma": "alguno",
+          "pos": "adjetivo indefinido masculino plural"
+        },
+        "aplicable": {
+          "word": "aplicable",
+          "meaning": "可应用的，适用的",
+          "en": "applicable",
+          "es": "que se puede aplicar a un caso determinado",
+          "lemma": "aplicable",
+          "pos": "adjetivo masculino singular"
+        },
+        "aumento": {
+          "word": "aumento",
+          "meaning": "增加，提高",
+          "en": "increase",
+          "es": "crecimiento o elevación de algo",
+          "lemma": "aumento",
+          "pos": "sustantivo masculino singular"
+        },
+        "averiguar": {
+          "word": "averiguar",
+          "meaning": "弄清楚，了解",
+          "en": "to find out",
+          "es": "buscar la verdad hasta descubrirla",
+          "lemma": "averiguar",
+          "pos": "verbo infinitivo"
+        },
+        "breve": {
+          "word": "breve",
+          "meaning": "简短的，短暂的",
+          "en": "brief",
+          "es": "de corta duración o extensión",
+          "lemma": "breve",
+          "pos": "adjetivo masculino y femenino singular"
+        },
+        "cada": {
+          "word": "cada",
+          "meaning": "每个，各",
+          "en": "each",
+          "es": "cada uno de los elementos de un conjunto",
+          "lemma": "cada",
+          "pos": "adjetivo determinativo invariable"
+        },
+        "cambios": {
+          "word": "cambios",
+          "meaning": "变化，改变",
+          "en": "changes",
+          "es": "modificaciones o alteraciones de las cosas",
+          "lemma": "cambio",
+          "pos": "sustantivo masculino plural"
+        },
+        "casa": {
+          "word": "casa",
+          "meaning": "家，住所",
+          "en": "home",
+          "es": "lugar donde vive una persona o familia",
+          "lemma": "casa",
+          "pos": "sustantivo femenino singular"
+        },
+        "claras": {
+          "word": "claras",
+          "meaning": "清晰的，明确的",
+          "en": "clear",
+          "es": "fáciles de comprender o percibir",
+          "lemma": "claro",
+          "pos": "adjetivo femenino plural"
+        },
+        "coincidencia": {
+          "word": "coincidencia",
+          "meaning": "巧合，同时发生，共同在场",
+          "en": "coincidence / overlap",
+          "es": "hecho de coincidir en lugar, tiempo o ideas",
+          "lemma": "coincidencia",
+          "pos": "sustantivo femenino singular"
+        },
+        "compañeros": {
+          "word": "compañeros",
+          "meaning": "同事，同伴",
+          "en": "colleagues",
+          "es": "personas que trabajan con otras en una misma actividad",
+          "lemma": "compañero",
+          "pos": "sustantivo masculino plural"
+        },
+        "compleja": {
+          "word": "compleja",
+          "meaning": "复杂的",
+          "en": "complex",
+          "es": "que se compone de elementos diversos y difíciles de entender",
+          "lemma": "complejo",
+          "pos": "adjetivo femenino singular"
+        },
+        "común": {
+          "word": "común",
+          "meaning": "共同的，公共的",
+          "en": "common",
+          "es": "que pertenece o se extiende a varios",
+          "lemma": "común",
+          "pos": "adjetivo masculino y femenino singular"
+        },
+        "con": {
+          "word": "con",
+          "meaning": "用，与，和",
+          "en": "with",
+          "es": "indica compañía o el medio que se usa para algo",
+          "lemma": "con",
+          "pos": "preposición"
+        },
+        "concentrarse": {
+          "word": "concentrarse",
+          "meaning": "集中注意力",
+          "en": "to concentrate",
+          "es": "fijar la atención intensamente en algo",
+          "lemma": "concentrarse",
+          "pos": "verbo pronominal infinitivo"
+        },
+        "conclusión": {
+          "word": "conclusión",
+          "meaning": "结论",
+          "en": "conclusion",
+          "es": "resultado al que se llega después de un razonamiento",
+          "lemma": "conclusión",
+          "pos": "sustantivo femenino singular"
+        },
+        "concretos": {
+          "word": "concretos",
+          "meaning": "具体的",
+          "en": "concrete",
+          "es": "preciso, determinado, sin rodeos",
+          "lemma": "concreto",
+          "pos": "adjetivo masculino plural"
+        },
+        "consultar": {
+          "word": "consultar",
+          "meaning": "咨询，请教",
+          "en": "to consult",
+          "es": "pedir opinión o consejo a alguien",
+          "lemma": "consultar",
+          "pos": "verbo infinitivo"
+        },
+        "convendría": {
+          "word": "convendría",
+          "meaning": "应该，适宜（条件式）",
+          "en": "it would be advisable",
+          "es": "sería útil, conveniente o oportuno",
+          "lemma": "convenir",
+          "pos": "verbo condicional 3ª persona singular"
+        },
+        "conversación": {
+          "word": "conversación",
+          "meaning": "对话，交谈",
+          "en": "conversation",
+          "es": "plática o diálogo entre dos o más personas",
+          "lemma": "conversación",
+          "pos": "sustantivo femenino singular"
+        },
+        "convertir": {
+          "word": "convertir",
+          "meaning": "变成，转化",
+          "en": "to turn into",
+          "es": "hacer que una cosa se transforme en otra distinta",
+          "lemma": "convertir",
+          "pos": "verbo infinitivo"
+        },
+        "conviene": {
+          "word": "conviene",
+          "meaning": "适宜，应当",
+          "en": "it is advisable",
+          "es": "resulta útil, oportuno o beneficioso",
+          "lemma": "convenir",
+          "pos": "verbo presente 3ª persona singular"
+        },
+        "cuando": {
+          "word": "cuando",
+          "meaning": "当……时",
+          "en": "when",
+          "es": "en el tiempo en que ocurre algo",
+          "lemma": "cuando",
+          "pos": "adverbio de tiempo / conjunción"
+        },
+        "cuándo": {
+          "word": "cuándo",
+          "meaning": "什么时候（疑问词）",
+          "en": "when (interrogative)",
+          "es": "adverbio interrogativo o exclamativo de tiempo",
+          "lemma": "cuándo",
+          "pos": "adverbio interrogativo"
+        },
+        "dar": {
+          "word": "dar",
+          "meaning": "给予，认定（dar por demostrado）",
+          "en": "to give / to consider",
+          "es": "otorgar, conceder o considerar algo de un modo",
+          "lemma": "dar",
+          "pos": "verbo infinitivo"
+        },
+        "debe": {
+          "word": "debe",
+          "meaning": "必须，应当",
+          "en": "must / should",
+          "es": "indica obligación o necesidad de hacer algo",
+          "lemma": "deber",
+          "pos": "verbo presente 3ª persona singular"
+        },
+        "decide": {
+          "word": "decide",
+          "meaning": "决定",
+          "en": "decides",
+          "es": "tomar una resolución definitiva sobre algo",
+          "lemma": "decidir",
+          "pos": "verbo presente 3ª persona singular"
+        },
+        "decisiones": {
+          "word": "decisiones",
+          "meaning": "决定，抉择",
+          "en": "decisions",
+          "es": "resoluciones que se toman sobre algo",
+          "lemma": "decisión",
+          "pos": "sustantivo femenino plural"
+        },
+        "dedicado": {
+          "word": "dedicado",
+          "meaning": "投入的，专注的，花在……上的",
+          "en": "spent / dedicated",
+          "es": "destinado a un fin o tiempo determinado",
+          "lemma": "dedicar",
+          "pos": "participio adjetivo masculino singular"
+        },
+        "del": {
+          "word": "del",
+          "meaning": "……的（de + el）",
+          "en": "of the",
+          "es": "contracción de la preposición de y el artículo el",
+          "lemma": "de",
+          "pos": "contracción gramatical"
+        },
+        "demostrado": {
+          "word": "demostrado",
+          "meaning": "已被证明的",
+          "en": "proven",
+          "es": "que ha quedado claro y evidente con pruebas",
+          "lemma": "demostrar",
+          "pos": "participio adjetivo masculino singular"
+        },
+        "demostrar": {
+          "word": "demostrar",
+          "meaning": "证明，证实",
+          "en": "to demonstrate",
+          "es": "probar que algo es verdad mediante evidencias",
+          "lemma": "demostrar",
+          "pos": "verbo infinitivo"
+        },
+        "dependen": {
+          "word": "dependen",
+          "meaning": "取决于，依赖于",
+          "en": "depend",
+          "es": "estar subordinado a otra cosa para su funcionamiento",
+          "lemma": "depender",
+          "pos": "verbo presente 3ª persona plural"
+        },
+        "describen": {
+          "word": "describen",
+          "meaning": "描述，形容",
+          "en": "describe",
+          "es": "explicar cómo es algo o alguien detalladamente",
+          "lemma": "describir",
+          "pos": "verbo presente 3ª persona plural"
+        },
+        "desde": {
+          "word": "desde",
+          "meaning": "从……起，从……出发",
+          "en": "from",
+          "es": "indica el punto de origen en el espacio o tiempo",
+          "lemma": "desde",
+          "pos": "preposición"
+        },
+        "desplazamientos": {
+          "word": "desplazamientos",
+          "meaning": "通勤，移动",
+          "en": "travel / commutes",
+          "es": "acción de trasladarse de un lugar a otro",
+          "lemma": "desplazamiento",
+          "pos": "sustantivo masculino plural"
+        },
+        "determinadas": {
+          "word": "determinadas",
+          "meaning": "特定的，确定的",
+          "en": "certain / specific",
+          "es": "fijadas o establecidas de modo preciso",
+          "lemma": "determinado",
+          "pos": "adjetivo femenino plural"
+        },
+        "dificultades": {
+          "word": "dificultades",
+          "meaning": "困难，难题",
+          "en": "difficulties",
+          "es": "inconvenientes o problemas para hacer algo",
+          "lemma": "dificultad",
+          "pos": "sustantivo femenino plural"
+        },
+        "disponibles": {
+          "word": "disponibles",
+          "meaning": "有空的，可用的",
+          "en": "available",
+          "es": "que está listo para ser utilizado o atendido",
+          "lemma": "disponible",
+          "pos": "adjetivo masculino y femenino plural"
+        },
+        "distancia": {
+          "word": "distancia",
+          "meaning": "远程，距离",
+          "en": "distance",
+          "es": "espacio o lejanía entre cosas o personas",
+          "lemma": "distancia",
+          "pos": "sustantivo femenino singular"
+        },
+        "distinguir": {
+          "word": "distinguir",
+          "meaning": "区分，辨别",
+          "en": "to distinguish",
+          "es": "reconocer una cosa de otra separándola o diferenciándola",
+          "lemma": "distinguir",
+          "pos": "verbo infinitivo"
+        },
+        "documento": {
+          "word": "documento",
+          "meaning": "文件，文档",
+          "en": "document",
+          "es": "escrito que registra información o datos",
+          "lemma": "documento",
+          "pos": "sustantivo masculino singular"
+        },
+        "duda": {
+          "word": "duda",
+          "meaning": "疑问，怀疑",
+          "en": "doubt",
+          "es": "indecisión o falta de certeza sobre algo",
+          "lemma": "duda",
+          "pos": "sustantivo femenino singular"
+        },
+        "durante": {
+          "word": "durante",
+          "meaning": "在...期间",
+          "en": "during",
+          "es": "durante el transcurso de un tiempo",
+          "lemma": "durante",
+          "pos": "preposición"
+        },
+        "ejemplos": {
+          "word": "ejemplos",
+          "meaning": "例子",
+          "en": "examples",
+          "es": "casos concretos que sirven para ilustrar algo",
+          "lemma": "ejemplo",
+          "pos": "sustantivo masculino plural"
+        },
+        "ejercicio": {
+          "word": "ejercicio",
+          "meaning": "练习，演练",
+          "en": "exercise, practice",
+          "es": "actividad o práctica realizada con un fin determinado",
+          "lemma": "ejercicio",
+          "pos": "sustantivo masculino singular"
+        },
+        "empresa": {
+          "word": "empresa",
+          "meaning": "企业，公司",
+          "en": "company, enterprise",
+          "es": "organización dedicada a actividades industriales o mercantiles",
+          "lemma": "empresa",
+          "pos": "sustantivo femenino singular"
+        },
+        "empresas": {
+          "word": "empresas",
+          "meaning": "企业（复数）",
+          "en": "companies, enterprises",
+          "es": "organizaciones dedicadas a actividades industriales o mercantiles",
+          "lemma": "empresa",
+          "pos": "sustantivo femenino plural"
+        },
+        "entonces": {
+          "word": "entonces",
+          "meaning": "那么，因此",
+          "en": "then, so",
+          "es": "en consecuencia o por lo tanto",
+          "lemma": "entonces",
+          "pos": "adverbio"
+        },
+        "entorno": {
+          "word": "entorno",
+          "meaning": "环境",
+          "en": "environment, surroundings",
+          "es": "ambiente o circunstancias que rodean a alguien o algo",
+          "lemma": "entorno",
+          "pos": "sustantivo masculino singular"
+        },
+        "enviarles": {
+          "word": "enviarles",
+          "meaning": "向他们发送",
+          "en": "to send them",
+          "es": "hacer llegar algo a ellos",
+          "lemma": "enviar",
+          "pos": "verbo infinitivo con pronombre"
+        },
+        "equipo": {
+          "word": "equipo",
+          "meaning": "团队，队伍",
+          "en": "team",
+          "es": "grupo de personas organizadas para realizar una tarea",
+          "lemma": "equipo",
+          "pos": "sustantivo masculino singular"
+        },
+        "es": {
+          "word": "es",
+          "meaning": "是",
+          "en": "is",
+          "es": "tercera persona del singular del presente de indicativo del verbo ser",
+          "lemma": "ser",
+          "pos": "verbo copulativo 3ª persona singular presente indicativo"
+        },
+        "especifica": {
+          "word": "especifica",
+          "meaning": "明确规定，具体说明",
+          "en": "specifies",
+          "es": "determina o declara con claridad algo",
+          "lemma": "especificar",
+          "pos": "verbo 3ª persona singular presente indicativo"
+        },
+        "esperar": {
+          "word": "esperar",
+          "meaning": "等待",
+          "en": "to wait, to expect",
+          "es": "permanecer en un sitio hasta que ocurra algo",
+          "lemma": "esperar",
+          "pos": "verbo infinitivo"
+        },
+        "están": {
+          "word": "están",
+          "meaning": "在，处于（复数）",
+          "en": "are",
+          "es": "tercera persona del plural del presente de indicativo del verbo estar",
+          "lemma": "estar",
+          "pos": "verbo auxiliar o copulativo 3ª persona plural presente indicativo"
+        },
+        "explican": {
+          "word": "explican",
+          "meaning": "解释，说明",
+          "en": "explain",
+          "es": "declarar o exponer cualquier materia para que se entienda",
+          "lemma": "explicar",
+          "pos": "verbo 3ª persona plural presente indicativo"
+        },
+        "ficticia": {
+          "word": "ficticia",
+          "meaning": "虚构的",
+          "en": "fictional, fictitious",
+          "es": "que es producto de la imaginación y no real",
+          "lemma": "ficticio",
+          "pos": "adjetivo femenino singular"
+        },
+        "fin": {
+          "word": "fin",
+          "meaning": "目的，尽头",
+          "en": "end, purpose",
+          "es": "meta o propósito con que se hace algo",
+          "lemma": "fin",
+          "pos": "sustantivo masculino singular"
+        },
+        "general": {
+          "word": "general",
+          "meaning": "普遍的，总体的",
+          "en": "general",
+          "es": "común o frecuente, que se extiende a todos",
+          "lemma": "general",
+          "pos": "adjetivo singular"
+        },
+        "grupo": {
+          "word": "grupo",
+          "meaning": "群，组",
+          "en": "group",
+          "es": "conjunto de personas que forman un todo",
+          "lemma": "grupo",
+          "pos": "sustantivo masculino singular"
+        },
+        "habituales": {
+          "word": "habituales",
+          "meaning": "惯常的，通常的",
+          "en": "habitual, usual",
+          "es": "que se hace con frecuencia o por costumbre",
+          "lemma": "habitual",
+          "pos": "adjetivo plural"
+        },
+        "habría": {
+          "word": "habría",
+          "meaning": "会有，本会",
+          "en": "would have",
+          "es": "auxiliar condicional simple del verbo haber",
+          "lemma": "haber",
+          "pos": "verbo auxiliar 3ª persona singular condicional"
+        },
+        "han": {
+          "word": "han",
+          "meaning": "已经（助动词）",
+          "en": "have",
+          "es": "tercera persona del plural del presente de indicativo del verbo haber como auxiliar",
+          "lemma": "haber",
+          "pos": "verbo auxiliar 3ª persona plural presente indicativo"
+        },
+        "identificar": {
+          "word": "identificar",
+          "meaning": "识别，确定",
+          "en": "to identify",
+          "es": "reconocer y determinar la identidad de algo",
+          "lemma": "identificar",
+          "pos": "verbo infinitivo"
+        },
+        "independientemente": {
+          "word": "independientemente",
+          "meaning": "独立地，不论",
+          "en": "independently, regardless",
+          "es": "sin depender de otra cosa o persona",
+          "lemma": "independientemente",
+          "pos": "adverbio"
+        },
+        "información": {
+          "word": "información",
+          "meaning": "信息",
+          "en": "information",
+          "es": "conjunto de datos procesados que informan sobre algo",
+          "lemma": "información",
+          "pos": "sustantivo femenino singular"
+        },
+        "interrupciones": {
+          "word": "interrupciones",
+          "meaning": "中断，打扰",
+          "en": "interruptions",
+          "es": "acciones de interrumpir o cesar temporalmente una actividad",
+          "lemma": "interrupción",
+          "pos": "sustantivo femenino plural"
+        },
+        "introduce": {
+          "word": "introduce",
+          "meaning": "引入，推行",
+          "en": "introduces",
+          "es": "meter o hacer entrar algo nuevo en un ámbito",
+          "lemma": "introducir",
+          "pos": "verbo 3ª persona singular presente indicativo"
+        },
+        "les": {
+          "word": "les",
+          "meaning": "给他们，向他们",
+          "en": "to them",
+          "es": "pronombre personal dativo plural",
+          "lemma": "él",
+          "pos": "pronombre personal 3ª persona plural"
+        },
+        "llevar": {
+          "word": "llevar",
+          "meaning": "耗费，携带",
+          "en": "to take, to carry",
+          "es": "demandar o requerir un tiempo o esfuerzo",
+          "lemma": "llevar",
+          "pos": "verbo infinitivo"
+        },
+        "lo": {
+          "word": "lo",
+          "meaning": "这，那个（中性代词/b. 宾格代词）",
+          "en": "it / what",
+          "es": "pronombre átono de tercera persona o artículo neutro",
+          "lemma": "él",
+          "pos": "pronombre personal átono / artículo neutro"
+        },
+        "lugar": {
+          "word": "lugar",
+          "meaning": "地方，场所",
+          "en": "place, location",
+          "es": "parte o espacio ocupado por algo",
+          "lemma": "lugar",
+          "pos": "sustantivo masculino singular"
+        },
+        "mantener": {
+          "word": "mantener",
+          "meaning": "保持，维持",
+          "en": "to maintain, to keep",
+          "es": "hacer que algo se conserve en su ser o estado",
+          "lemma": "mantener",
+          "pos": "verbo infinitivo"
+        },
+        "mejor": {
+          "word": "mejor",
+          "meaning": "更好的",
+          "en": "better",
+          "es": "que supera a otra cosa en calidad o bondad",
+          "lemma": "mejor",
+          "pos": "adjetivo comparativo singular"
+        },
+        "mensaje": {
+          "word": "mensaje",
+          "meaning": "消息，短信",
+          "en": "message",
+          "es": "recado o comunicación que se envía a alguien",
+          "lemma": "mensaje",
+          "pos": "sustantivo masculino singular"
+        },
+        "mes": {
+          "word": "mes",
+          "meaning": "个月",
+          "en": "month",
+          "es": "cada uno de los doce periodos de tiempo en que se divide el año",
+          "lemma": "mes",
+          "pos": "sustantivo masculino singular"
+        },
+        "miembro": {
+          "word": "miembro",
+          "meaning": "成员",
+          "en": "member",
+          "es": "persona que forma parte de un conjunto o comunidad",
+          "lemma": "miembro",
+          "pos": "sustantivo masculino singular"
+        },
+        "miembros": {
+          "word": "miembros",
+          "meaning": "成员（复数）",
+          "en": "members",
+          "es": "personas que forman parte de un conjunto o comunidad",
+          "lemma": "miembro",
+          "pos": "sustantivo masculino plural"
+        },
+        "modalidad": {
+          "word": "modalidad",
+          "meaning": "形式，模式",
+          "en": "modality, mode",
+          "es": "modo o forma de ser o de realizarse algo",
+          "lemma": "modalidad",
+          "pos": "sustantivo femenino singular"
+        },
+        "momentos": {
+          "word": "momentos",
+          "meaning": "时刻，时间",
+          "en": "moments, times",
+          "es": "porciones breves de tiempo",
+          "lemma": "momento",
+          "pos": "sustantivo masculino plural"
+        },
+        "más": {
+          "word": "más",
+          "meaning": "更，更加",
+          "en": "more",
+          "es": "adverbio de cantidad que indica superioridad",
+          "lemma": "más",
+          "pos": "adverbio"
+        },
+        "necesariamente": {
+          "word": "necesariamente",
+          "meaning": "必然地，必定",
+          "en": "necessarily",
+          "es": "de modo forzoso e inevitable",
+          "lemma": "necesariamente",
+          "pos": "adverbio"
+        },
+        "necesario": {
+          "word": "necesario",
+          "meaning": "必要的",
+          "en": "necessary",
+          "es": "indispensable para algo",
+          "lemma": "necesario",
+          "pos": "adjetivo masculino singular"
+        },
+        "ni": {
+          "word": "ni",
+          "meaning": "也不",
+          "en": "nor, neither",
+          "es": "conjunción negativa empleada para coordinar frases",
+          "lemma": "ni",
+          "pos": "conjunción"
+        },
+        "obstante": {
+          "word": "obstante",
+          "meaning": "然而，不过（与no obstante连用）",
+          "en": "however",
+          "es": "con valor adversativo en la locución no obstante",
+          "lemma": "obstante",
+          "pos": "preposición / participio"
+        },
+        "ocurrir": {
+          "word": "ocurrir",
+          "meaning": "发生",
+          "en": "to occur, to happen",
+          "es": "suceder o acontecer un hecho",
+          "lemma": "ocurrir",
+          "pos": "verbo infinitivo"
+        },
+        "oficina": {
+          "word": "oficina",
+          "meaning": "办公室",
+          "en": "office",
+          "es": "local destinado a trabajo administrativo",
+          "lemma": "oficina",
+          "pos": "sustantivo femenino singular"
+        },
+        "opiniones": {
+          "word": "opiniones",
+          "meaning": "意见，看法",
+          "en": "opinions",
+          "es": "juicios o conceptos que se tienen sobre algo",
+          "lemma": "opinión",
+          "pos": "sustantivo femenino plural"
+        },
+        "organización": {
+          "word": "organización",
+          "meaning": "组织，安排",
+          "en": "organization",
+          "es": "disposición o estructura de los elementos de un todo",
+          "lemma": "organización",
+          "pos": "sustantivo femenino singular"
+        },
+        "organizativos": {
+          "word": "organizativos",
+          "meaning": "组织的，编制的",
+          "en": "organizational",
+          "es": "relativo a la organización",
+          "lemma": "organizativo",
+          "pos": "adjetivo masculino plural"
+        },
+        "otra": {
+          "word": "otra",
+          "meaning": "另一个",
+          "en": "other",
+          "es": "persona o cosa diferente de la que se habla",
+          "lemma": "otro",
+          "pos": "pronambre indefinido femenino singular"
+        },
+        "otros": {
+          "word": "otros",
+          "meaning": "其他人",
+          "en": "others",
+          "es": "otras personas o cosas diferentes",
+          "lemma": "otro",
+          "pos": "pronombre indefinido masculino plural"
+        },
+        "parte": {
+          "word": "parte",
+          "meaning": "部分",
+          "en": "part",
+          "es": "porción de un todo",
+          "lemma": "parte",
+          "pos": "sustantivo femenino singular"
+        },
+        "participación": {
+          "word": "participación",
+          "meaning": "参与",
+          "en": "participation",
+          "es": "acción de participar",
+          "lemma": "participación",
+          "pos": "sustantivo femenino singular"
+        },
+        "participantes": {
+          "word": "participantes",
+          "meaning": "参与者",
+          "en": "participants",
+          "es": "personas que participan en algo",
+          "lemma": "participante",
+          "pos": "sustantivo común plural"
+        },
+        "perdido": {
+          "word": "perdido",
+          "meaning": "失去的",
+          "en": "lost",
+          "es": "que se ha dejado de tener",
+          "lemma": "perder",
+          "pos": "participio masculino singular"
+        },
+        "permite": {
+          "word": "permite",
+          "meaning": "允许",
+          "en": "allows",
+          "es": "hacer posible algo",
+          "lemma": "permitir",
+          "pos": "verbo presente de indicativo 3ª persona singular"
+        },
+        "permitido": {
+          "word": "permitido",
+          "meaning": "允许的",
+          "en": "allowed",
+          "es": "que está consentido o autorizado",
+          "lemma": "permitir",
+          "pos": "participio masculino singular"
+        },
+        "personas": {
+          "word": "personas",
+          "meaning": "人",
+          "en": "people",
+          "es": "individuos de la especie humana",
+          "lemma": "persona",
+          "pos": "sustantivo femenino plural"
+        },
+        "podría": {
+          "word": "podría",
+          "meaning": "可能",
+          "en": "could",
+          "es": "expresa posibilidad de realizar una acción",
+          "lemma": "poder",
+          "pos": "verbo condicional simple 3ª persona singular"
+        },
+        "ponen": {
+          "word": "ponen",
+          "meaning": "放置，展现",
+          "en": "put",
+          "es": "colocar o manifestar algo",
+          "lemma": "poner",
+          "pos": "verbo presente de indicativo 3ª persona plural"
+        },
+        "por": {
+          "word": "por",
+          "meaning": "由，通过，为了",
+          "en": "by, for",
+          "es": "indica causa, medio o agente",
+          "lemma": "por",
+          "pos": "preposición"
+        },
+        "posibilidad": {
+          "word": "posibilidad",
+          "meaning": "可能性",
+          "en": "possibility",
+          "es": "aptitud o potencia para hacer algo",
+          "lemma": "posibilidad",
+          "pos": "sustantivo femenino singular"
+        },
+        "positivamente": {
+          "word": "positivamente",
+          "meaning": "积极地",
+          "en": "positively",
+          "es": "de manera favorable",
+          "lemma": "positivamente",
+          "pos": "adverbio de modo"
+        },
+        "presencial": {
+          "word": "presencial",
+          "meaning": "现场的",
+          "en": "in-person",
+          "es": "que se realiza con la presencia física",
+          "lemma": "presencial",
+          "pos": "adjetivo de una terminación singular"
+        },
+        "pretende": {
+          "word": "pretende",
+          "meaning": "企图，打算",
+          "en": "intends",
+          "es": "tener el propósito de hacer algo",
+          "lemma": "pretender",
+          "pos": "verbo presente de indicativo 3ª persona singular"
+        },
+        "principio": {
+          "word": "principio",
+          "meaning": "开始",
+          "en": "beginning",
+          "es": "primer momento de un período",
+          "lemma": "principio",
+          "pos": "sustantivo masculino singular"
+        },
+        "probar": {
+          "word": "probar",
+          "meaning": "尝试",
+          "en": "to test, to try",
+          "es": "intentar o experimentar algo",
+          "lemma": "probar",
+          "pos": "verbo en infinitivo"
+        },
+        "problemas": {
+          "word": "problemas",
+          "meaning": "问题",
+          "en": "problems",
+          "es": "cuestiones que se deben solucionar",
+          "lemma": "problema",
+          "pos": "sustantivo masculino plural"
+        },
+        "productividad": {
+          "word": "productividad",
+          "meaning": "生产力",
+          "en": "productivity",
+          "es": "capacidad de producción",
+          "lemma": "productividad",
+          "pos": "sustantivo femenino singular"
+        },
+        "propias": {
+          "word": "propias",
+          "meaning": "自身的",
+          "en": "own",
+          "es": "pertenecientes a alguien o características de algo",
+          "lemma": "propio",
+          "pos": "adjetivo femenino plural"
+        },
+        "propósito": {
+          "word": "propósito",
+          "meaning": "目的",
+          "en": "purpose",
+          "es": "objetivo o intención de hacer algo",
+          "lemma": "propósito",
+          "pos": "sustantivo masculino singular"
+        },
+        "prueba": {
+          "word": "prueba",
+          "meaning": "测试",
+          "en": "test",
+          "es": "experimento para comprobar el funcionamiento de algo",
+          "lemma": "prueba",
+          "pos": "sustantivo femenino singular"
+        },
+        "puede": {
+          "word": "puede",
+          "meaning": "能够",
+          "en": "can",
+          "es": "tener la capacidad o facultad de hacer algo",
+          "lemma": "poder",
+          "pos": "verbo presente de indicativo 3ª persona singular"
+        },
+        "que": {
+          "word": "que",
+          "meaning": "引导词/代词：哪个，什么，各项连词",
+          "en": "that, which, who",
+          "es": "pronombre relativo o conjunción",
+          "lemma": "que",
+          "pos": "conjunción / pronombre relativo"
+        },
+        "quién": {
+          "word": "quién",
+          "meaning": "谁",
+          "en": "who",
+          "es": "pronombre interrogativo o exclamativo de persona",
+          "lemma": "quién",
+          "pos": "pronombre interrogativo singular"
+        },
+        "qué": {
+          "word": "qué",
+          "meaning": "什么",
+          "en": "what",
+          "es": "pronombre interrogativo para inanimados",
+          "lemma": "qué",
+          "pos": "pronombre interrogativo / exclamativo"
+        },
+        "realizar": {
+          "word": "realizar",
+          "meaning": "执行，进行",
+          "en": "to carry out",
+          "es": "efectuar o hacer una acción",
+          "lemma": "realizar",
+          "pos": "verbo en infinitivo"
+        },
+        "reducir": {
+          "word": "reducir",
+          "meaning": "减少",
+          "en": "to reduce",
+          "es": "disminuir la cantidad o tamaño",
+          "lemma": "reducir",
+          "pos": "verbo en infinitivo"
+        },
+        "registrar": {
+          "word": "registrar",
+          "meaning": "记录",
+          "en": "to record",
+          "es": "anotar datos para tener constancia de ellos",
+          "lemma": "registrar",
+          "pos": "verbo en infinitivo"
+        },
+        "relieve": {
+          "word": "relieve",
+          "meaning": "突显",
+          "en": "relief, prominence",
+          "es": "importancia o notoriedad que se da a algo",
+          "lemma": "relieve",
+          "pos": "sustantivo masculino singular"
+        },
+        "requieran": {
+          "word": "requieran",
+          "meaning": "需要",
+          "en": "require",
+          "es": "necesitar algo",
+          "lemma": "requerir",
+          "pos": "verbo presente de subjuntivo 3ª persona plural"
+        },
+        "reserva": {
+          "word": "reserva",
+          "meaning": "预留",
+          "en": "reserves, sets aside",
+          "es": "guardar algo para el futuro",
+          "lemma": "reservar",
+          "pos": "verbo presente de indicativo 3ª persona singular"
+        },
+        "resolver": {
+          "word": "resolver",
+          "meaning": "解决",
+          "en": "to solve",
+          "es": "encontrar una solución a un problema",
+          "lemma": "resolver",
+          "pos": "verbo en infinitivo"
+        },
+        "responsabilidades": {
+          "word": "responsabilidades",
+          "meaning": "责任",
+          "en": "responsibilities",
+          "es": "obligaciones de una persona",
+          "lemma": "responsabilidad",
+          "pos": "sustantivo femenino plural"
+        },
+        "respuesta": {
+          "word": "respuesta",
+          "meaning": "回答",
+          "en": "response",
+          "es": "contestación a una pregunta o duda",
+          "lemma": "respuesta",
+          "pos": "sustantivo femenino singular"
+        },
+        "resto": {
+          "word": "resto",
+          "meaning": "其余",
+          "en": "rest, remainder",
+          "es": "aquello que queda de un todo",
+          "lemma": "resto",
+          "pos": "sustantivo masculino singular"
+        },
+        "reuniones": {
+          "word": "reuniones",
+          "meaning": "会议",
+          "en": "meetings",
+          "es": "agrupación de personas para tratar un asunto",
+          "lemma": "reunión",
+          "pos": "sustantivo femenino plural"
+        },
+        "saben": {
+          "word": "saben",
+          "meaning": "知道",
+          "en": "know",
+          "es": "tener conocimiento de algo",
+          "lemma": "saber",
+          "pos": "verbo presente de indicativo 3ª persona plural"
+        },
+        "se": {
+          "word": "se",
+          "meaning": "自己，被动词标志",
+          "en": "reflexive pronoun",
+          "es": "pronombre personal átono reflexivo o impersonal",
+          "lemma": "él / se",
+          "pos": "pronombre átono"
+        },
+        "sea": {
+          "word": "sea",
+          "meaning": "是",
+          "en": "be",
+          "es": "forma del verbo ser",
+          "lemma": "ser",
+          "pos": "verbo presente de subjuntivo 3ª persona singular"
+        },
+        "semanales": {
+          "word": "semanales",
+          "meaning": "每周的",
+          "en": "weekly",
+          "es": "que ocurre cada semana",
+          "lemma": "semanal",
+          "pos": "adjetivo plural"
+        },
+        "señalan": {
+          "word": "señalan",
+          "meaning": "指出",
+          "en": "point out",
+          "es": "llamar la atención sobre algo o indicar",
+          "lemma": "señalar",
+          "pos": "verbo presente de indicativo 3ª persona plural"
+        },
+        "si": {
+          "word": "si",
+          "meaning": "如果",
+          "en": "if",
+          "es": "conjunción condicional",
+          "lemma": "si",
+          "pos": "conjunción"
+        },
+        "siempre": {
+          "word": "siempre",
+          "meaning": "总是",
+          "en": "always",
+          "es": "en todo momento",
+          "lemma": "siempre",
+          "pos": "adverbio de tiempo"
+        },
+        "simultánea": {
+          "word": "simultánea",
+          "meaning": "同时的",
+          "en": "simultaneous",
+          "es": "que ocurre al mismo tiempo",
+          "lemma": "simultáneo",
+          "pos": "adjetivo femenino singular"
+        },
+        "sino": {
+          "word": "sino",
+          "meaning": "而是",
+          "en": "but rather",
+          "es": "introduce un contraste frente a una negación previa",
+          "lemma": "sino",
+          "pos": "conjunción adversativa"
+        },
+        "situaciones": {
+          "word": "situaciones",
+          "meaning": "情况",
+          "en": "situations",
+          "es": "circunstancias en las que se encuentra alguien",
+          "lemma": "situación",
+          "pos": "sustantivo femenino plural"
+        },
+        "suficientemente": {
+          "word": "suficientemente",
+          "meaning": "足够地",
+          "en": "sufficiently",
+          "es": "en la cantidad o grado necesario",
+          "lemma": "suficiente",
+          "pos": "adverbio"
+        },
+        "superior": {
+          "word": "superior",
+          "meaning": "更高明的，优于……的",
+          "en": "superior",
+          "es": "más alto o mejor en calidad",
+          "lemma": "superior",
+          "pos": "adjetivo"
+        },
+        "sus": {
+          "word": "sus",
+          "meaning": "他们的，它们的，您的",
+          "en": "their / your",
+          "es": "de ellos, de ellas o de usted",
+          "lemma": "su",
+          "pos": "adjetivo posesivo plural"
+        },
+        "también": {
+          "word": "también",
+          "meaning": "也",
+          "en": "also / too",
+          "es": "igualmente o de la misma manera",
+          "lemma": "también",
+          "pos": "adverbio"
+        },
+        "tareas": {
+          "word": "tareas",
+          "meaning": "任务",
+          "en": "tasks",
+          "es": "obras o trabajos que deben hacerse",
+          "lemma": "tarea",
+          "pos": "sustantivo femenino plural"
+        },
+        "tener": {
+          "word": "tener",
+          "meaning": "有，必须",
+          "en": "to have",
+          "es": "poseer o mantener algo",
+          "lemma": "tener",
+          "pos": "verbo infinitivo"
+        },
+        "terminar": {
+          "word": "terminar",
+          "meaning": "结束，完成",
+          "en": "to finish",
+          "es": "llegar al final de algo o concluirlo",
+          "lemma": "terminar",
+          "pos": "verbo infinitivo"
+        },
+        "tiempo": {
+          "word": "tiempo",
+          "meaning": "时间",
+          "en": "time",
+          "es": "duración de las cosas sujetas al cambio",
+          "lemma": "tiempo",
+          "pos": "sustantivo masculino singular"
+        },
+        "tipo": {
+          "word": "tipo",
+          "meaning": "种类",
+          "en": "type / kind",
+          "es": "clase o modelo de algo",
+          "lemma": "tipo",
+          "pos": "sustantivo masculino singular"
+        },
+        "todas": {
+          "word": "todas",
+          "meaning": "所有，全部（阴性复数）",
+          "en": "all",
+          "es": "cada una de las personas o cosas del grupo",
+          "lemma": "todo",
+          "pos": "adjetivo / pronombre indefinido femenino plural"
+        },
+        "tomar": {
+          "word": "tomar",
+          "meaning": "做出（决定），拿，取",
+          "en": "to make / to take",
+          "es": "adoptar una decisión o asir algo",
+          "lemma": "tomar",
+          "pos": "verbo infinitivo"
+        },
+        "trabajador": {
+          "word": "trabajador",
+          "meaning": "员工，工人",
+          "en": "worker",
+          "es": "persona que realiza un trabajo a cambio de un salario",
+          "lemma": "trabajador",
+          "pos": "sustantivo masculino singular"
+        },
+        "trabaje": {
+          "word": "trabaje",
+          "meaning": "工作（虚拟式现在时第三人称单数）",
+          "en": "works (subjunctive)",
+          "es": "forma del verbo trabajar en modo subjuntivo",
+          "lemma": "trabajar",
+          "pos": "verbo presente de subjuntivo 3ª persona singular"
+        },
+        "trabajo": {
+          "word": "trabajo",
+          "meaning": "工作",
+          "en": "work",
+          "es": "actividad humana productiva",
+          "lemma": "trabajo",
+          "pos": "sustantivo masculino singular"
+        },
+        "valoran": {
+          "word": "valoran",
+          "meaning": "评价，重视",
+          "en": "they value",
+          "es": "apreciar o estimar el valor de algo",
+          "lemma": "valorar",
+          "pos": "verbo presente de indicativo 3ª persona plural"
+        },
+        "varias": {
+          "word": "varias",
+          "meaning": "几个，数个（阴性复数）",
+          "en": "several",
+          "es": "más de uno o dos pero sin llegar a ser muchos",
+          "lemma": "vario",
+          "pos": "adjetivo indefinido femenino plural"
+        },
+        "varios": {
+          "word": "varios",
+          "meaning": "几个，数个（阳性复数）",
+          "en": "several",
+          "es": "más de uno o dos pero sin llegar a ser muchos",
+          "lemma": "vario",
+          "pos": "adjetivo indefinido masculino plural"
+        }
+      },
+      "dict": {
+        "y": "和",
+        "o": "或者",
+        "sí": "是的；对",
+        "sin": "没有；不……",
+        "ocho": "八",
+        "de": "的；从；用于固定搭配",
+        "a": "向；到；在（时间）；引出补语",
+        "en": "在；用；处于",
+        "no": "不；没有；不是",
+        "el": "阳性单数定冠词",
+        "la": "阴性定冠词；她/它（直接宾语代词）",
+        "las": "阴性复数定冠词；她们/它们（直接宾语）",
+        "los": "阳性复数定冠词；他们/它们（直接宾语）",
+        "un": "一个；某个",
+        "una": "一个；某个（阴性）",
+        "actuar": "采取行动",
+        "acuerda": "商定，约定",
+        "adapta": "适合，适应",
+        "al": "到……，向……（a + el）",
+        "algo": "某事，某些东西",
+        "algunos": "一些，某些",
+        "aplicable": "可应用的，适用的",
+        "aumento": "增加，提高",
+        "averiguar": "弄清楚，了解",
+        "breve": "简短的，短暂的",
+        "cada": "每个，各",
+        "cambios": "变化，改变",
+        "casa": "家，住所",
+        "claras": "清晰的，明确的",
+        "coincidencia": "巧合，同时发生，共同在场",
+        "compañeros": "同事，同伴",
+        "compleja": "复杂的",
+        "común": "共同的，公共的",
+        "con": "用，与，和",
+        "concentrarse": "集中注意力",
+        "conclusión": "结论",
+        "concretos": "具体的",
+        "consultar": "咨询，请教",
+        "convendría": "应该，适宜（条件式）",
+        "conversación": "对话，交谈",
+        "convertir": "变成，转化",
+        "conviene": "适宜，应当",
+        "cuando": "当……时",
+        "cuándo": "什么时候（疑问词）",
+        "dar": "给予，认定（dar por demostrado）",
+        "debe": "必须，应当",
+        "decide": "决定",
+        "decisiones": "决定，抉择",
+        "dedicado": "投入的，专注的，花在……上的",
+        "del": "……的（de + el）",
+        "demostrado": "已被证明的",
+        "demostrar": "证明，证实",
+        "dependen": "取决于，依赖于",
+        "describen": "描述，形容",
+        "desde": "从……起，从……出发",
+        "desplazamientos": "通勤，移动",
+        "determinadas": "特定的，确定的",
+        "dificultades": "困难，难题",
+        "disponibles": "有空的，可用的",
+        "distancia": "远程，距离",
+        "distinguir": "区分，辨别",
+        "documento": "文件，文档",
+        "duda": "疑问，怀疑",
+        "durante": "在...期间",
+        "ejemplos": "例子",
+        "ejercicio": "练习，演练",
+        "empresa": "企业，公司",
+        "empresas": "企业（复数）",
+        "entonces": "那么，因此",
+        "entorno": "环境",
+        "enviarles": "向他们发送",
+        "equipo": "团队，队伍",
+        "es": "是",
+        "especifica": "明确规定，具体说明",
+        "esperar": "等待",
+        "están": "在，处于（复数）",
+        "explican": "解释，说明",
+        "ficticia": "虚构的",
+        "fin": "目的，尽头",
+        "general": "普遍的，总体的",
+        "grupo": "群，组",
+        "habituales": "惯常的，通常的",
+        "habría": "会有，本会",
+        "han": "已经（助动词）",
+        "identificar": "识别，确定",
+        "independientemente": "独立地，不论",
+        "información": "信息",
+        "interrupciones": "中断，打扰",
+        "introduce": "引入，推行",
+        "les": "给他们，向他们",
+        "llevar": "耗费，携带",
+        "lo": "这，那个（中性代词/b. 宾格代词）",
+        "lugar": "地方，场所",
+        "mantener": "保持，维持",
+        "mejor": "更好的",
+        "mensaje": "消息，短信",
+        "mes": "个月",
+        "miembro": "成员",
+        "miembros": "成员（复数）",
+        "modalidad": "形式，模式",
+        "momentos": "时刻，时间",
+        "más": "更，更加",
+        "necesariamente": "必然地，必定",
+        "necesario": "必要的",
+        "ni": "也不",
+        "obstante": "然而，不过（与no obstante连用）",
+        "ocurrir": "发生",
+        "oficina": "办公室",
+        "opiniones": "意见，看法",
+        "organización": "组织，安排",
+        "organizativos": "组织的，编制的",
+        "otra": "另一个",
+        "otros": "其他人",
+        "parte": "部分",
+        "participación": "参与",
+        "participantes": "参与者",
+        "perdido": "失去的",
+        "permite": "允许",
+        "permitido": "允许的",
+        "personas": "人",
+        "podría": "可能",
+        "ponen": "放置，展现",
+        "por": "由，通过，为了",
+        "posibilidad": "可能性",
+        "positivamente": "积极地",
+        "presencial": "现场的",
+        "pretende": "企图，打算",
+        "principio": "开始",
+        "probar": "尝试",
+        "problemas": "问题",
+        "productividad": "生产力",
+        "propias": "自身的",
+        "propósito": "目的",
+        "prueba": "测试",
+        "puede": "能够",
+        "que": "引导词/代词：哪个，什么，各项连词",
+        "quién": "谁",
+        "qué": "什么",
+        "realizar": "执行，进行",
+        "reducir": "减少",
+        "registrar": "记录",
+        "relieve": "突显",
+        "requieran": "需要",
+        "reserva": "预留",
+        "resolver": "解决",
+        "responsabilidades": "责任",
+        "respuesta": "回答",
+        "resto": "其余",
+        "reuniones": "会议",
+        "saben": "知道",
+        "se": "自己，被动词标志",
+        "sea": "是",
+        "semanales": "每周的",
+        "señalan": "指出",
+        "si": "如果",
+        "siempre": "总是",
+        "simultánea": "同时的",
+        "sino": "而是",
+        "situaciones": "情况",
+        "suficientemente": "足够地",
+        "superior": "更高明的，优于……的",
+        "sus": "他们的，它们的，您的",
+        "también": "也",
+        "tareas": "任务",
+        "tener": "有，必须",
+        "terminar": "结束，完成",
+        "tiempo": "时间",
+        "tipo": "种类",
+        "todas": "所有，全部（阴性复数）",
+        "tomar": "做出（决定），拿，取",
+        "trabajador": "员工，工人",
+        "trabaje": "工作（虚拟式现在时第三人称单数）",
+        "trabajo": "工作",
+        "valoran": "评价，重视",
+        "varias": "几个，数个（阴性复数）",
+        "varios": "几个，数个（阳性复数）"
+      },
+      "library": "core",
+      "core_key": "B2:1",
+      "id": "core-b2-02",
+      "source": {
+        "name": "原创固定课程 · CEFR/PCIC分级参考（非新闻）",
+        "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm",
+        "date": "2026-11-26"
+      },
+      "cover": "covers/culture.svg",
+      "quality": {
+        "rubric": "CEFR/PCIC-inspired; ChatGPT-authored and self-edited; not independently certified",
+        "estimated_level": "B2",
+        "authored": true
+      },
+      "audio": [
+        "audio/core-b2-02/b155d413dc937a6f.mp3",
+        "audio/core-b2-02/8f42a11e4132c293.mp3",
+        "audio/core-b2-02/049ee4c825bd6bff.mp3",
+        "audio/core-b2-02/80a7484781eb7526.mp3",
+        "audio/core-b2-02/85aeb1b892d13512.mp3",
+        "audio/core-b2-02/b1b3ff42d897e936.mp3",
+        "audio/core-b2-02/acefc7b1a65a8078.mp3",
+        "audio/core-b2-02/b645b68520040973.mp3",
+        "audio/core-b2-02/c87ee98b93e72a0e.mp3",
+        "audio/core-b2-02/d3706dfb8ddf96a4.mp3",
+        "audio/core-b2-02/36f0eae8d69a76d4.mp3"
+      ],
+      "curriculum_version": "4.1",
+      "generated_on": "2026-12-24",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24T17:26:34.303260+00:00",
+      "audio_text_sha256": [
+        "c026e92ab910ec2e27d7fe1010a66256535c40b88749d483907ef2e3675d1aea",
+        "a0e3aef8569ec3667da4f355caf7785f6485d3d56e9632045ebd49f7882f3033",
+        "fef8d0cc44014e40d379bbb9f62e35cb2cb4c5dfee2873bfc2d58cd0db64d461",
+        "7418a79b6ba4ce495382bbb31c27930f73364e29ce830281ae9db29323a6bc46",
+        "9c5190e773061d09ed4f3684dff4c6e4e8b19f6ccfdf17f30cd5d20507596288",
+        "3ab88b12dbd28fb824fb72899507d04ca01d410eb2dcdf282e1cf3cd1bc92f65",
+        "595c6ef057fd4bdf86581fb9a566c035444221ce68ba7e0262abffaedfe2c5a1",
+        "ef0d96685ddc325bc5ebd2eece9c9e2ed4ce8c5ea249782573bb745cec7cb960",
+        "450ebec3f43147e791106b375773edb15e6bacf385f5ea9b9e86a6b4092cc23b",
+        "3e41c2df4f27a059d794761bf93e0e8ccfe2bc1139531469e176623bed0bd38c",
+        "d82abc883f41cded73618198bb8b9351a6a209f8012703f51ae491e618ff79d5"
+      ]
+    },
+    {
       "id": "bne-2026",
       "title": "西班牙国家图书馆的宝藏",
       "esTitle": "Los tesoros de la Biblioteca Nacional",
@@ -28177,7 +29892,92 @@
       "votación": "audio/shared/words/d90a98b36537bb4f.mp3",
       "éxito": "audio/shared/words/de826342fbb2bc5b.mp3",
       "única": "audio/shared/words/721efe9282415291.mp3",
-      "únicamente": "audio/shared/words/4c0f4635ce01ff75.mp3"
+      "únicamente": "audio/shared/words/4c0f4635ce01ff75.mp3",
+      "actuar": "audio/shared/words/85b2c01aa40185d9.mp3",
+      "acuerda": "audio/shared/words/8cdd10cf58f00d40.mp3",
+      "adapta": "audio/shared/words/f825217b1f3eccfa.mp3",
+      "aplicable": "audio/shared/words/2905f1079a33b284.mp3",
+      "aumento": "audio/shared/words/aacfb7b8ab669c9d.mp3",
+      "averiguar": "audio/shared/words/e107e38e93a815ce.mp3",
+      "breve": "audio/shared/words/b6fa4d274c56e033.mp3",
+      "claras": "audio/shared/words/ef9a45ad011cece4.mp3",
+      "cambios": "audio/shared/words/fcab0d05c2e7b02c.mp3",
+      "coincidencia": "audio/shared/words/1dd8b21401211fbc.mp3",
+      "compleja": "audio/shared/words/4c274249938aa7ab.mp3",
+      "común": "audio/shared/words/aa9e7a649b57dd10.mp3",
+      "concentrarse": "audio/shared/words/294e54735e778036.mp3",
+      "conclusión": "audio/shared/words/c8534d6d44e2f98e.mp3",
+      "concretos": "audio/shared/words/0471a12615c742ba.mp3",
+      "convertir": "audio/shared/words/f2ef3132080d70e5.mp3",
+      "conviene": "audio/shared/words/995da5d1c02a6b02.mp3",
+      "cuándo": "audio/shared/words/e311c57df6c9a042.mp3",
+      "debe": "audio/shared/words/6ab03c93de35ebf1.mp3",
+      "demostrado": "audio/shared/words/456102dca7dbb48b.mp3",
+      "demostrar": "audio/shared/words/3768470049f15997.mp3",
+      "dependen": "audio/shared/words/aef7bfda045670aa.mp3",
+      "describen": "audio/shared/words/785a46c22a4fc969.mp3",
+      "determinadas": "audio/shared/words/2393af6fe488a8fd.mp3",
+      "desplazamientos": "audio/shared/words/de3b8ced6db5294f.mp3",
+      "distancia": "audio/shared/words/426bdaf2d813f71c.mp3",
+      "documento": "audio/shared/words/edc5f2cc3c95b2a8.mp3",
+      "ejercicio": "audio/shared/words/5c13325c1fda1397.mp3",
+      "duda": "audio/shared/words/382ede078e7d2d9d.mp3",
+      "empresas": "audio/shared/words/df51a73104425a45.mp3",
+      "empresa": "audio/shared/words/307ca7a62478d2e6.mp3",
+      "enviarles": "audio/shared/words/9058f5c4a94494b0.mp3",
+      "esperar": "audio/shared/words/94fb6938513e5380.mp3",
+      "especifica": "audio/shared/words/f6170d4a9f917093.mp3",
+      "explican": "audio/shared/words/f4ec1bd638c549cf.mp3",
+      "ficticia": "audio/shared/words/b965dd9d7f45ffd7.mp3",
+      "general": "audio/shared/words/0feae16d55365acf.mp3",
+      "habituales": "audio/shared/words/5e52a1d94dffc760.mp3",
+      "habría": "audio/shared/words/b197523c2934bfa0.mp3",
+      "identificar": "audio/shared/words/ef9662bfd005414a.mp3",
+      "han": "audio/shared/words/c10688a28512e155.mp3",
+      "independientemente": "audio/shared/words/f0eac35487702325.mp3",
+      "interrupciones": "audio/shared/words/8f0cb46c0c9e4c03.mp3",
+      "introduce": "audio/shared/words/0fee7196f6817d6f.mp3",
+      "miembro": "audio/shared/words/a05bf9fea0d40dd8.mp3",
+      "miembros": "audio/shared/words/52295be0816ae065.mp3",
+      "modalidad": "audio/shared/words/2c831564b246e48d.mp3",
+      "necesariamente": "audio/shared/words/1a9b695c19690602.mp3",
+      "necesario": "audio/shared/words/8fa82203b007e45c.mp3",
+      "ni": "audio/shared/words/4db03a277cfb9ef4.mp3",
+      "ocurrir": "audio/shared/words/20718dabaf34bb1f.mp3",
+      "opiniones": "audio/shared/words/3c601da7d6d22c61.mp3",
+      "oficina": "audio/shared/words/0aec0b5b861e5c31.mp3",
+      "organización": "audio/shared/words/9bc9ebae708bbb5d.mp3",
+      "participación": "audio/shared/words/609eefbe02259b39.mp3",
+      "permitido": "audio/shared/words/ea6760e5bac48317.mp3",
+      "organizativos": "audio/shared/words/230b1f650f1e1665.mp3",
+      "ponen": "audio/shared/words/175400811369a6eb.mp3",
+      "positivamente": "audio/shared/words/a137773d18e83ffd.mp3",
+      "presencial": "audio/shared/words/7bb31e12d221da21.mp3",
+      "pretende": "audio/shared/words/998bd8cb5cc40472.mp3",
+      "propósito": "audio/shared/words/6e570cdc5bf89744.mp3",
+      "productividad": "audio/shared/words/ad6d8cbf59366699.mp3",
+      "prueba": "audio/shared/words/655e786674d9d3e7.mp3",
+      "quién": "audio/shared/words/fbc7949ffd242d75.mp3",
+      "realizar": "audio/shared/words/b03c150fe6fae3c8.mp3",
+      "reducir": "audio/shared/words/a4d1cd4a85d3d093.mp3",
+      "registrar": "audio/shared/words/fe0b2b99bdf70b3b.mp3",
+      "requieran": "audio/shared/words/b7255fe1af62019b.mp3",
+      "resolver": "audio/shared/words/439c3635079b57a6.mp3",
+      "responsabilidades": "audio/shared/words/fcfe53eec71b2579.mp3",
+      "resto": "audio/shared/words/07ae744723357f4f.mp3",
+      "saben": "audio/shared/words/efbcfe197f07b055.mp3",
+      "sea": "audio/shared/words/4a69f19c8c264850.mp3",
+      "semanales": "audio/shared/words/757d0bd5c1845a66.mp3",
+      "señalan": "audio/shared/words/d1b1eb5d1b70799c.mp3",
+      "simultánea": "audio/shared/words/6b5614495eab8e98.mp3",
+      "situaciones": "audio/shared/words/bc33c9ab8e0b92ab.mp3",
+      "superior": "audio/shared/words/fc4d6c9e874c1f12.mp3",
+      "suficientemente": "audio/shared/words/a63f501160c645f3.mp3",
+      "tareas": "audio/shared/words/164142aa05d62444.mp3",
+      "tipo": "audio/shared/words/e103bf13e6d917d3.mp3",
+      "trabajador": "audio/shared/words/d8c56cbaac92891f.mp3",
+      "trabaje": "audio/shared/words/5e97c86f0b582fc7.mp3",
+      "valoran": "audio/shared/words/d673e202a0f52e06.mp3"
     },
     "sentences": {
       "Después voy a una cafetería cerca de la universidad.": "audio/shared/sentences/159a2c64ac779bab.mp3",
@@ -28299,1571 +30099,6 @@
   },
   "audio_recovery_v29": true,
   "teaching_pending": [
-    {
-      "level": "B2",
-      "genre": "report",
-      "title": "课程 B2-02：远程办公与协作如何找到平衡",
-      "esTitle": "Trabajar a distancia sin perder el contacto",
-      "pairs": [
-        [
-          "En una empresa ficticia, un equipo de ocho personas decide probar durante un mes una organización en la que cada trabajador puede realizar parte de sus tareas desde casa.",
-          "在一家虚构的企业中，一个八人团队决定试行一个月的安排，让每名员工可以在家完成部分工作。"
-        ],
-        [
-          "El propósito de la prueba no es demostrar que una modalidad sea necesariamente superior a otra, sino averiguar qué tipo de tareas se adapta mejor a cada entorno.",
-          "试行的目的并非证明某种模式必然优于另一种，而是了解哪类任务更适合不同环境。"
-        ],
-        [
-          "Al principio, varios miembros valoran positivamente la posibilidad de concentrarse sin las interrupciones habituales de la oficina y de reducir el tiempo dedicado a los desplazamientos.",
-          "起初，几名成员认可能够避免办公室常见打扰、集中注意力，并减少通勤时间的机会。"
-        ],
-        [
-          "Otros señalan, no obstante, que resolver una duda breve puede llevar más tiempo cuando no saben si sus compañeros están disponibles o si conviene enviarles un mensaje.",
-          "不过，另一些人指出，如果不知道同事是否有空、是否适合发消息，解决一个简单疑问可能需要更久。"
-        ],
-        [
-          "Con el fin de distinguir las dificultades propias del trabajo a distancia de las que dependen de la organización del equipo, se acuerda registrar algunos ejemplos concretos.",
-          "为了区分远程工作本身的困难和团队组织方式造成的困难，大家约定记录一些具体案例。"
-        ],
-        [
-          "Durante las reuniones semanales, los participantes describen situaciones en las que han perdido tiempo y explican qué información les habría permitido actuar sin tener que esperar una respuesta.",
-          "每周会议中，参加者描述浪费时间的情境，并解释哪些信息本可以让他们无需等回复就采取行动。"
-        ],
-        [
-          "Los ejemplos ponen de relieve que parte de los problemas se debe a que las responsabilidades no están suficientemente claras, algo que también podría ocurrir en la oficina.",
-          "这些例子揭示，部分问题是职责不够清晰造成的，而这在办公室也可能发生。"
-        ],
-        [
-          "El equipo introduce entonces un documento común en el que se especifica quién debe tomar determinadas decisiones y cuándo es necesario consultar al resto de los compañeros.",
-          "团队因此引入一份共享文档，明确谁负责作出某些决定，以及什么时候需要咨询其他同事。"
-        ],
-        [
-          "También reserva momentos de coincidencia presencial, siempre que las tareas requieran una conversación compleja o la participación simultánea de varias personas.",
-          "团队还为需要复杂对话或多人同时参与的任务预留现场共同工作的时间。"
-        ],
-        [
-          "Al terminar la prueba, no se pretende convertir las opiniones de ocho personas en una conclusión aplicable a todas las empresas ni dar por demostrado un aumento general de productividad.",
-          "试行结束时，团队并不打算把八个人的意见变成适用于所有企业的结论，也不想就此认定生产力普遍提高。"
-        ],
-        [
-          "Lo que sí permite el ejercicio es identificar cambios organizativos que convendría mantener, independientemente del lugar desde el que trabaje cada miembro del grupo.",
-          "这次试行确实有助于找出值得保留的组织改进，不论团队成员在哪里工作。"
-        ]
-      ],
-      "grammar": "目标：理解试行方案、证据及其限制。① con el fin de + 原形表示目的；habría permitido 表示对过去的假设性可能。② independientemente de… 与 siempre que + 虚拟式表达条件或不受某因素影响。语块：dar por demostrado 认定已获证明；poner de relieve 揭示；depender de 取决于；adaptarse a 适应。迁移：Explica qué tareas harías desde casa y cuáles reservarías para una reunión presencial; añade una limitación a tu propuesta. 案例为虚构，不是实证研究。",
-      "questions": [
-        {
-          "q": "¿Qué pretende averiguar el equipo con la prueba?",
-          "options": [
-            "Qué tareas se adaptan mejor a cada entorno.",
-            "Que todos los trabajadores son más productivos en casa.",
-            "Cuánto dinero cuesta cerrar la oficina."
-          ],
-          "answer": 0,
-          "evidence": "averiguar qué tipo de tareas se adapta mejor a cada entorno"
-        },
-        {
-          "q": "¿Qué problema organizativo identifican?",
-          "options": [
-            "La empresa carece de ordenadores.",
-            "Las reuniones nunca se celebran.",
-            "Las responsabilidades no están suficientemente claras."
-          ],
-          "answer": 2,
-          "evidence": "parte de los problemas se debe a que las responsabilidades no están suficientemente claras"
-        },
-        {
-          "q": "¿Qué conclusión evita deliberadamente el texto?",
-          "options": [
-            "Reconocer que existen problemas de coordinación.",
-            "Generalizar la experiencia a todas las empresas.",
-            "Proponer documentación compartida."
-          ],
-          "answer": 1,
-          "evidence": "no se pretende convertir las opiniones de ocho personas en una conclusión aplicable a todas las empresas"
-        }
-      ],
-      "course": {
-        "level": "B2",
-        "sequence": 1,
-        "unit": 1,
-        "cycle": 1,
-        "phase": "transfer",
-        "unit_title": "Argument and evidence",
-        "grammar": "concession, condition, subjunctive and hedging",
-        "theme": "remote work and collaboration",
-        "expressions": "siempre que; cabe señalar; no obstante; poner de relieve",
-        "review_expressions": "",
-        "objective": "Reuse earlier targets in a different situation"
-      },
-      "lexicon": {
-        "y": {
-          "meaning": "和",
-          "en": "and",
-          "es": "Une palabras o ideas.",
-          "lemma": "y",
-          "pos": "conjunción"
-        },
-        "o": {
-          "lemma": "o",
-          "pos": "conjunción disyuntiva",
-          "meaning": "或者",
-          "en": "or",
-          "es": "Presenta alternativas."
-        },
-        "sí": {
-          "lemma": "sí",
-          "pos": "adverbio de afirmación",
-          "meaning": "是的；对",
-          "en": "yes",
-          "es": "Expresa una respuesta afirmativa."
-        },
-        "sin": {
-          "lemma": "sin",
-          "pos": "preposición",
-          "meaning": "没有；不……",
-          "en": "without",
-          "es": "Indica ausencia de algo o de una acción."
-        },
-        "ocho": {
-          "lemma": "ocho",
-          "pos": "numeral cardinal",
-          "meaning": "八",
-          "en": "eight",
-          "es": "Número que sigue al siete."
-        },
-        "de": {
-          "lemma": "de",
-          "pos": "preposición",
-          "meaning": "的；从；用于固定搭配",
-          "en": "of; from; in fixed expressions",
-          "es": "Relaciona elementos, indica origen, pertenencia u otras relaciones."
-        },
-        "a": {
-          "lemma": "a",
-          "pos": "preposición",
-          "meaning": "向；到；在（时间）；引出补语",
-          "en": "to; at; marks certain complements",
-          "es": "Indica destino, hora o introduce determinados complementos."
-        },
-        "en": {
-          "lemma": "en",
-          "pos": "preposición",
-          "meaning": "在；用；处于",
-          "en": "in; on; at; by",
-          "es": "Indica lugar, situación, medio u otras relaciones."
-        },
-        "no": {
-          "lemma": "no",
-          "pos": "adverbio de negación",
-          "meaning": "不；没有；不是",
-          "en": "no; not",
-          "es": "Niega una afirmación, acción o idea."
-        },
-        "el": {
-          "lemma": "el",
-          "pos": "artículo determinado masculino singular",
-          "meaning": "阳性单数定冠词",
-          "en": "the",
-          "es": "Determina un nombre masculino singular."
-        },
-        "la": {
-          "lemma": "el / la",
-          "pos": "artículo determinado o pronombre átono femenino",
-          "meaning": "阴性定冠词；她/它（直接宾语代词）",
-          "en": "the; her; it",
-          "es": "Determina un nombre femenino o sustituye un complemento directo femenino."
-        },
-        "las": {
-          "lemma": "el / la",
-          "pos": "artículo determinado o pronombre átono femenino plural",
-          "meaning": "阴性复数定冠词；她们/它们（直接宾语）",
-          "en": "the; them",
-          "es": "Determina nombres femeninos plurales o sustituye un complemento directo femenino plural."
-        },
-        "los": {
-          "lemma": "el",
-          "pos": "artículo determinado o pronombre átono masculino plural",
-          "meaning": "阳性复数定冠词；他们/它们（直接宾语）",
-          "en": "the; them",
-          "es": "Determina nombres masculinos plurales o sustituye un complemento directo masculino plural."
-        },
-        "un": {
-          "lemma": "uno",
-          "pos": "artículo indeterminado masculino singular",
-          "meaning": "一个；某个",
-          "en": "a; one",
-          "es": "Introduce un nombre masculino singular no identificado o indica una unidad."
-        },
-        "una": {
-          "lemma": "uno",
-          "pos": "artículo indeterminado femenino singular",
-          "meaning": "一个；某个（阴性）",
-          "en": "a; one",
-          "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
-        },
-        "actuar": {
-          "word": "actuar",
-          "meaning": "采取行动",
-          "en": "to act",
-          "es": "obrar o proceder de una manera determinada",
-          "lemma": "actuar",
-          "pos": "verbo infinitivo"
-        },
-        "acuerda": {
-          "word": "acuerda",
-          "meaning": "商定，约定",
-          "en": "agrees",
-          "es": "decidir algo de común acuerdo entre varios",
-          "lemma": "acordar",
-          "pos": "verbo presente 3ª persona singular"
-        },
-        "adapta": {
-          "word": "adapta",
-          "meaning": "适合，适应",
-          "en": "adapts",
-          "es": "ajustar una cosa a otra o a una nueva situación",
-          "lemma": "adaptar",
-          "pos": "verbo presente 3ª persona singular"
-        },
-        "al": {
-          "word": "al",
-          "meaning": "到……，向……（a + el）",
-          "en": "to the",
-          "es": "contracción de la preposición a y el artículo el",
-          "lemma": "a",
-          "pos": "contracción gramatical"
-        },
-        "algo": {
-          "word": "algo",
-          "meaning": "某事，某些东西",
-          "en": "something",
-          "es": "cosa indeterminada o no especificada",
-          "lemma": "algo",
-          "pos": "pronombre indefinido"
-        },
-        "algunos": {
-          "word": "algunos",
-          "meaning": "一些，某些",
-          "en": "some",
-          "es": "varias personas o cosas de un conjunto indefinido",
-          "lemma": "alguno",
-          "pos": "adjetivo indefinido masculino plural"
-        },
-        "aplicable": {
-          "word": "aplicable",
-          "meaning": "可应用的，适用的",
-          "en": "applicable",
-          "es": "que se puede aplicar a un caso determinado",
-          "lemma": "aplicable",
-          "pos": "adjetivo masculino singular"
-        },
-        "aumento": {
-          "word": "aumento",
-          "meaning": "增加，提高",
-          "en": "increase",
-          "es": "crecimiento o elevación de algo",
-          "lemma": "aumento",
-          "pos": "sustantivo masculino singular"
-        },
-        "averiguar": {
-          "word": "averiguar",
-          "meaning": "弄清楚，了解",
-          "en": "to find out",
-          "es": "buscar la verdad hasta descubrirla",
-          "lemma": "averiguar",
-          "pos": "verbo infinitivo"
-        },
-        "breve": {
-          "word": "breve",
-          "meaning": "简短的，短暂的",
-          "en": "brief",
-          "es": "de corta duración o extensión",
-          "lemma": "breve",
-          "pos": "adjetivo masculino y femenino singular"
-        },
-        "cada": {
-          "word": "cada",
-          "meaning": "每个，各",
-          "en": "each",
-          "es": "cada uno de los elementos de un conjunto",
-          "lemma": "cada",
-          "pos": "adjetivo determinativo invariable"
-        },
-        "cambios": {
-          "word": "cambios",
-          "meaning": "变化，改变",
-          "en": "changes",
-          "es": "modificaciones o alteraciones de las cosas",
-          "lemma": "cambio",
-          "pos": "sustantivo masculino plural"
-        },
-        "casa": {
-          "word": "casa",
-          "meaning": "家，住所",
-          "en": "home",
-          "es": "lugar donde vive una persona o familia",
-          "lemma": "casa",
-          "pos": "sustantivo femenino singular"
-        },
-        "claras": {
-          "word": "claras",
-          "meaning": "清晰的，明确的",
-          "en": "clear",
-          "es": "fáciles de comprender o percibir",
-          "lemma": "claro",
-          "pos": "adjetivo femenino plural"
-        },
-        "coincidencia": {
-          "word": "coincidencia",
-          "meaning": "巧合，同时发生，共同在场",
-          "en": "coincidence / overlap",
-          "es": "hecho de coincidir en lugar, tiempo o ideas",
-          "lemma": "coincidencia",
-          "pos": "sustantivo femenino singular"
-        },
-        "compañeros": {
-          "word": "compañeros",
-          "meaning": "同事，同伴",
-          "en": "colleagues",
-          "es": "personas que trabajan con otras en una misma actividad",
-          "lemma": "compañero",
-          "pos": "sustantivo masculino plural"
-        },
-        "compleja": {
-          "word": "compleja",
-          "meaning": "复杂的",
-          "en": "complex",
-          "es": "que se compone de elementos diversos y difíciles de entender",
-          "lemma": "complejo",
-          "pos": "adjetivo femenino singular"
-        },
-        "común": {
-          "word": "común",
-          "meaning": "共同的，公共的",
-          "en": "common",
-          "es": "que pertenece o se extiende a varios",
-          "lemma": "común",
-          "pos": "adjetivo masculino y femenino singular"
-        },
-        "con": {
-          "word": "con",
-          "meaning": "用，与，和",
-          "en": "with",
-          "es": "indica compañía o el medio que se usa para algo",
-          "lemma": "con",
-          "pos": "preposición"
-        },
-        "concentrarse": {
-          "word": "concentrarse",
-          "meaning": "集中注意力",
-          "en": "to concentrate",
-          "es": "fijar la atención intensamente en algo",
-          "lemma": "concentrarse",
-          "pos": "verbo pronominal infinitivo"
-        },
-        "conclusión": {
-          "word": "conclusión",
-          "meaning": "结论",
-          "en": "conclusion",
-          "es": "resultado al que se llega después de un razonamiento",
-          "lemma": "conclusión",
-          "pos": "sustantivo femenino singular"
-        },
-        "concretos": {
-          "word": "concretos",
-          "meaning": "具体的",
-          "en": "concrete",
-          "es": "preciso, determinado, sin rodeos",
-          "lemma": "concreto",
-          "pos": "adjetivo masculino plural"
-        },
-        "consultar": {
-          "word": "consultar",
-          "meaning": "咨询，请教",
-          "en": "to consult",
-          "es": "pedir opinión o consejo a alguien",
-          "lemma": "consultar",
-          "pos": "verbo infinitivo"
-        },
-        "convendría": {
-          "word": "convendría",
-          "meaning": "应该，适宜（条件式）",
-          "en": "it would be advisable",
-          "es": "sería útil, conveniente o oportuno",
-          "lemma": "convenir",
-          "pos": "verbo condicional 3ª persona singular"
-        },
-        "conversación": {
-          "word": "conversación",
-          "meaning": "对话，交谈",
-          "en": "conversation",
-          "es": "plática o diálogo entre dos o más personas",
-          "lemma": "conversación",
-          "pos": "sustantivo femenino singular"
-        },
-        "convertir": {
-          "word": "convertir",
-          "meaning": "变成，转化",
-          "en": "to turn into",
-          "es": "hacer que una cosa se transforme en otra distinta",
-          "lemma": "convertir",
-          "pos": "verbo infinitivo"
-        },
-        "conviene": {
-          "word": "conviene",
-          "meaning": "适宜，应当",
-          "en": "it is advisable",
-          "es": "resulta útil, oportuno o beneficioso",
-          "lemma": "convenir",
-          "pos": "verbo presente 3ª persona singular"
-        },
-        "cuando": {
-          "word": "cuando",
-          "meaning": "当……时",
-          "en": "when",
-          "es": "en el tiempo en que ocurre algo",
-          "lemma": "cuando",
-          "pos": "adverbio de tiempo / conjunción"
-        },
-        "cuándo": {
-          "word": "cuándo",
-          "meaning": "什么时候（疑问词）",
-          "en": "when (interrogative)",
-          "es": "adverbio interrogativo o exclamativo de tiempo",
-          "lemma": "cuándo",
-          "pos": "adverbio interrogativo"
-        },
-        "dar": {
-          "word": "dar",
-          "meaning": "给予，认定（dar por demostrado）",
-          "en": "to give / to consider",
-          "es": "otorgar, conceder o considerar algo de un modo",
-          "lemma": "dar",
-          "pos": "verbo infinitivo"
-        },
-        "debe": {
-          "word": "debe",
-          "meaning": "必须，应当",
-          "en": "must / should",
-          "es": "indica obligación o necesidad de hacer algo",
-          "lemma": "deber",
-          "pos": "verbo presente 3ª persona singular"
-        },
-        "decide": {
-          "word": "decide",
-          "meaning": "决定",
-          "en": "decides",
-          "es": "tomar una resolución definitiva sobre algo",
-          "lemma": "decidir",
-          "pos": "verbo presente 3ª persona singular"
-        },
-        "decisiones": {
-          "word": "decisiones",
-          "meaning": "决定，抉择",
-          "en": "decisions",
-          "es": "resoluciones que se toman sobre algo",
-          "lemma": "decisión",
-          "pos": "sustantivo femenino plural"
-        },
-        "dedicado": {
-          "word": "dedicado",
-          "meaning": "投入的，专注的，花在……上的",
-          "en": "spent / dedicated",
-          "es": "destinado a un fin o tiempo determinado",
-          "lemma": "dedicar",
-          "pos": "participio adjetivo masculino singular"
-        },
-        "del": {
-          "word": "del",
-          "meaning": "……的（de + el）",
-          "en": "of the",
-          "es": "contracción de la preposición de y el artículo el",
-          "lemma": "de",
-          "pos": "contracción gramatical"
-        },
-        "demostrado": {
-          "word": "demostrado",
-          "meaning": "已被证明的",
-          "en": "proven",
-          "es": "que ha quedado claro y evidente con pruebas",
-          "lemma": "demostrar",
-          "pos": "participio adjetivo masculino singular"
-        },
-        "demostrar": {
-          "word": "demostrar",
-          "meaning": "证明，证实",
-          "en": "to demonstrate",
-          "es": "probar que algo es verdad mediante evidencias",
-          "lemma": "demostrar",
-          "pos": "verbo infinitivo"
-        },
-        "dependen": {
-          "word": "dependen",
-          "meaning": "取决于，依赖于",
-          "en": "depend",
-          "es": "estar subordinado a otra cosa para su funcionamiento",
-          "lemma": "depender",
-          "pos": "verbo presente 3ª persona plural"
-        },
-        "describen": {
-          "word": "describen",
-          "meaning": "描述，形容",
-          "en": "describe",
-          "es": "explicar cómo es algo o alguien detalladamente",
-          "lemma": "describir",
-          "pos": "verbo presente 3ª persona plural"
-        },
-        "desde": {
-          "word": "desde",
-          "meaning": "从……起，从……出发",
-          "en": "from",
-          "es": "indica el punto de origen en el espacio o tiempo",
-          "lemma": "desde",
-          "pos": "preposición"
-        },
-        "desplazamientos": {
-          "word": "desplazamientos",
-          "meaning": "通勤，移动",
-          "en": "travel / commutes",
-          "es": "acción de trasladarse de un lugar a otro",
-          "lemma": "desplazamiento",
-          "pos": "sustantivo masculino plural"
-        },
-        "determinadas": {
-          "word": "determinadas",
-          "meaning": "特定的，确定的",
-          "en": "certain / specific",
-          "es": "fijadas o establecidas de modo preciso",
-          "lemma": "determinado",
-          "pos": "adjetivo femenino plural"
-        },
-        "dificultades": {
-          "word": "dificultades",
-          "meaning": "困难，难题",
-          "en": "difficulties",
-          "es": "inconvenientes o problemas para hacer algo",
-          "lemma": "dificultad",
-          "pos": "sustantivo femenino plural"
-        },
-        "disponibles": {
-          "word": "disponibles",
-          "meaning": "有空的，可用的",
-          "en": "available",
-          "es": "que está listo para ser utilizado o atendido",
-          "lemma": "disponible",
-          "pos": "adjetivo masculino y femenino plural"
-        },
-        "distancia": {
-          "word": "distancia",
-          "meaning": "远程，距离",
-          "en": "distance",
-          "es": "espacio o lejanía entre cosas o personas",
-          "lemma": "distancia",
-          "pos": "sustantivo femenino singular"
-        },
-        "distinguir": {
-          "word": "distinguir",
-          "meaning": "区分，辨别",
-          "en": "to distinguish",
-          "es": "reconocer una cosa de otra separándola o diferenciándola",
-          "lemma": "distinguir",
-          "pos": "verbo infinitivo"
-        },
-        "documento": {
-          "word": "documento",
-          "meaning": "文件，文档",
-          "en": "document",
-          "es": "escrito que registra información o datos",
-          "lemma": "documento",
-          "pos": "sustantivo masculino singular"
-        },
-        "duda": {
-          "word": "duda",
-          "meaning": "疑问，怀疑",
-          "en": "doubt",
-          "es": "indecisión o falta de certeza sobre algo",
-          "lemma": "duda",
-          "pos": "sustantivo femenino singular"
-        },
-        "durante": {
-          "word": "durante",
-          "meaning": "在...期间",
-          "en": "during",
-          "es": "durante el transcurso de un tiempo",
-          "lemma": "durante",
-          "pos": "preposición"
-        },
-        "ejemplos": {
-          "word": "ejemplos",
-          "meaning": "例子",
-          "en": "examples",
-          "es": "casos concretos que sirven para ilustrar algo",
-          "lemma": "ejemplo",
-          "pos": "sustantivo masculino plural"
-        },
-        "ejercicio": {
-          "word": "ejercicio",
-          "meaning": "练习，演练",
-          "en": "exercise, practice",
-          "es": "actividad o práctica realizada con un fin determinado",
-          "lemma": "ejercicio",
-          "pos": "sustantivo masculino singular"
-        },
-        "empresa": {
-          "word": "empresa",
-          "meaning": "企业，公司",
-          "en": "company, enterprise",
-          "es": "organización dedicada a actividades industriales o mercantiles",
-          "lemma": "empresa",
-          "pos": "sustantivo femenino singular"
-        },
-        "empresas": {
-          "word": "empresas",
-          "meaning": "企业（复数）",
-          "en": "companies, enterprises",
-          "es": "organizaciones dedicadas a actividades industriales o mercantiles",
-          "lemma": "empresa",
-          "pos": "sustantivo femenino plural"
-        },
-        "entonces": {
-          "word": "entonces",
-          "meaning": "那么，因此",
-          "en": "then, so",
-          "es": "en consecuencia o por lo tanto",
-          "lemma": "entonces",
-          "pos": "adverbio"
-        },
-        "entorno": {
-          "word": "entorno",
-          "meaning": "环境",
-          "en": "environment, surroundings",
-          "es": "ambiente o circunstancias que rodean a alguien o algo",
-          "lemma": "entorno",
-          "pos": "sustantivo masculino singular"
-        },
-        "enviarles": {
-          "word": "enviarles",
-          "meaning": "向他们发送",
-          "en": "to send them",
-          "es": "hacer llegar algo a ellos",
-          "lemma": "enviar",
-          "pos": "verbo infinitivo con pronombre"
-        },
-        "equipo": {
-          "word": "equipo",
-          "meaning": "团队，队伍",
-          "en": "team",
-          "es": "grupo de personas organizadas para realizar una tarea",
-          "lemma": "equipo",
-          "pos": "sustantivo masculino singular"
-        },
-        "es": {
-          "word": "es",
-          "meaning": "是",
-          "en": "is",
-          "es": "tercera persona del singular del presente de indicativo del verbo ser",
-          "lemma": "ser",
-          "pos": "verbo copulativo 3ª persona singular presente indicativo"
-        },
-        "especifica": {
-          "word": "especifica",
-          "meaning": "明确规定，具体说明",
-          "en": "specifies",
-          "es": "determina o declara con claridad algo",
-          "lemma": "especificar",
-          "pos": "verbo 3ª persona singular presente indicativo"
-        },
-        "esperar": {
-          "word": "esperar",
-          "meaning": "等待",
-          "en": "to wait, to expect",
-          "es": "permanecer en un sitio hasta que ocurra algo",
-          "lemma": "esperar",
-          "pos": "verbo infinitivo"
-        },
-        "están": {
-          "word": "están",
-          "meaning": "在，处于（复数）",
-          "en": "are",
-          "es": "tercera persona del plural del presente de indicativo del verbo estar",
-          "lemma": "estar",
-          "pos": "verbo auxiliar o copulativo 3ª persona plural presente indicativo"
-        },
-        "explican": {
-          "word": "explican",
-          "meaning": "解释，说明",
-          "en": "explain",
-          "es": "declarar o exponer cualquier materia para que se entienda",
-          "lemma": "explicar",
-          "pos": "verbo 3ª persona plural presente indicativo"
-        },
-        "ficticia": {
-          "word": "ficticia",
-          "meaning": "虚构的",
-          "en": "fictional, fictitious",
-          "es": "que es producto de la imaginación y no real",
-          "lemma": "ficticio",
-          "pos": "adjetivo femenino singular"
-        },
-        "fin": {
-          "word": "fin",
-          "meaning": "目的，尽头",
-          "en": "end, purpose",
-          "es": "meta o propósito con que se hace algo",
-          "lemma": "fin",
-          "pos": "sustantivo masculino singular"
-        },
-        "general": {
-          "word": "general",
-          "meaning": "普遍的，总体的",
-          "en": "general",
-          "es": "común o frecuente, que se extiende a todos",
-          "lemma": "general",
-          "pos": "adjetivo singular"
-        },
-        "grupo": {
-          "word": "grupo",
-          "meaning": "群，组",
-          "en": "group",
-          "es": "conjunto de personas que forman un todo",
-          "lemma": "grupo",
-          "pos": "sustantivo masculino singular"
-        },
-        "habituales": {
-          "word": "habituales",
-          "meaning": "惯常的，通常的",
-          "en": "habitual, usual",
-          "es": "que se hace con frecuencia o por costumbre",
-          "lemma": "habitual",
-          "pos": "adjetivo plural"
-        },
-        "habría": {
-          "word": "habría",
-          "meaning": "会有，本会",
-          "en": "would have",
-          "es": "auxiliar condicional simple del verbo haber",
-          "lemma": "haber",
-          "pos": "verbo auxiliar 3ª persona singular condicional"
-        },
-        "han": {
-          "word": "han",
-          "meaning": "已经（助动词）",
-          "en": "have",
-          "es": "tercera persona del plural del presente de indicativo del verbo haber como auxiliar",
-          "lemma": "haber",
-          "pos": "verbo auxiliar 3ª persona plural presente indicativo"
-        },
-        "identificar": {
-          "word": "identificar",
-          "meaning": "识别，确定",
-          "en": "to identify",
-          "es": "reconocer y determinar la identidad de algo",
-          "lemma": "identificar",
-          "pos": "verbo infinitivo"
-        },
-        "independientemente": {
-          "word": "independientemente",
-          "meaning": "独立地，不论",
-          "en": "independently, regardless",
-          "es": "sin depender de otra cosa o persona",
-          "lemma": "independientemente",
-          "pos": "adverbio"
-        },
-        "información": {
-          "word": "información",
-          "meaning": "信息",
-          "en": "information",
-          "es": "conjunto de datos procesados que informan sobre algo",
-          "lemma": "información",
-          "pos": "sustantivo femenino singular"
-        },
-        "interrupciones": {
-          "word": "interrupciones",
-          "meaning": "中断，打扰",
-          "en": "interruptions",
-          "es": "acciones de interrumpir o cesar temporalmente una actividad",
-          "lemma": "interrupción",
-          "pos": "sustantivo femenino plural"
-        },
-        "introduce": {
-          "word": "introduce",
-          "meaning": "引入，推行",
-          "en": "introduces",
-          "es": "meter o hacer entrar algo nuevo en un ámbito",
-          "lemma": "introducir",
-          "pos": "verbo 3ª persona singular presente indicativo"
-        },
-        "les": {
-          "word": "les",
-          "meaning": "给他们，向他们",
-          "en": "to them",
-          "es": "pronombre personal dativo plural",
-          "lemma": "él",
-          "pos": "pronombre personal 3ª persona plural"
-        },
-        "llevar": {
-          "word": "llevar",
-          "meaning": "耗费，携带",
-          "en": "to take, to carry",
-          "es": "demandar o requerir un tiempo o esfuerzo",
-          "lemma": "llevar",
-          "pos": "verbo infinitivo"
-        },
-        "lo": {
-          "word": "lo",
-          "meaning": "这，那个（中性代词/b. 宾格代词）",
-          "en": "it / what",
-          "es": "pronombre átono de tercera persona o artículo neutro",
-          "lemma": "él",
-          "pos": "pronombre personal átono / artículo neutro"
-        },
-        "lugar": {
-          "word": "lugar",
-          "meaning": "地方，场所",
-          "en": "place, location",
-          "es": "parte o espacio ocupado por algo",
-          "lemma": "lugar",
-          "pos": "sustantivo masculino singular"
-        },
-        "mantener": {
-          "word": "mantener",
-          "meaning": "保持，维持",
-          "en": "to maintain, to keep",
-          "es": "hacer que algo se conserve en su ser o estado",
-          "lemma": "mantener",
-          "pos": "verbo infinitivo"
-        },
-        "mejor": {
-          "word": "mejor",
-          "meaning": "更好的",
-          "en": "better",
-          "es": "que supera a otra cosa en calidad o bondad",
-          "lemma": "mejor",
-          "pos": "adjetivo comparativo singular"
-        },
-        "mensaje": {
-          "word": "mensaje",
-          "meaning": "消息，短信",
-          "en": "message",
-          "es": "recado o comunicación que se envía a alguien",
-          "lemma": "mensaje",
-          "pos": "sustantivo masculino singular"
-        },
-        "mes": {
-          "word": "mes",
-          "meaning": "个月",
-          "en": "month",
-          "es": "cada uno de los doce periodos de tiempo en que se divide el año",
-          "lemma": "mes",
-          "pos": "sustantivo masculino singular"
-        },
-        "miembro": {
-          "word": "miembro",
-          "meaning": "成员",
-          "en": "member",
-          "es": "persona que forma parte de un conjunto o comunidad",
-          "lemma": "miembro",
-          "pos": "sustantivo masculino singular"
-        },
-        "miembros": {
-          "word": "miembros",
-          "meaning": "成员（复数）",
-          "en": "members",
-          "es": "personas que forman parte de un conjunto o comunidad",
-          "lemma": "miembro",
-          "pos": "sustantivo masculino plural"
-        },
-        "modalidad": {
-          "word": "modalidad",
-          "meaning": "形式，模式",
-          "en": "modality, mode",
-          "es": "modo o forma de ser o de realizarse algo",
-          "lemma": "modalidad",
-          "pos": "sustantivo femenino singular"
-        },
-        "momentos": {
-          "word": "momentos",
-          "meaning": "时刻，时间",
-          "en": "moments, times",
-          "es": "porciones breves de tiempo",
-          "lemma": "momento",
-          "pos": "sustantivo masculino plural"
-        },
-        "más": {
-          "word": "más",
-          "meaning": "更，更加",
-          "en": "more",
-          "es": "adverbio de cantidad que indica superioridad",
-          "lemma": "más",
-          "pos": "adverbio"
-        },
-        "necesariamente": {
-          "word": "necesariamente",
-          "meaning": "必然地，必定",
-          "en": "necessarily",
-          "es": "de modo forzoso e inevitable",
-          "lemma": "necesariamente",
-          "pos": "adverbio"
-        },
-        "necesario": {
-          "word": "necesario",
-          "meaning": "必要的",
-          "en": "necessary",
-          "es": "indispensable para algo",
-          "lemma": "necesario",
-          "pos": "adjetivo masculino singular"
-        },
-        "ni": {
-          "word": "ni",
-          "meaning": "也不",
-          "en": "nor, neither",
-          "es": "conjunción negativa empleada para coordinar frases",
-          "lemma": "ni",
-          "pos": "conjunción"
-        },
-        "obstante": {
-          "word": "obstante",
-          "meaning": "然而，不过（与no obstante连用）",
-          "en": "however",
-          "es": "con valor adversativo en la locución no obstante",
-          "lemma": "obstante",
-          "pos": "preposición / participio"
-        },
-        "ocurrir": {
-          "word": "ocurrir",
-          "meaning": "发生",
-          "en": "to occur, to happen",
-          "es": "suceder o acontecer un hecho",
-          "lemma": "ocurrir",
-          "pos": "verbo infinitivo"
-        },
-        "oficina": {
-          "word": "oficina",
-          "meaning": "办公室",
-          "en": "office",
-          "es": "local destinado a trabajo administrativo",
-          "lemma": "oficina",
-          "pos": "sustantivo femenino singular"
-        },
-        "opiniones": {
-          "word": "opiniones",
-          "meaning": "意见，看法",
-          "en": "opinions",
-          "es": "juicios o conceptos que se tienen sobre algo",
-          "lemma": "opinión",
-          "pos": "sustantivo femenino plural"
-        },
-        "organización": {
-          "word": "organización",
-          "meaning": "组织，安排",
-          "en": "organization",
-          "es": "disposición o estructura de los elementos de un todo",
-          "lemma": "organización",
-          "pos": "sustantivo femenino singular"
-        },
-        "organizativos": {
-          "word": "organizativos",
-          "meaning": "组织的，编制的",
-          "en": "organizational",
-          "es": "relativo a la organización",
-          "lemma": "organizativo",
-          "pos": "adjetivo masculino plural"
-        },
-        "otra": {
-          "word": "otra",
-          "meaning": "另一个",
-          "en": "other",
-          "es": "persona o cosa diferente de la que se habla",
-          "lemma": "otro",
-          "pos": "pronambre indefinido femenino singular"
-        },
-        "otros": {
-          "word": "otros",
-          "meaning": "其他人",
-          "en": "others",
-          "es": "otras personas o cosas diferentes",
-          "lemma": "otro",
-          "pos": "pronombre indefinido masculino plural"
-        },
-        "parte": {
-          "word": "parte",
-          "meaning": "部分",
-          "en": "part",
-          "es": "porción de un todo",
-          "lemma": "parte",
-          "pos": "sustantivo femenino singular"
-        },
-        "participación": {
-          "word": "participación",
-          "meaning": "参与",
-          "en": "participation",
-          "es": "acción de participar",
-          "lemma": "participación",
-          "pos": "sustantivo femenino singular"
-        },
-        "participantes": {
-          "word": "participantes",
-          "meaning": "参与者",
-          "en": "participants",
-          "es": "personas que participan en algo",
-          "lemma": "participante",
-          "pos": "sustantivo común plural"
-        },
-        "perdido": {
-          "word": "perdido",
-          "meaning": "失去的",
-          "en": "lost",
-          "es": "que se ha dejado de tener",
-          "lemma": "perder",
-          "pos": "participio masculino singular"
-        },
-        "permite": {
-          "word": "permite",
-          "meaning": "允许",
-          "en": "allows",
-          "es": "hacer posible algo",
-          "lemma": "permitir",
-          "pos": "verbo presente de indicativo 3ª persona singular"
-        },
-        "permitido": {
-          "word": "permitido",
-          "meaning": "允许的",
-          "en": "allowed",
-          "es": "que está consentido o autorizado",
-          "lemma": "permitir",
-          "pos": "participio masculino singular"
-        },
-        "personas": {
-          "word": "personas",
-          "meaning": "人",
-          "en": "people",
-          "es": "individuos de la especie humana",
-          "lemma": "persona",
-          "pos": "sustantivo femenino plural"
-        },
-        "podría": {
-          "word": "podría",
-          "meaning": "可能",
-          "en": "could",
-          "es": "expresa posibilidad de realizar una acción",
-          "lemma": "poder",
-          "pos": "verbo condicional simple 3ª persona singular"
-        },
-        "ponen": {
-          "word": "ponen",
-          "meaning": "放置，展现",
-          "en": "put",
-          "es": "colocar o manifestar algo",
-          "lemma": "poner",
-          "pos": "verbo presente de indicativo 3ª persona plural"
-        },
-        "por": {
-          "word": "por",
-          "meaning": "由，通过，为了",
-          "en": "by, for",
-          "es": "indica causa, medio o agente",
-          "lemma": "por",
-          "pos": "preposición"
-        },
-        "posibilidad": {
-          "word": "posibilidad",
-          "meaning": "可能性",
-          "en": "possibility",
-          "es": "aptitud o potencia para hacer algo",
-          "lemma": "posibilidad",
-          "pos": "sustantivo femenino singular"
-        },
-        "positivamente": {
-          "word": "positivamente",
-          "meaning": "积极地",
-          "en": "positively",
-          "es": "de manera favorable",
-          "lemma": "positivamente",
-          "pos": "adverbio de modo"
-        },
-        "presencial": {
-          "word": "presencial",
-          "meaning": "现场的",
-          "en": "in-person",
-          "es": "que se realiza con la presencia física",
-          "lemma": "presencial",
-          "pos": "adjetivo de una terminación singular"
-        },
-        "pretende": {
-          "word": "pretende",
-          "meaning": "企图，打算",
-          "en": "intends",
-          "es": "tener el propósito de hacer algo",
-          "lemma": "pretender",
-          "pos": "verbo presente de indicativo 3ª persona singular"
-        },
-        "principio": {
-          "word": "principio",
-          "meaning": "开始",
-          "en": "beginning",
-          "es": "primer momento de un período",
-          "lemma": "principio",
-          "pos": "sustantivo masculino singular"
-        },
-        "probar": {
-          "word": "probar",
-          "meaning": "尝试",
-          "en": "to test, to try",
-          "es": "intentar o experimentar algo",
-          "lemma": "probar",
-          "pos": "verbo en infinitivo"
-        },
-        "problemas": {
-          "word": "problemas",
-          "meaning": "问题",
-          "en": "problems",
-          "es": "cuestiones que se deben solucionar",
-          "lemma": "problema",
-          "pos": "sustantivo masculino plural"
-        },
-        "productividad": {
-          "word": "productividad",
-          "meaning": "生产力",
-          "en": "productivity",
-          "es": "capacidad de producción",
-          "lemma": "productividad",
-          "pos": "sustantivo femenino singular"
-        },
-        "propias": {
-          "word": "propias",
-          "meaning": "自身的",
-          "en": "own",
-          "es": "pertenecientes a alguien o características de algo",
-          "lemma": "propio",
-          "pos": "adjetivo femenino plural"
-        },
-        "propósito": {
-          "word": "propósito",
-          "meaning": "目的",
-          "en": "purpose",
-          "es": "objetivo o intención de hacer algo",
-          "lemma": "propósito",
-          "pos": "sustantivo masculino singular"
-        },
-        "prueba": {
-          "word": "prueba",
-          "meaning": "测试",
-          "en": "test",
-          "es": "experimento para comprobar el funcionamiento de algo",
-          "lemma": "prueba",
-          "pos": "sustantivo femenino singular"
-        },
-        "puede": {
-          "word": "puede",
-          "meaning": "能够",
-          "en": "can",
-          "es": "tener la capacidad o facultad de hacer algo",
-          "lemma": "poder",
-          "pos": "verbo presente de indicativo 3ª persona singular"
-        },
-        "que": {
-          "word": "que",
-          "meaning": "引导词/代词：哪个，什么，各项连词",
-          "en": "that, which, who",
-          "es": "pronombre relativo o conjunción",
-          "lemma": "que",
-          "pos": "conjunción / pronombre relativo"
-        },
-        "quién": {
-          "word": "quién",
-          "meaning": "谁",
-          "en": "who",
-          "es": "pronombre interrogativo o exclamativo de persona",
-          "lemma": "quién",
-          "pos": "pronombre interrogativo singular"
-        },
-        "qué": {
-          "word": "qué",
-          "meaning": "什么",
-          "en": "what",
-          "es": "pronombre interrogativo para inanimados",
-          "lemma": "qué",
-          "pos": "pronombre interrogativo / exclamativo"
-        },
-        "realizar": {
-          "word": "realizar",
-          "meaning": "执行，进行",
-          "en": "to carry out",
-          "es": "efectuar o hacer una acción",
-          "lemma": "realizar",
-          "pos": "verbo en infinitivo"
-        },
-        "reducir": {
-          "word": "reducir",
-          "meaning": "减少",
-          "en": "to reduce",
-          "es": "disminuir la cantidad o tamaño",
-          "lemma": "reducir",
-          "pos": "verbo en infinitivo"
-        },
-        "registrar": {
-          "word": "registrar",
-          "meaning": "记录",
-          "en": "to record",
-          "es": "anotar datos para tener constancia de ellos",
-          "lemma": "registrar",
-          "pos": "verbo en infinitivo"
-        },
-        "relieve": {
-          "word": "relieve",
-          "meaning": "突显",
-          "en": "relief, prominence",
-          "es": "importancia o notoriedad que se da a algo",
-          "lemma": "relieve",
-          "pos": "sustantivo masculino singular"
-        },
-        "requieran": {
-          "word": "requieran",
-          "meaning": "需要",
-          "en": "require",
-          "es": "necesitar algo",
-          "lemma": "requerir",
-          "pos": "verbo presente de subjuntivo 3ª persona plural"
-        },
-        "reserva": {
-          "word": "reserva",
-          "meaning": "预留",
-          "en": "reserves, sets aside",
-          "es": "guardar algo para el futuro",
-          "lemma": "reservar",
-          "pos": "verbo presente de indicativo 3ª persona singular"
-        },
-        "resolver": {
-          "word": "resolver",
-          "meaning": "解决",
-          "en": "to solve",
-          "es": "encontrar una solución a un problema",
-          "lemma": "resolver",
-          "pos": "verbo en infinitivo"
-        },
-        "responsabilidades": {
-          "word": "responsabilidades",
-          "meaning": "责任",
-          "en": "responsibilities",
-          "es": "obligaciones de una persona",
-          "lemma": "responsabilidad",
-          "pos": "sustantivo femenino plural"
-        },
-        "respuesta": {
-          "word": "respuesta",
-          "meaning": "回答",
-          "en": "response",
-          "es": "contestación a una pregunta o duda",
-          "lemma": "respuesta",
-          "pos": "sustantivo femenino singular"
-        },
-        "resto": {
-          "word": "resto",
-          "meaning": "其余",
-          "en": "rest, remainder",
-          "es": "aquello que queda de un todo",
-          "lemma": "resto",
-          "pos": "sustantivo masculino singular"
-        },
-        "reuniones": {
-          "word": "reuniones",
-          "meaning": "会议",
-          "en": "meetings",
-          "es": "agrupación de personas para tratar un asunto",
-          "lemma": "reunión",
-          "pos": "sustantivo femenino plural"
-        },
-        "saben": {
-          "word": "saben",
-          "meaning": "知道",
-          "en": "know",
-          "es": "tener conocimiento de algo",
-          "lemma": "saber",
-          "pos": "verbo presente de indicativo 3ª persona plural"
-        },
-        "se": {
-          "word": "se",
-          "meaning": "自己，被动词标志",
-          "en": "reflexive pronoun",
-          "es": "pronombre personal átono reflexivo o impersonal",
-          "lemma": "él / se",
-          "pos": "pronombre átono"
-        },
-        "sea": {
-          "word": "sea",
-          "meaning": "是",
-          "en": "be",
-          "es": "forma del verbo ser",
-          "lemma": "ser",
-          "pos": "verbo presente de subjuntivo 3ª persona singular"
-        },
-        "semanales": {
-          "word": "semanales",
-          "meaning": "每周的",
-          "en": "weekly",
-          "es": "que ocurre cada semana",
-          "lemma": "semanal",
-          "pos": "adjetivo plural"
-        },
-        "señalan": {
-          "word": "señalan",
-          "meaning": "指出",
-          "en": "point out",
-          "es": "llamar la atención sobre algo o indicar",
-          "lemma": "señalar",
-          "pos": "verbo presente de indicativo 3ª persona plural"
-        },
-        "si": {
-          "word": "si",
-          "meaning": "如果",
-          "en": "if",
-          "es": "conjunción condicional",
-          "lemma": "si",
-          "pos": "conjunción"
-        },
-        "siempre": {
-          "word": "siempre",
-          "meaning": "总是",
-          "en": "always",
-          "es": "en todo momento",
-          "lemma": "siempre",
-          "pos": "adverbio de tiempo"
-        },
-        "simultánea": {
-          "word": "simultánea",
-          "meaning": "同时的",
-          "en": "simultaneous",
-          "es": "que ocurre al mismo tiempo",
-          "lemma": "simultáneo",
-          "pos": "adjetivo femenino singular"
-        },
-        "sino": {
-          "word": "sino",
-          "meaning": "而是",
-          "en": "but rather",
-          "es": "introduce un contraste frente a una negación previa",
-          "lemma": "sino",
-          "pos": "conjunción adversativa"
-        },
-        "situaciones": {
-          "word": "situaciones",
-          "meaning": "情况",
-          "en": "situations",
-          "es": "circunstancias en las que se encuentra alguien",
-          "lemma": "situación",
-          "pos": "sustantivo femenino plural"
-        }
-      },
-      "dict": {
-        "y": "和",
-        "o": "或者",
-        "sí": "是的；对",
-        "sin": "没有；不……",
-        "ocho": "八",
-        "de": "的；从；用于固定搭配",
-        "a": "向；到；在（时间）；引出补语",
-        "en": "在；用；处于",
-        "no": "不；没有；不是",
-        "el": "阳性单数定冠词",
-        "la": "阴性定冠词；她/它（直接宾语代词）",
-        "las": "阴性复数定冠词；她们/它们（直接宾语）",
-        "los": "阳性复数定冠词；他们/它们（直接宾语）",
-        "un": "一个；某个",
-        "una": "一个；某个（阴性）",
-        "actuar": "采取行动",
-        "acuerda": "商定，约定",
-        "adapta": "适合，适应",
-        "al": "到……，向……（a + el）",
-        "algo": "某事，某些东西",
-        "algunos": "一些，某些",
-        "aplicable": "可应用的，适用的",
-        "aumento": "增加，提高",
-        "averiguar": "弄清楚，了解",
-        "breve": "简短的，短暂的",
-        "cada": "每个，各",
-        "cambios": "变化，改变",
-        "casa": "家，住所",
-        "claras": "清晰的，明确的",
-        "coincidencia": "巧合，同时发生，共同在场",
-        "compañeros": "同事，同伴",
-        "compleja": "复杂的",
-        "común": "共同的，公共的",
-        "con": "用，与，和",
-        "concentrarse": "集中注意力",
-        "conclusión": "结论",
-        "concretos": "具体的",
-        "consultar": "咨询，请教",
-        "convendría": "应该，适宜（条件式）",
-        "conversación": "对话，交谈",
-        "convertir": "变成，转化",
-        "conviene": "适宜，应当",
-        "cuando": "当……时",
-        "cuándo": "什么时候（疑问词）",
-        "dar": "给予，认定（dar por demostrado）",
-        "debe": "必须，应当",
-        "decide": "决定",
-        "decisiones": "决定，抉择",
-        "dedicado": "投入的，专注的，花在……上的",
-        "del": "……的（de + el）",
-        "demostrado": "已被证明的",
-        "demostrar": "证明，证实",
-        "dependen": "取决于，依赖于",
-        "describen": "描述，形容",
-        "desde": "从……起，从……出发",
-        "desplazamientos": "通勤，移动",
-        "determinadas": "特定的，确定的",
-        "dificultades": "困难，难题",
-        "disponibles": "有空的，可用的",
-        "distancia": "远程，距离",
-        "distinguir": "区分，辨别",
-        "documento": "文件，文档",
-        "duda": "疑问，怀疑",
-        "durante": "在...期间",
-        "ejemplos": "例子",
-        "ejercicio": "练习，演练",
-        "empresa": "企业，公司",
-        "empresas": "企业（复数）",
-        "entonces": "那么，因此",
-        "entorno": "环境",
-        "enviarles": "向他们发送",
-        "equipo": "团队，队伍",
-        "es": "是",
-        "especifica": "明确规定，具体说明",
-        "esperar": "等待",
-        "están": "在，处于（复数）",
-        "explican": "解释，说明",
-        "ficticia": "虚构的",
-        "fin": "目的，尽头",
-        "general": "普遍的，总体的",
-        "grupo": "群，组",
-        "habituales": "惯常的，通常的",
-        "habría": "会有，本会",
-        "han": "已经（助动词）",
-        "identificar": "识别，确定",
-        "independientemente": "独立地，不论",
-        "información": "信息",
-        "interrupciones": "中断，打扰",
-        "introduce": "引入，推行",
-        "les": "给他们，向他们",
-        "llevar": "耗费，携带",
-        "lo": "这，那个（中性代词/b. 宾格代词）",
-        "lugar": "地方，场所",
-        "mantener": "保持，维持",
-        "mejor": "更好的",
-        "mensaje": "消息，短信",
-        "mes": "个月",
-        "miembro": "成员",
-        "miembros": "成员（复数）",
-        "modalidad": "形式，模式",
-        "momentos": "时刻，时间",
-        "más": "更，更加",
-        "necesariamente": "必然地，必定",
-        "necesario": "必要的",
-        "ni": "也不",
-        "obstante": "然而，不过（与no obstante连用）",
-        "ocurrir": "发生",
-        "oficina": "办公室",
-        "opiniones": "意见，看法",
-        "organización": "组织，安排",
-        "organizativos": "组织的，编制的",
-        "otra": "另一个",
-        "otros": "其他人",
-        "parte": "部分",
-        "participación": "参与",
-        "participantes": "参与者",
-        "perdido": "失去的",
-        "permite": "允许",
-        "permitido": "允许的",
-        "personas": "人",
-        "podría": "可能",
-        "ponen": "放置，展现",
-        "por": "由，通过，为了",
-        "posibilidad": "可能性",
-        "positivamente": "积极地",
-        "presencial": "现场的",
-        "pretende": "企图，打算",
-        "principio": "开始",
-        "probar": "尝试",
-        "problemas": "问题",
-        "productividad": "生产力",
-        "propias": "自身的",
-        "propósito": "目的",
-        "prueba": "测试",
-        "puede": "能够",
-        "que": "引导词/代词：哪个，什么，各项连词",
-        "quién": "谁",
-        "qué": "什么",
-        "realizar": "执行，进行",
-        "reducir": "减少",
-        "registrar": "记录",
-        "relieve": "突显",
-        "requieran": "需要",
-        "reserva": "预留",
-        "resolver": "解决",
-        "responsabilidades": "责任",
-        "respuesta": "回答",
-        "resto": "其余",
-        "reuniones": "会议",
-        "saben": "知道",
-        "se": "自己，被动词标志",
-        "sea": "是",
-        "semanales": "每周的",
-        "señalan": "指出",
-        "si": "如果",
-        "siempre": "总是",
-        "simultánea": "同时的",
-        "sino": "而是",
-        "situaciones": "情况"
-      },
-      "library": "core",
-      "core_key": "B2:1",
-      "_rich_v32": true,
-      "id": "core-b2-02",
-      "source": {
-        "name": "原创固定课程 · CEFR/PCIC分级参考（非新闻）",
-        "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm",
-        "date": "2026-11-26"
-      },
-      "cover": "covers/culture.svg",
-      "quality": {
-        "rubric": "CEFR/PCIC-inspired; ChatGPT-authored and self-edited; not independently certified",
-        "estimated_level": "B2",
-        "authored": true
-      },
-      "_reviewed": true,
-      "_source": {
-        "kind": "original",
-        "name": "原创教学",
-        "title": "Trabajar a distancia sin perder el contacto",
-        "course": {
-          "level": "B2",
-          "sequence": 1,
-          "unit": 1,
-          "cycle": 1,
-          "phase": "transfer",
-          "unit_title": "Argument and evidence",
-          "grammar": "concession, condition, subjunctive and hedging",
-          "theme": "remote work and collaboration",
-          "expressions": "siempre que; cabe señalar; no obstante; poner de relieve",
-          "review_expressions": "",
-          "objective": "Reuse earlier targets in a different situation"
-        }
-      },
-      "audio": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
     {
       "level": "C1",
       "genre": "essay",
@@ -30678,48 +30913,50 @@
     "A1": 12,
     "A2": 8,
     "B1": 5,
-    "B2": 1,
+    "B2": 2,
     "C1": 0
   },
   "core_rotation_v34": 4,
   "teaching_api": {
     "date": "2026-12-24",
-    "calls": 2,
-    "core": 1,
-    "news": 1
+    "calls": 4,
+    "core": 2,
+    "news": 2
   },
   "course_status_v34": {
     "authored_total": 30,
     "fixed_target": 96,
-    "authored_published": 26,
-    "fixed_published": 26,
+    "authored_published": 27,
+    "fixed_published": 27,
     "daily_retained": 2,
     "per_level": {
       "A1": 12,
       "A2": 8,
       "B1": 5,
-      "B2": 1,
+      "B2": 2,
       "C1": 0
     },
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-24T13:53:39.439424+00:00",
-    "new_published": 0,
-    "new_ids": [],
-    "pending": 4,
-    "api_remaining": 3,
-    "api_error": "",
-    "next_retry_utc": null
+    "run_at": "2026-12-24T17:26:34.369948+00:00",
+    "new_published": 1,
+    "new_ids": [
+      "core-b2-02"
+    ],
+    "pending": 3,
+    "api_remaining": 1,
+    "api_error": "HTTP 503",
+    "next_retry_utc": "2026-12-24T17:56:08.035470+00:00"
   },
   "api_health_v41": {
     "last_model": "gemini-3.8-flash",
     "last_scope": "news",
-    "last_attempt": "2026-12-24T13:52:31.425541+00:00",
-    "consecutive_failures": 0,
-    "retry_after": 0,
-    "last_error": "",
-    "last_http": 200,
-    "last_success": "2026-12-24T13:53:39.270125+00:00"
+    "last_attempt": "2026-12-24T17:26:00.158396+00:00",
+    "consecutive_failures": 1,
+    "retry_after": 1798134968.03547,
+    "last_error": "HTTP 503",
+    "last_http": 503,
+    "last_success": "2026-12-24T17:25:56.941357+00:00"
   }
 }
