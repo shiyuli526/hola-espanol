@@ -30287,6 +30287,390 @@
           "meaning": "一个；某个（阴性）",
           "en": "a; one",
           "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
+        },
+        "abierta": {
+          "word": "abierta",
+          "meaning": "开放的",
+          "en": "open",
+          "es": "que no está cerrado y permite el acceso o paso",
+          "lemma": "abierto",
+          "pos": "adjetivo, femenino, singular"
+        },
+        "aclarar": {
+          "word": "aclarar",
+          "meaning": "澄清",
+          "en": "to clarify",
+          "es": "hacer algo más comprensible o evidente",
+          "lemma": "aclarar",
+          "pos": "verbo infinitivo"
+        },
+        "actividades": {
+          "word": "actividades",
+          "meaning": "活动",
+          "en": "activities",
+          "es": "conjunto de operaciones o tareas propias de una persona o entidad",
+          "lemma": "actividad",
+          "pos": "sustantivo, femenino, plural"
+        },
+        "adecuado": {
+          "word": "adecuado",
+          "meaning": "合适的",
+          "en": "suitable",
+          "es": "apropiado o propio para algo",
+          "lemma": "adecuado",
+          "pos": "adjetivo, masculino, singular"
+        },
+        "adicionales": {
+          "word": "adicionales",
+          "meaning": "额外的",
+          "en": "additional",
+          "es": "que se añade a lo ya existente",
+          "lemma": "adicional",
+          "pos": "adjetivo, plural"
+        },
+        "advierten": {
+          "word": "advierten",
+          "meaning": "警告",
+          "en": "they warn",
+          "es": "llamar la atención sobre algo o advertir de un riesgo",
+          "lemma": "advertir",
+          "pos": "verbo presente, 3ª persona plural"
+        },
+        "afirmación": {
+          "word": "afirmación",
+          "meaning": "断言",
+          "en": "statement",
+          "es": "expresión con la que se afirma o da por cierta alguna cosa",
+          "lemma": "afirmación",
+          "pos": "sustantivo, femenino, singular"
+        },
+        "al": {
+          "word": "al",
+          "meaning": "到... / 在...时",
+          "en": "to the / upon",
+          "es": "contracción de la preposición a y el artículo el",
+          "lemma": "a",
+          "pos": "contracción, masculino, singular"
+        },
+        "algunos": {
+          "word": "algunos",
+          "meaning": "一些",
+          "en": "some",
+          "es": "indica una cantidad indefinida pero limitada de personas o cosas",
+          "lemma": "alguno",
+          "pos": "pronombre indefinido, masculino, plural"
+        },
+        "alternativa": {
+          "word": "alternativa",
+          "meaning": "备选方案",
+          "en": "alternative",
+          "es": "opción entre dos o más cosas",
+          "lemma": "alternativa",
+          "pos": "sustantivo, femenino, singular"
+        },
+        "alternativas": {
+          "word": "alternativas",
+          "meaning": "备选方案（复数）",
+          "en": "alternatives",
+          "es": "opciones entre dos o más cosas",
+          "lemma": "alternativa",
+          "pos": "sustantivo, femenino, plural"
+        },
+        "ambas": {
+          "word": "ambas",
+          "meaning": "两者",
+          "en": "both",
+          "es": "los dos o las dos cosas mencionadas",
+          "lemma": "ambos",
+          "pos": "pronombre, femenino, plural"
+        },
+        "ampliación": {
+          "word": "ampliación",
+          "meaning": "扩大",
+          "en": "extension",
+          "es": "acción de hacer algo más amplio o prolongado",
+          "lemma": "ampliación",
+          "pos": "sustantivo, femenino, singular"
+        },
+        "ampliar": {
+          "word": "ampliar",
+          "meaning": "扩大",
+          "en": "to extend",
+          "es": "hacer mayor algo en cantidad, duración o tamaño",
+          "lemma": "ampliar",
+          "pos": "verbo infinitivo"
+        },
+        "antes": {
+          "word": "antes",
+          "meaning": "在...之前",
+          "en": "before",
+          "es": "con anterioridad de tiempo",
+          "lemma": "antes",
+          "pos": "adverbio"
+        },
+        "apertura": {
+          "word": "apertura",
+          "meaning": "开放",
+          "en": "opening",
+          "es": "acción de abrir algo o de dar inicio a algo",
+          "lemma": "apertura",
+          "pos": "sustantivo, femenino, singular"
+        },
+        "aprender": {
+          "word": "aprender",
+          "meaning": "学习",
+          "en": "to learn",
+          "es": "adquirir el conocimiento de algo",
+          "lemma": "aprender",
+          "pos": "verbo infinitivo"
+        },
+        "aprovecharían": {
+          "word": "aprovecharían",
+          "meaning": "会利用",
+          "en": "they would take advantage of",
+          "es": "emplear útilmente algo en beneficio propio",
+          "lemma": "aprovechar",
+          "pos": "verbo condicional, 3ª persona plural"
+        },
+        "argumentos": {
+          "word": "argumentos",
+          "meaning": "论据",
+          "en": "arguments",
+          "es": "razonamiento para probar o demostrar una proposición",
+          "lemma": "argumento",
+          "pos": "sustantivo, masculino, plural"
+        },
+        "asumir": {
+          "word": "asumir",
+          "meaning": "承担",
+          "en": "to assume",
+          "es": "hacerse cargo o responsabilizarse de algo",
+          "lemma": "asumir",
+          "pos": "verbo infinitivo"
+        },
+        "atenderlas": {
+          "word": "atenderlas",
+          "meaning": "处理它们",
+          "en": "to attend to them",
+          "es": "ocuparse de algo o alguien, con el pronombre femenino plural",
+          "lemma": "atender",
+          "pos": "verbo infinitivo con pronombres"
+        },
+        "basada": {
+          "word": "basada",
+          "meaning": "基于",
+          "en": "based",
+          "es": "fundamentada en algo",
+          "lemma": "basado",
+          "pos": "adjetivo / participio, femenino, singular"
+        },
+        "cabe": {
+          "word": "cabe",
+          "meaning": "应当 / 值得",
+          "en": "it is possible / it is appropriate",
+          "es": "es posible o resulta procedente",
+          "lemma": "caber",
+          "pos": "verbo presente, 3ª persona singular"
+        },
+        "casa": {
+          "word": "casa",
+          "meaning": "家",
+          "en": "home",
+          "es": "lugar donde habita una familia o una persona",
+          "lemma": "casa",
+          "pos": "sustantivo, femenino, singular"
+        },
+        "centro": {
+          "word": "centro",
+          "meaning": "机构 / 中心",
+          "en": "center / institution",
+          "es": "institución o establecimiento dedicado a una actividad específica",
+          "lemma": "centro",
+          "pos": "sustantivo, masculino, singular"
+        },
+        "como": {
+          "word": "como",
+          "meaning": "如同",
+          "en": "like / as",
+          "es": "con el sentido de ejemplo o semejanza",
+          "lemma": "como",
+          "pos": "adverbio / conjunción"
+        },
+        "comprobar": {
+          "word": "comprobar",
+          "meaning": "核实",
+          "en": "to verify",
+          "es": "verificar la veracidad o exactitud de algo",
+          "lemma": "comprobar",
+          "pos": "verbo infinitivo"
+        },
+        "consecuencias": {
+          "word": "consecuencias",
+          "meaning": "后果",
+          "en": "consequences",
+          "es": "hecho o acontecimiento que resulta de otro",
+          "lemma": "consecuencia",
+          "pos": "sustantivo, femenino, plural"
+        },
+        "considerar": {
+          "word": "considerar",
+          "meaning": "考虑",
+          "en": "to consider",
+          "es": "pensar o reflexionar sobre algo",
+          "lemma": "considerar",
+          "pos": "verbo infinitivo"
+        },
+        "consiste": {
+          "word": "consiste",
+          "meaning": "在于",
+          "en": "consists",
+          "es": "basarse o fundarse en algo",
+          "lemma": "consistir",
+          "pos": "verbo presente, 3ª persona singular"
+        },
+        "consulta": {
+          "word": "consulta",
+          "meaning": "咨询",
+          "en": "consultation",
+          "es": "acción de pedir una opinión o información",
+          "lemma": "consulta",
+          "pos": "sustantivo, femenino, singular"
+        },
+        "contar": {
+          "word": "contar",
+          "meaning": "统计 / 计算",
+          "en": "to count",
+          "es": "calcular el número de elementos de un conjunto",
+          "lemma": "contar",
+          "pos": "verbo infinitivo"
+        },
+        "contestan": {
+          "word": "contestan",
+          "meaning": "回复",
+          "en": "they answer",
+          "es": "responder a una pregunta o requerimiento",
+          "lemma": "contestar",
+          "pos": "verbo presente, 3ª persona plural"
+        },
+        "convertirla": {
+          "word": "convertirla",
+          "meaning": "将其变成",
+          "en": "to turn it into",
+          "es": "transformar algo en otra cosa, con el pronombre femenino",
+          "lemma": "convertir",
+          "pos": "verbo infinitivo con pronombres"
+        },
+        "costes": {
+          "word": "costes",
+          "meaning": "成本",
+          "en": "costs",
+          "es": "gasto realizado para la realización de algo",
+          "lemma": "coste",
+          "pos": "sustantivo, masculino, plural"
+        },
+        "criterios": {
+          "word": "criterios",
+          "meaning": "标准",
+          "en": "criteria",
+          "es": "reglas o normas conforme a las cuales se establece un juicio",
+          "lemma": "criterio",
+          "pos": "sustantivo, masculino, plural"
+        },
+        "datos": {
+          "word": "datos",
+          "meaning": "数据",
+          "en": "data",
+          "es": "información sobre algo que permite estudiarlo",
+          "lemma": "dato",
+          "pos": "sustantivo, masculino, plural"
+        },
+        "debate": {
+          "word": "debate",
+          "meaning": "讨论",
+          "en": "debate",
+          "es": "discusión sobre un tema en el que se exponen diferentes opiniones",
+          "lemma": "debate",
+          "pos": "sustantivo, masculino, singular"
+        },
+        "deben": {
+          "word": "deben",
+          "meaning": "应当",
+          "en": "must / should",
+          "es": "indica obligación o necesidad",
+          "lemma": "deber",
+          "pos": "verbo presente, 3ª persona plural"
+        },
+        "debería": {
+          "word": "debería",
+          "meaning": "应该",
+          "en": "should",
+          "es": "indica conveniencia u obligación moderada",
+          "lemma": "deber",
+          "pos": "verbo condicional, 3ª persona singular"
+        },
+        "decidir": {
+          "word": "decidir",
+          "meaning": "决定",
+          "en": "to decide",
+          "es": "formar un juicio definitivo sobre algo",
+          "lemma": "decidir",
+          "pos": "verbo infinitivo"
+        },
+        "decisión": {
+          "word": "decisión",
+          "meaning": "决定",
+          "en": "decision",
+          "es": "determinación que se toma tras sopesar una cuestión",
+          "lemma": "decisión",
+          "pos": "sustantivo, femenino, singular"
+        },
+        "definitiva": {
+          "word": "definitiva",
+          "meaning": "最后",
+          "en": "definitively / final",
+          "es": "de modo concluyente o permanente",
+          "lemma": "definitivo",
+          "pos": "adjetivo, femenino, singular"
+        },
+        "del": {
+          "word": "del",
+          "meaning": "的",
+          "en": "of the",
+          "es": "contracción de la preposición de y el artículo el",
+          "lemma": "de",
+          "pos": "contracción, masculino, singular"
+        },
+        "demanda": {
+          "word": "demanda",
+          "meaning": "需求",
+          "en": "demand",
+          "es": "petición o solicitud de algo, en este caso por parte de usuarios",
+          "lemma": "demanda",
+          "pos": "sustantivo, femenino, singular"
+        },
+        "desde": {
+          "word": "desde",
+          "meaning": "从",
+          "en": "from",
+          "es": "indica el punto de origen en el tiempo o en el espacio",
+          "lemma": "desde",
+          "pos": "preposición"
+        },
+        "diarias": {
+          "word": "diarias",
+          "meaning": "日常的",
+          "en": "daily",
+          "es": "que ocurre o se repite todos los días",
+          "lemma": "diario",
+          "pos": "adjetivo, femenino, plural"
+        },
+        "diferencia": {
+          "word": "diferencia",
+          "meaning": "区别",
+          "en": "difference",
+          "es": "cualidad por la cual algo se distingue de otra cosa",
+          "lemma": "diferencia",
+          "pos": "sustantivo, femenino, singular"
         }
       },
       "dict": {
@@ -30302,7 +30686,55 @@
         "las": "阴性复数定冠词；她们/它们（直接宾语）",
         "los": "阳性复数定冠词；他们/它们（直接宾语）",
         "un": "一个；某个",
-        "una": "一个；某个（阴性）"
+        "una": "一个；某个（阴性）",
+        "abierta": "开放的",
+        "aclarar": "澄清",
+        "actividades": "活动",
+        "adecuado": "合适的",
+        "adicionales": "额外的",
+        "advierten": "警告",
+        "afirmación": "断言",
+        "al": "到... / 在...时",
+        "algunos": "一些",
+        "alternativa": "备选方案",
+        "alternativas": "备选方案（复数）",
+        "ambas": "两者",
+        "ampliación": "扩大",
+        "ampliar": "扩大",
+        "antes": "在...之前",
+        "apertura": "开放",
+        "aprender": "学习",
+        "aprovecharían": "会利用",
+        "argumentos": "论据",
+        "asumir": "承担",
+        "atenderlas": "处理它们",
+        "basada": "基于",
+        "cabe": "应当 / 值得",
+        "casa": "家",
+        "centro": "机构 / 中心",
+        "como": "如同",
+        "comprobar": "核实",
+        "consecuencias": "后果",
+        "considerar": "考虑",
+        "consiste": "在于",
+        "consulta": "咨询",
+        "contar": "统计 / 计算",
+        "contestan": "回复",
+        "convertirla": "将其变成",
+        "costes": "成本",
+        "criterios": "标准",
+        "datos": "数据",
+        "debate": "讨论",
+        "deben": "应当",
+        "debería": "应该",
+        "decidir": "决定",
+        "decisión": "决定",
+        "definitiva": "最后",
+        "del": "的",
+        "demanda": "需求",
+        "desde": "从",
+        "diarias": "日常的",
+        "diferencia": "区别"
       },
       "library": "core",
       "core_key": "B2:2",
@@ -30918,10 +31350,10 @@
   },
   "core_rotation_v34": 4,
   "teaching_api": {
-    "date": "2026-12-24",
-    "calls": 5,
-    "core": 2,
-    "news": 3
+    "date": "2026-12-25",
+    "calls": 2,
+    "core": 1,
+    "news": 1
   },
   "course_status_v34": {
     "authored_total": 30,
@@ -30939,22 +31371,22 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-24T20:43:27.986882+00:00",
+    "run_at": "2026-12-25T00:44:42.866764+00:00",
     "new_published": 0,
     "new_ids": [],
     "pending": 3,
-    "api_remaining": 0,
-    "api_error": "",
-    "next_retry_utc": null
+    "api_remaining": 3,
+    "api_error": "ReadTimeout",
+    "next_retry_utc": "2026-12-25T01:14:42.714066+00:00"
   },
   "api_health_v41": {
-    "last_model": "gemini-3.6-flash",
+    "last_model": "gemini-3.8-flash",
     "last_scope": "news",
-    "last_attempt": "2026-12-24T20:43:12.640819+00:00",
-    "consecutive_failures": 0,
-    "retry_after": 0,
-    "last_error": "",
-    "last_http": 200,
-    "last_success": "2026-12-24T20:43:27.697141+00:00"
+    "last_attempt": "2026-12-25T00:42:12.648745+00:00",
+    "consecutive_failures": 1,
+    "retry_after": 1798161282.714066,
+    "last_error": "ReadTimeout",
+    "last_http": null,
+    "last_success": "2026-12-25T00:42:11.208927+00:00"
   }
 }
