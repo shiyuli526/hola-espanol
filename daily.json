@@ -31371,11 +31371,11 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-25T20:38:23.378367+00:00",
+    "run_at": "2026-12-26T00:32:57.944709+00:00",
     "new_published": 0,
     "new_ids": [],
     "pending": 3,
-    "api_remaining": 0,
+    "api_remaining": 5,
     "api_error": "HTTP 503",
     "next_retry_utc": "2026-12-26T00:38:23.228230+00:00"
   },
