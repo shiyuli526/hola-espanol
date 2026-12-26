@@ -30671,6 +30671,390 @@
           "es": "cualidad por la cual algo se distingue de otra cosa",
           "lemma": "diferencia",
           "pos": "sustantivo, femenino, singular"
+        },
+        "diferentes": {
+          "word": "diferentes",
+          "meaning": "不同的",
+          "en": "different",
+          "es": "que no es igual a otra cosa o persona",
+          "lemma": "diferente",
+          "pos": "adjetivo plural"
+        },
+        "dificultad": {
+          "word": "dificultad",
+          "meaning": "困难",
+          "en": "difficulty",
+          "es": "cualidad de difícil o circunstancia que opone resistencia",
+          "lemma": "dificultad",
+          "pos": "sustantivo femenino singular"
+        },
+        "dispone": {
+          "word": "dispone",
+          "meaning": "拥有，具备",
+          "en": "has available",
+          "es": "tener algo a su disposición o contar con ello",
+          "lemma": "disponer",
+          "pos": "verbo presente indicativo 3ª persona singular"
+        },
+        "disponen": {
+          "word": "disponen",
+          "meaning": "拥有，具备",
+          "en": "have available",
+          "es": "tener algo a su disposición o contar con ello",
+          "lemma": "disponer",
+          "pos": "verbo presente indicativo 3ª persona plural"
+        },
+        "durante": {
+          "word": "durante",
+          "meaning": "在……期间",
+          "en": "during",
+          "es": "durante el tiempo en que ocurre algo",
+          "lemma": "durante",
+          "pos": "preposición"
+        },
+        "educativo": {
+          "word": "educativo",
+          "meaning": "教育的",
+          "en": "educational",
+          "es": "perteneciente o relativo a la educación",
+          "lemma": "educativo",
+          "pos": "adjetivo masculino singular"
+        },
+        "ejemplo": {
+          "word": "ejemplo",
+          "meaning": "例子",
+          "en": "example",
+          "es": "caso o hecho que sirve para ilustrar algo",
+          "lemma": "ejemplo",
+          "pos": "sustantivo masculino singular"
+        },
+        "elegir": {
+          "word": "elegir",
+          "meaning": "选择",
+          "en": "to choose",
+          "es": "escoger a alguien o algo por un fin",
+          "lemma": "elegir",
+          "pos": "verbo infinitivo"
+        },
+        "entre": {
+          "word": "entre",
+          "meaning": "在……之间",
+          "en": "between",
+          "es": "en medio de dos o más cosas o personas",
+          "lemma": "entre",
+          "pos": "preposición"
+        },
+        "esa": {
+          "word": "esa",
+          "meaning": "那个",
+          "en": "that",
+          "es": "demostrativo que señala algo cercano a la segunda persona",
+          "lemma": "ese",
+          "pos": "adjetivo demostrativo femenino singular"
+        },
+        "esta": {
+          "word": "esta",
+          "meaning": "这个",
+          "en": "this",
+          "es": "demostrativo que señala algo cercano a quien habla",
+          "lemma": "este",
+          "pos": "adjetivo demostrativo femenino singular"
+        },
+        "estimación": {
+          "word": "estimación",
+          "meaning": "估计，评估",
+          "en": "estimation",
+          "es": "cálculo o valorización aproximada de algo",
+          "lemma": "estimación",
+          "pos": "sustantivo femenino singular"
+        },
+        "estrategia": {
+          "word": "estrategia",
+          "meaning": "策略",
+          "en": "strategy",
+          "es": "plan or serie de acciones para dirigir un asunto",
+          "lemma": "estrategia",
+          "pos": "sustantivo femenino singular"
+        },
+        "estudiantes": {
+          "word": "estudiantes",
+          "meaning": "学生",
+          "en": "students",
+          "es": "personas que cursan estudios en un centro",
+          "lemma": "estudiante",
+          "pos": "sustantivo común plural"
+        },
+        "estudiar": {
+          "word": "estudiar",
+          "meaning": "学习",
+          "en": "to study",
+          "es": "ejercitar el entendimiento para comprender algo",
+          "lemma": "estudiar",
+          "pos": "verbo infinitivo"
+        },
+        "estudio": {
+          "word": "estudio",
+          "meaning": "学习，自习",
+          "en": "study",
+          "es": "acción de estudiar o sala destinada a ello",
+          "lemma": "estudio",
+          "pos": "sustantivo masculino singular"
+        },
+        "evaluar": {
+          "word": "evaluar",
+          "meaning": "评估",
+          "en": "to evaluate",
+          "es": "estimar o calcular el valor de algo",
+          "lemma": "evaluar",
+          "pos": "verbo infinitivo"
+        },
+        "examinar": {
+          "word": "examinar",
+          "meaning": "考察，检查",
+          "en": "to examine",
+          "es": "investigar o estudiar algo con atención",
+          "lemma": "examinar",
+          "pos": "verbo infinitivo"
+        },
+        "exigiría": {
+          "word": "exigiría",
+          "meaning": "将要求",
+          "en": "would require",
+          "es": "pedir algo imperativamente o requerir como necesario",
+          "lemma": "exigir",
+          "pos": "verbo condicional simple 3ª persona singular"
+        },
+        "experiencia": {
+          "word": "experiencia",
+          "meaning": "实践，经验",
+          "en": "experience",
+          "es": "circunstancia o prueba vivida",
+          "lemma": "experiencia",
+          "pos": "sustantivo femenino singular"
+        },
+        "exámenes": {
+          "word": "exámenes",
+          "meaning": "考试",
+          "en": "exams",
+          "es": "pruebas de aptitud o conocimiento",
+          "lemma": "examen",
+          "pos": "sustantivo masculino plural"
+        },
+        "favorables": {
+          "word": "favorables",
+          "meaning": "赞成的，有利的",
+          "en": "favorable",
+          "es": "que muestra aprobación o apoyo",
+          "lemma": "favorable",
+          "pos": "adjetivo plural"
+        },
+        "forma": {
+          "word": "forma",
+          "meaning": "方式，形式",
+          "en": "way",
+          "es": "modo o manera de hacer algo",
+          "lemma": "forma",
+          "pos": "sustantivo femenino singular"
+        },
+        "franjas": {
+          "word": "franjas",
+          "meaning": "时段，条带",
+          "en": "slots",
+          "es": "espacios de tiempo determinados",
+          "lemma": "franja",
+          "pos": "sustantivo femenino plural"
+        },
+        "general": {
+          "word": "general",
+          "meaning": "总体的，笼统的",
+          "en": "general",
+          "es": "común a todos o a la mayoría",
+          "lemma": "general",
+          "pos": "adjetivo singular"
+        },
+        "grupo": {
+          "word": "grupo",
+          "meaning": "群，组",
+          "en": "group",
+          "es": "conjunto de personas o cosas",
+          "lemma": "grupo",
+          "pos": "sustantivo masculino singular"
+        },
+        "habría": {
+          "word": "habría",
+          "meaning": "将有（表必要：应该）",
+          "en": "there would have (to)",
+          "es": "auxiliar que expresa obligación impersonal junto con otro verbo",
+          "lemma": "haber",
+          "pos": "verbo condicional simple 3ª persona singular"
+        },
+        "haya": {
+          "word": "haya",
+          "meaning": "已经（尝试过）",
+          "en": "has (tried)",
+          "es": "forma del verbo auxiliar haber en subjuntivo",
+          "lemma": "haber",
+          "pos": "verbo presente subjuntivo 3ª persona singular"
+        },
+        "horarias": {
+          "word": "horarias",
+          "meaning": "时间的",
+          "en": "hourly",
+          "es": "relativo a las horas",
+          "lemma": "horario",
+          "pos": "adjetivo femenino plural"
+        },
+        "horario": {
+          "word": "horario",
+          "meaning": "时间表，营业时间",
+          "en": "schedule",
+          "es": "tiempo fijado para realizar una actividad",
+          "lemma": "horario",
+          "pos": "sustantivo masculino singular"
+        },
+        "imagen": {
+          "word": "imagen",
+          "meaning": "形象，画面",
+          "en": "image",
+          "es": "representación visual o impresión de algo",
+          "lemma": "imagen",
+          "pos": "sustantivo femenino singular"
+        },
+        "imaginario": {
+          "word": "imaginario",
+          "meaning": "虚构的",
+          "en": "imaginary",
+          "es": "que solo existe en la imaginación",
+          "lemma": "imaginario",
+          "pos": "adjetivo masculino singular"
+        },
+        "incertidumbres": {
+          "word": "incertidumbres",
+          "meaning": "不确定性",
+          "en": "uncertainties",
+          "es": "dudas o falta de seguridad sobre algo",
+          "lemma": "incertidumbre",
+          "pos": "sustantivo femenino plural"
+        },
+        "incompleta": {
+          "word": "incompleta",
+          "meaning": "不完整的",
+          "en": "incomplete",
+          "es": "que carece de alguna parte o elemento",
+          "lemma": "incompleto",
+          "pos": "adjetivo femenino singular"
+        },
+        "información": {
+          "word": "información",
+          "meaning": "信息",
+          "en": "information",
+          "es": "conjunto de datos procesados",
+          "lemma": "información",
+          "pos": "sustantivo femenino singular"
+        },
+        "injustificada": {
+          "word": "injustificada",
+          "meaning": "无理的，不合理的",
+          "en": "unjustified",
+          "es": "que carece de justificación o motivo válido",
+          "lemma": "injustificado",
+          "pos": "adjetivo femenino singular"
+        },
+        "inmediato": {
+          "word": "inmediato",
+          "meaning": "立刻的，直接的",
+          "en": "immediate",
+          "es": "que sucede enseguida o sin intermediarios",
+          "lemma": "inmediato",
+          "pos": "adjetivo masculino singular"
+        },
+        "intentado": {
+          "word": "intentado",
+          "meaning": "尝试过的",
+          "en": "tried",
+          "es": "participio de intentar, procurar hacer algo",
+          "lemma": "intentar",
+          "pos": "verbo participio masculino singular"
+        },
+        "limitaciones": {
+          "word": "limitaciones",
+          "meaning": "局限性",
+          "en": "limitations",
+          "es": "restricciones o defectos de algo",
+          "lemma": "limitación",
+          "pos": "sustantivo femenino plural"
+        },
+        "limitada": {
+          "word": "limitada",
+          "meaning": "有限的",
+          "en": "limited",
+          "es": "reducido a ciertos límites",
+          "lemma": "limitado",
+          "pos": "adjetivo femenino singular"
+        },
+        "limitarse": {
+          "word": "limitarse",
+          "meaning": "仅限于",
+          "en": "to limit oneself",
+          "es": "reducir una acción a determinados términos",
+          "lemma": "limitarse",
+          "pos": "verbo pronominal infinitivo"
+        },
+        "lugar": {
+          "word": "lugar",
+          "meaning": "地方",
+          "en": "place",
+          "es": "espacio o sitio ocupado por algo",
+          "lemma": "lugar",
+          "pos": "sustantivo masculino singular"
+        },
+        "manera": {
+          "word": "manera",
+          "meaning": "方式",
+          "en": "manner",
+          "es": "modo o forma de hacer algo",
+          "lemma": "manera",
+          "pos": "sustantivo femenino singular"
+        },
+        "marcha": {
+          "word": "marcha",
+          "meaning": "运行，启动",
+          "en": "operation / start",
+          "es": "puesta en funcionamiento de algo",
+          "lemma": "marcha",
+          "pos": "sustantivo femenino singular"
+        },
+        "medida": {
+          "word": "medida",
+          "meaning": "措施",
+          "en": "measure",
+          "es": "disposición o decisión tomada para un fin",
+          "lemma": "medida",
+          "pos": "sustantivo femenino singular"
+        },
+        "muchos": {
+          "word": "muchos",
+          "meaning": "许多",
+          "en": "many",
+          "es": "en gran número o cantidad",
+          "lemma": "mucho",
+          "pos": "adjetivo indefinido masculino plural"
+        },
+        "más": {
+          "word": "más",
+          "meaning": "更，更加",
+          "en": "more",
+          "es": "adverbio de cantidad que indica superioridad",
+          "lemma": "más",
+          "pos": "adverbio"
+        },
+        "nadie": {
+          "word": "nadie",
+          "meaning": "没有人",
+          "en": "no one",
+          "es": "ninguna persona",
+          "lemma": "nadie",
+          "pos": "pronombre indefinido"
         }
       },
       "dict": {
@@ -30734,7 +31118,55 @@
         "demanda": "需求",
         "desde": "从",
         "diarias": "日常的",
-        "diferencia": "区别"
+        "diferencia": "区别",
+        "diferentes": "不同的",
+        "dificultad": "困难",
+        "dispone": "拥有，具备",
+        "disponen": "拥有，具备",
+        "durante": "在……期间",
+        "educativo": "教育的",
+        "ejemplo": "例子",
+        "elegir": "选择",
+        "entre": "在……之间",
+        "esa": "那个",
+        "esta": "这个",
+        "estimación": "估计，评估",
+        "estrategia": "策略",
+        "estudiantes": "学生",
+        "estudiar": "学习",
+        "estudio": "学习，自习",
+        "evaluar": "评估",
+        "examinar": "考察，检查",
+        "exigiría": "将要求",
+        "experiencia": "实践，经验",
+        "exámenes": "考试",
+        "favorables": "赞成的，有利的",
+        "forma": "方式，形式",
+        "franjas": "时段，条带",
+        "general": "总体的，笼统的",
+        "grupo": "群，组",
+        "habría": "将有（表必要：应该）",
+        "haya": "已经（尝试过）",
+        "horarias": "时间的",
+        "horario": "时间表，营业时间",
+        "imagen": "形象，画面",
+        "imaginario": "虚构的",
+        "incertidumbres": "不确定性",
+        "incompleta": "不完整的",
+        "información": "信息",
+        "injustificada": "无理的，不合理的",
+        "inmediato": "立刻的，直接的",
+        "intentado": "尝试过的",
+        "limitaciones": "局限性",
+        "limitada": "有限的",
+        "limitarse": "仅限于",
+        "lugar": "地方",
+        "manera": "方式",
+        "marcha": "运行，启动",
+        "medida": "措施",
+        "muchos": "许多",
+        "más": "更，更加",
+        "nadie": "没有人"
       },
       "library": "core",
       "core_key": "B2:2",
@@ -31350,10 +31782,10 @@
   },
   "core_rotation_v34": 4,
   "teaching_api": {
-    "date": "2026-12-25",
-    "calls": 5,
-    "core": 2,
-    "news": 3
+    "date": "2026-12-26",
+    "calls": 2,
+    "core": 1,
+    "news": 1
   },
   "course_status_v34": {
     "authored_total": 30,
@@ -31371,22 +31803,22 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-26T00:32:57.944709+00:00",
+    "run_at": "2026-12-26T13:02:12.248888+00:00",
     "new_published": 0,
     "new_ids": [],
     "pending": 3,
-    "api_remaining": 5,
+    "api_remaining": 3,
     "api_error": "HTTP 503",
-    "next_retry_utc": "2026-12-26T00:38:23.228230+00:00"
+    "next_retry_utc": "2026-12-26T13:32:12.047879+00:00"
   },
   "api_health_v41": {
-    "last_model": "gemini-3.6-flash",
+    "last_model": "gemini-3.8-flash",
     "last_scope": "news",
-    "last_attempt": "2026-12-25T20:38:22.462122+00:00",
-    "consecutive_failures": 4,
-    "retry_after": 1798245503.22823,
+    "last_attempt": "2026-12-26T13:02:09.961362+00:00",
+    "consecutive_failures": 1,
+    "retry_after": 1798291932.047879,
     "last_error": "HTTP 503",
     "last_http": 503,
-    "last_success": "2026-12-25T00:42:11.208927+00:00"
+    "last_success": "2026-12-26T13:02:07.214407+00:00"
   }
 }
