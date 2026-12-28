@@ -31055,6 +31055,390 @@
           "es": "ninguna persona",
           "lemma": "nadie",
           "pos": "pronombre indefinido"
+        },
+        "necesaria": {
+          "word": "necesaria",
+          "meaning": "必要的（阴性单数）",
+          "en": "necessary",
+          "es": "que es menester o indispensable para algo",
+          "lemma": "necesario",
+          "pos": "adjetivo (femenino singular)"
+        },
+        "necesariamente": {
+          "word": "necesariamente",
+          "meaning": "必然地，必定地",
+          "en": "necessarily",
+          "es": "de forma inevitable o forzosa",
+          "lemma": "necesariamente",
+          "pos": "adverbio"
+        },
+        "necesarias": {
+          "word": "necesarias",
+          "meaning": "必要的（阴性复数）",
+          "en": "necessary",
+          "es": "que son menesteres o indispensables para algo",
+          "lemma": "necesario",
+          "pos": "adjetivo (femenino plural)"
+        },
+        "necesidades": {
+          "word": "necesidades",
+          "meaning": "需求，需要（复数）",
+          "en": "needs",
+          "es": "carencias de algo que es menester para la conservación de la vida",
+          "lemma": "necesidad",
+          "pos": "sustantivo (femenino plural)"
+        },
+        "necesitan": {
+          "word": "necesitan",
+          "meaning": "需要（第三人称复数）",
+          "en": "they need",
+          "es": "requieren o tienen necesidad de algo",
+          "lemma": "necesitar",
+          "pos": "verbo (presente de indicativo, 3ª persona plural)"
+        },
+        "niegan": {
+          "word": "niegan",
+          "meaning": "否认，拒绝（第三人称复数）",
+          "en": "they deny",
+          "es": "declaran que algo no es verdad o no existe",
+          "lemma": "negar",
+          "pos": "verbo (presente de indicativo, 3ª persona plural)"
+        },
+        "obligaciones": {
+          "word": "obligaciones",
+          "meaning": "义务，职责（复数）",
+          "en": "obligations",
+          "es": "exigencias o compromisos que se deben cumplir",
+          "lemma": "obligación",
+          "pos": "sustantivo (femenino plural)"
+        },
+        "obstante": {
+          "word": "obstante",
+          "meaning": "然而，尽管如此（通常用在 no obstante 中）",
+          "en": "however",
+          "es": "a pesar de ello o sin embargo",
+          "lemma": "obstante",
+          "pos": "preposición o conjunción"
+        },
+        "ofrecer": {
+          "word": "ofrecer",
+          "meaning": "提供，呈现（原形动词）",
+          "en": "to offer",
+          "es": "presentar o dar algo a alguien",
+          "lemma": "ofrecer",
+          "pos": "verbo (infinitivo)"
+        },
+        "oponen": {
+          "word": "oponen",
+          "meaning": "反对（第三人称复数）",
+          "en": "they oppose",
+          "es": "están en contra de algo o alguien",
+          "lemma": "oponer",
+          "pos": "verbo (presente de indicativo, 3ª persona plural)"
+        },
+        "orientar": {
+          "word": "orientar",
+          "meaning": "指导，定向（原形动词）",
+          "en": "to guide",
+          "es": "guiar o dirigir hacia un fin determinado",
+          "lemma": "orientar",
+          "pos": "verbo (infinitivo)"
+        },
+        "otras": {
+          "word": "otras",
+          "meaning": "其他的（阴性复数）",
+          "en": "other",
+          "es": "diferentes o distintas a las mencionadas",
+          "lemma": "otro",
+          "pos": "adjetivo / pronombre (femenino plural)"
+        },
+        "para": {
+          "word": "para",
+          "meaning": "为了，对于（介词）",
+          "en": "for / in order to",
+          "es": "indica el fin o destino de una acción",
+          "lemma": "para",
+          "pos": "preposición"
+        },
+        "parece": {
+          "word": "parece",
+          "meaning": "好像，显得（第三人称单数）",
+          "en": "it seems",
+          "es": "da la impresión de ser algo",
+          "lemma": "parecer",
+          "pos": "verbo (presente de indicativo, 3ª persona singular)"
+        },
+        "partidarios": {
+          "word": "partidarios",
+          "meaning": "支持者（复数）",
+          "en": "supporters",
+          "es": "personas que defienden una opinión o partido",
+          "lemma": "partidario",
+          "pos": "sustantivo / adjetivo (masculino plural)"
+        },
+        "perjudicar": {
+          "word": "perjudicar",
+          "meaning": "损害，有害于（原形动词）",
+          "en": "to harm",
+          "es": "ocasionar daño o detrimento a alguien o algo",
+          "lemma": "perjudicar",
+          "pos": "verbo (infinitivo)"
+        },
+        "permanecer": {
+          "word": "permanecer",
+          "meaning": "保持，停留（原形动词）",
+          "en": "to remain",
+          "es": "mantenerse en un mismo lugar o estado",
+          "lemma": "permanecer",
+          "pos": "verbo (infinitivo)"
+        },
+        "permanente": {
+          "word": "permanente",
+          "meaning": "永久的，常设的",
+          "en": "permanent",
+          "es": "que se mantiene sin cambios por mucho tiempo",
+          "lemma": "permanente",
+          "pos": "adjetivo"
+        },
+        "permite": {
+          "word": "permite",
+          "meaning": "允许，使能够（第三人称单数）",
+          "en": "it allows",
+          "es": "hace posible que algo suceda",
+          "lemma": "permitir",
+          "pos": "verbo (presente de indicativo, 3ª persona singular)"
+        },
+        "permitirían": {
+          "word": "permitirían",
+          "meaning": "将允许，将使能够（第三人称复数条件式）",
+          "en": "they would allow",
+          "es": "harían posible que algo sucediera",
+          "lemma": "permitir",
+          "pos": "verbo (condicional, 3ª persona plural)"
+        },
+        "personal": {
+          "word": "personal",
+          "meaning": "员工，人员",
+          "en": "staff",
+          "es": "conjunto de personas que trabajan en un mismo organismo",
+          "lemma": "personal",
+          "pos": "sustantivo (masculino singular)"
+        },
+        "poco": {
+          "word": "poco",
+          "meaning": "不多，稍微",
+          "en": "little / few",
+          "es": "en pequeña cantidad o grado",
+          "lemma": "poco",
+          "pos": "adverbio / adjetivo"
+        },
+        "podría": {
+          "word": "podría",
+          "meaning": "可能（第三人称单数条件式）",
+          "en": "could",
+          "es": "tiene la posibilidad de hacer algo",
+          "lemma": "poder",
+          "pos": "verbo (condicional, 3ª persona singular)"
+        },
+        "podrían": {
+          "word": "podrían",
+          "meaning": "可能（第三人称复数条件式）",
+          "en": "could",
+          "es": "tienen la posibilidad de hacer algo",
+          "lemma": "poder",
+          "pos": "verbo (condicional, 3ª persona plural)"
+        },
+        "poner": {
+          "word": "poner",
+          "meaning": "放置，启动（如 poner en marcha）（原形动词）",
+          "en": "to put / to set",
+          "es": "colocar algo en un lugar o poner en funcionamiento",
+          "lemma": "poner",
+          "pos": "verbo (infinitivo)"
+        },
+        "por": {
+          "word": "por",
+          "meaning": "由，通过，为了（介词）",
+          "en": "by / for / through",
+          "es": "indica causa, medio o agente",
+          "lemma": "por",
+          "pos": "preposición"
+        },
+        "posiciones": {
+          "word": "posiciones",
+          "meaning": "立场，位置（复数）",
+          "en": "positions",
+          "es": "maneras de pensar o posturas ante un asunto",
+          "lemma": "posición",
+          "pos": "sustantivo (femenino plural)"
+        },
+        "preguntar": {
+          "word": "preguntar",
+          "meaning": "询问，提问（原形动词）",
+          "en": "to ask",
+          "es": "interrogar a alguien para saber algo",
+          "lemma": "preguntar",
+          "pos": "verbo (infinitivo)"
+        },
+        "presuponer": {
+          "word": "presuponer",
+          "meaning": "预设，假定（原形动词）",
+          "en": "to presuppose",
+          "es": "dar por sentado algo antes de comprobarlo",
+          "lemma": "presuponer",
+          "pos": "verbo (infinitivo)"
+        },
+        "principal": {
+          "word": "principal",
+          "meaning": "主要的",
+          "en": "main",
+          "es": "que es más importante o fundamental",
+          "lemma": "principal",
+          "pos": "adjetivo"
+        },
+        "principio": {
+          "word": "principio",
+          "meaning": "开始，原则（单数）",
+          "en": "beginning / principle",
+          "es": "origen o primera parte de algo",
+          "lemma": "principio",
+          "pos": "sustantivo (masculino singular)"
+        },
+        "prolongar": {
+          "word": "prolongar",
+          "meaning": "延长（原形动词）",
+          "en": "to prolong / to extend",
+          "es": "hacer que algo dure más tiempo del previsto",
+          "lemma": "prolongar",
+          "pos": "verbo (infinitivo)"
+        },
+        "prueba": {
+          "word": "prueba",
+          "meaning": "试验，测试（单数）",
+          "en": "test / trial",
+          "es": "experimento o ensayo para comprobar el funcionamiento de algo",
+          "lemma": "prueba",
+          "pos": "sustantivo (femenino singular)"
+        },
+        "que": {
+          "word": "que",
+          "meaning": "引导词，关系代词“哪个/所…”",
+          "en": "that / which / who",
+          "es": "conjunción o pronombre relativo",
+          "lemma": "que",
+          "pos": "conjunción / pronombre"
+        },
+        "quienes": {
+          "word": "quienes",
+          "meaning": "那些…的人（复数关系代词）",
+          "en": "those who",
+          "es": "personas que...",
+          "lemma": "quien",
+          "pos": "pronombre relativo (plural)"
+        },
+        "qué": {
+          "word": "qué",
+          "meaning": "什么（疑问代词/形容词）",
+          "en": "what",
+          "es": "pronombre o determinativo interrogativo",
+          "lemma": "qué",
+          "pos": "pronombre / determinante interrogativo"
+        },
+        "razonables": {
+          "word": "razonables",
+          "meaning": "合理的（复数）",
+          "en": "reasonable",
+          "es": "que son conformes a la razón o justos",
+          "lemma": "razonable",
+          "pos": "adjetivo (plural)"
+        },
+        "razón": {
+          "word": "razón",
+          "meaning": "道理，正确（单数）",
+          "en": "reason / right",
+          "es": "justificación o justicia en lo que se dice o hace",
+          "lemma": "razón",
+          "pos": "sustantivo (femenino singular)"
+        },
+        "reales": {
+          "word": "reales",
+          "meaning": "真实的，现实的（复数）",
+          "en": "real",
+          "es": "que tienen existencia verdadera y efectiva",
+          "lemma": "real",
+          "pos": "adjetivo (plural)"
+        },
+        "realiza": {
+          "word": "realiza",
+          "meaning": "进行，实施（第三人称单数）",
+          "en": "it is carried out",
+          "es": "efectúa o lleva a cabo una acción",
+          "lemma": "realizar",
+          "pos": "verbo (presente de indicativo, 3ª persona singular)"
+        },
+        "recogida": {
+          "word": "recogida",
+          "meaning": "收集到的（阴性单数分词）",
+          "en": "collected",
+          "es": "reunida o agrupada sistemáticamente",
+          "lemma": "recogido",
+          "pos": "adjetivo / participio (femenino singular)"
+        },
+        "recursos": {
+          "word": "recursos",
+          "meaning": "资源（复数）",
+          "en": "resources",
+          "es": "medios disponibles para cumplir un propósito",
+          "lemma": "recurso",
+          "pos": "sustantivo (masculino plural)"
+        },
+        "refieran": {
+          "word": "refieran",
+          "meaning": "涉及，提及（第三人称复数虚拟式）",
+          "en": "they refer",
+          "es": "traten acerca de algo",
+          "lemma": "referir",
+          "pos": "verbo (presente de subjuntivo, 3ª persona plural)"
+        },
+        "reorganizar": {
+          "word": "reorganizar",
+          "meaning": "重新安排，重组（原形动词）",
+          "en": "to reorganize",
+          "es": "organizar de nuevo algo",
+          "lemma": "reorganizar",
+          "pos": "verbo (infinitivo)"
+        },
+        "representativa": {
+          "word": "representativa",
+          "meaning": "具有代表性的（阴性单数）",
+          "en": "representative",
+          "es": "que representa adecuadamente a un conjunto",
+          "lemma": "representativo",
+          "pos": "adjetivo (femenino singular)"
+        },
+        "reside": {
+          "word": "reside",
+          "meaning": "在于，居住（第三人称单数）",
+          "en": "lies in / resides",
+          "es": "consiste en o radica en algo",
+          "lemma": "residir",
+          "pos": "verbo (presente de indicativo, 3ª persona singular)"
+        },
+        "respuestas": {
+          "word": "respuestas",
+          "meaning": "回答，答复（复数）",
+          "en": "responses / answers",
+          "es": "contestaciones dadas a una pregunta o consulta",
+          "lemma": "respuesta",
+          "pos": "sustantivo (femenino plural)"
+        },
+        "resultados": {
+          "word": "resultados",
+          "meaning": "结果（复数）",
+          "en": "results",
+          "es": "efectos o consecuencias finales de una acción o prueba",
+          "lemma": "resultado",
+          "pos": "sustantivo (masculino plural)"
         }
       },
       "dict": {
@@ -31166,7 +31550,55 @@
         "medida": "措施",
         "muchos": "许多",
         "más": "更，更加",
-        "nadie": "没有人"
+        "nadie": "没有人",
+        "necesaria": "必要的（阴性单数）",
+        "necesariamente": "必然地，必定地",
+        "necesarias": "必要的（阴性复数）",
+        "necesidades": "需求，需要（复数）",
+        "necesitan": "需要（第三人称复数）",
+        "niegan": "否认，拒绝（第三人称复数）",
+        "obligaciones": "义务，职责（复数）",
+        "obstante": "然而，尽管如此（通常用在 no obstante 中）",
+        "ofrecer": "提供，呈现（原形动词）",
+        "oponen": "反对（第三人称复数）",
+        "orientar": "指导，定向（原形动词）",
+        "otras": "其他的（阴性复数）",
+        "para": "为了，对于（介词）",
+        "parece": "好像，显得（第三人称单数）",
+        "partidarios": "支持者（复数）",
+        "perjudicar": "损害，有害于（原形动词）",
+        "permanecer": "保持，停留（原形动词）",
+        "permanente": "永久的，常设的",
+        "permite": "允许，使能够（第三人称单数）",
+        "permitirían": "将允许，将使能够（第三人称复数条件式）",
+        "personal": "员工，人员",
+        "poco": "不多，稍微",
+        "podría": "可能（第三人称单数条件式）",
+        "podrían": "可能（第三人称复数条件式）",
+        "poner": "放置，启动（如 poner en marcha）（原形动词）",
+        "por": "由，通过，为了（介词）",
+        "posiciones": "立场，位置（复数）",
+        "preguntar": "询问，提问（原形动词）",
+        "presuponer": "预设，假定（原形动词）",
+        "principal": "主要的",
+        "principio": "开始，原则（单数）",
+        "prolongar": "延长（原形动词）",
+        "prueba": "试验，测试（单数）",
+        "que": "引导词，关系代词“哪个/所…”",
+        "quienes": "那些…的人（复数关系代词）",
+        "qué": "什么（疑问代词/形容词）",
+        "razonables": "合理的（复数）",
+        "razón": "道理，正确（单数）",
+        "reales": "真实的，现实的（复数）",
+        "realiza": "进行，实施（第三人称单数）",
+        "recogida": "收集到的（阴性单数分词）",
+        "recursos": "资源（复数）",
+        "refieran": "涉及，提及（第三人称复数虚拟式）",
+        "reorganizar": "重新安排，重组（原形动词）",
+        "representativa": "具有代表性的（阴性单数）",
+        "reside": "在于，居住（第三人称单数）",
+        "respuestas": "回答，答复（复数）",
+        "resultados": "结果（复数）"
       },
       "library": "core",
       "core_key": "B2:2",
@@ -31782,9 +32214,9 @@
   },
   "core_rotation_v34": 4,
   "teaching_api": {
-    "date": "2026-12-27",
-    "calls": 3,
-    "core": 2,
+    "date": "2026-12-28",
+    "calls": 2,
+    "core": 1,
     "news": 1
   },
   "course_status_v34": {
@@ -31803,22 +32235,22 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-27T19:52:03.700795+00:00",
+    "run_at": "2026-12-28T00:16:17.718846+00:00",
     "new_published": 0,
     "new_ids": [],
     "pending": 3,
-    "api_remaining": 2,
-    "api_error": "HTTP 503",
-    "next_retry_utc": "2026-12-27T23:52:03.540041+00:00"
+    "api_remaining": 3,
+    "api_error": "ReadTimeout",
+    "next_retry_utc": "2026-12-28T00:46:17.573343+00:00"
   },
   "api_health_v41": {
     "last_model": "gemini-3.8-flash",
-    "last_scope": "core",
-    "last_attempt": "2026-12-27T19:51:57.270389+00:00",
-    "consecutive_failures": 6,
-    "retry_after": 1798415523.540041,
-    "last_error": "HTTP 503",
-    "last_http": 503,
-    "last_success": "2026-12-26T13:02:07.214407+00:00"
+    "last_scope": "news",
+    "last_attempt": "2026-12-28T00:13:47.490053+00:00",
+    "consecutive_failures": 1,
+    "retry_after": 1798418777.573343,
+    "last_error": "ReadTimeout",
+    "last_http": null,
+    "last_success": "2026-12-28T00:13:45.347107+00:00"
   }
 }
