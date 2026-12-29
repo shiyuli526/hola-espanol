@@ -32218,6 +32218,390 @@
           "meaning": "一个；某个（阴性）",
           "en": "a; one",
           "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
+        },
+        "activa": {
+          "word": "activa",
+          "meaning": "唤起，激发",
+          "en": "activates, triggers",
+          "es": "Pone en funcionamiento o hace surgir determinados elementos o ideas",
+          "lemma": "activar",
+          "pos": "verbo presente de indicativo 3.ª persona singular"
+        },
+        "afirmación": {
+          "word": "afirmación",
+          "meaning": "陈述，说法",
+          "en": "statement, assertion",
+          "es": "Aseveración o enunciado que da por cierta una cosa",
+          "lemma": "afirmación",
+          "pos": "sustantivo femenino singular"
+        },
+        "ahora": {
+          "word": "ahora",
+          "meaning": "现在（用于连接词短语）",
+          "en": "now (part of connective phrase)",
+          "es": "Elemento que forma parte de la locución adversativa 'ahora bien'",
+          "lemma": "ahora",
+          "pos": "adverbio"
+        },
+        "algunas": {
+          "word": "algunas",
+          "meaning": "某些，一些",
+          "en": "some",
+          "es": "Indica un número indeterminado de personas o cosas de un conjunto",
+          "lemma": "alguno",
+          "pos": "determinante indefinido femenino plural"
+        },
+        "alternativas": {
+          "word": "alternativas",
+          "meaning": "备选项，其他选择",
+          "en": "alternatives, options",
+          "es": "Opciones o posibilidades que se ofrecen frente a otras",
+          "lemma": "alternativa",
+          "pos": "sustantivo femenino plural"
+        },
+        "ambos": {
+          "word": "ambos",
+          "meaning": "两个，双方",
+          "en": "both",
+          "es": "Uno y otro conjuntamente considerados",
+          "lemma": "ambos",
+          "pos": "determinante cuantificador masculino plural"
+        },
+        "anotarlo": {
+          "word": "anotarlo",
+          "meaning": "把它记下",
+          "en": "to write it down",
+          "es": "Poner por escrito una cosa para recordarla, con pronombre de objeto directo",
+          "lemma": "anotar",
+          "pos": "verbo infinitivo con pronombre enclítico masculino singular"
+        },
+        "aparentemente": {
+          "word": "aparentemente",
+          "meaning": "表面上，看似",
+          "en": "apparently, seemingly",
+          "es": "Según el aspecto exterior o según parece a simple vista",
+          "lemma": "aparentemente",
+          "pos": "adverbio"
+        },
+        "aprender": {
+          "word": "aprender",
+          "meaning": "学习",
+          "en": "to learn",
+          "es": "Adquirir el conocimiento de algo por el estudio o la experiencia",
+          "lemma": "aprender",
+          "pos": "verbo infinitivo"
+        },
+        "aprendizajes": {
+          "word": "aprendizajes",
+          "meaning": "学习内容，收获",
+          "en": "learnings, lessons",
+          "es": "Conocimientos, habilidades o capacidades adquiridos a lo largo de un proceso",
+          "lemma": "aprendizaje",
+          "pos": "sustantivo masculino plural"
+        },
+        "aproximación": {
+          "word": "aproximación",
+          "meaning": "近似，大体接近",
+          "en": "approximation",
+          "es": "Acercamiento o correspondencia cercana pero no del todo exacta",
+          "lemma": "aproximación",
+          "pos": "sustantivo femenino singular"
+        },
+        "aquello": {
+          "word": "aquello",
+          "meaning": "那，那个事物",
+          "en": "that, that which",
+          "es": "Pronombre demostrativo neutro que señala algo lejano o abstracto",
+          "lemma": "aquello",
+          "pos": "pronombre demostrativo neutro"
+        },
+        "basta": {
+          "word": "basta",
+          "meaning": "足够，只需",
+          "en": "it is enough, suffices",
+          "es": "Es suficiente o basta con considerar algo",
+          "lemma": "bastar",
+          "pos": "verbo presente de indicativo 3.ª persona singular"
+        },
+        "bien": {
+          "word": "bien",
+          "meaning": "不过（用于连接词短语）",
+          "en": "now (part of connective phrase)",
+          "es": "Elemento que forma parte de la locución 'ahora bien', que introduce una matización o contraargumento",
+          "lemma": "bien",
+          "pos": "adverbio"
+        },
+        "buena": {
+          "word": "buena",
+          "meaning": "好的，优秀的",
+          "en": "good",
+          "es": "Que tiene cualidades positivas o resulta adecuada y eficaz",
+          "lemma": "bueno",
+          "pos": "adjetivo femenino singular"
+        },
+        "cabe": {
+          "word": "cabe",
+          "meaning": "可以（被预料）",
+          "en": "is possible, can be (expected)",
+          "es": "Es posible o tiene lugar de modo natural o admisible",
+          "lemma": "caber",
+          "pos": "verbo presente de indicativo 3.ª persona singular"
+        },
+        "cada": {
+          "word": "cada",
+          "meaning": "每个，各个",
+          "en": "each, every",
+          "es": "Aplica a todos y cada uno de los elementos de un grupo",
+          "lemma": "cada",
+          "pos": "determinante distributivo singular"
+        },
+        "canal": {
+          "word": "canal",
+          "meaning": "渠道，媒介",
+          "en": "channel, medium",
+          "es": "Vía o medio material mediante el cual se transmite un mensaje",
+          "lemma": "canal",
+          "pos": "sustantivo masculino singular"
+        },
+        "casos": {
+          "word": "casos",
+          "meaning": "情况，情境",
+          "en": "cases, instances",
+          "es": "Circunstancias, situaciones o supuestos particulares",
+          "lemma": "caso",
+          "pos": "sustantivo masculino plural"
+        },
+        "ceremoniosa": {
+          "word": "ceremoniosa",
+          "meaning": "讲究礼仪的，郑重过头的",
+          "en": "ceremonious, excessively formal",
+          "es": "Que observa excesiva formalidad o cortesía en el trato",
+          "lemma": "ceremonioso",
+          "pos": "adjetivo femenino singular"
+        },
+        "como": {
+          "word": "como",
+          "meaning": "作为，如",
+          "en": "as, like",
+          "es": "En calidad de o a modo de",
+          "lemma": "como",
+          "pos": "preposición / conjunción"
+        },
+        "compañero": {
+          "word": "compañero",
+          "meaning": "同事，伙伴",
+          "en": "colleague, coworker",
+          "es": "Persona que comparte una actividad, estudio o trabajo con otra",
+          "lemma": "compañero",
+          "pos": "sustantivo masculino singular"
+        },
+        "comprenda": {
+          "word": "comprenda",
+          "meaning": "理解",
+          "en": "understands",
+          "es": "Perciba y entienda plenamente el significado o intención de algo",
+          "lemma": "comprender",
+          "pos": "verbo presente de subjuntivo 3.ª persona singular"
+        },
+        "comprobar": {
+          "word": "comprobar",
+          "meaning": "确认，发现",
+          "en": "to verify, to find out",
+          "es": "Verificar o constatar la veracidad o existencia de algo",
+          "lemma": "comprobar",
+          "pos": "verbo infinitivo"
+        },
+        "comunicar": {
+          "word": "comunicar",
+          "meaning": "传达，传递",
+          "en": "to communicate, to convey",
+          "es": "Transmitir información, ideas o sentimientos a alguien",
+          "lemma": "comunicar",
+          "pos": "verbo infinitivo"
+        },
+        "comunicativa": {
+          "word": "comunicativa",
+          "meaning": "交际的，交际性的",
+          "en": "communicative",
+          "es": "Relativo a la comunicación o destinado a transmitir sentido",
+          "lemma": "comunicativo",
+          "pos": "adjetivo femenino singular"
+        },
+        "comunidad": {
+          "word": "comunidad",
+          "meaning": "群体，群体社会",
+          "en": "community",
+          "es": "Conjunto de personas que comparten reglas, lengua o intereses comunes",
+          "lemma": "comunidad",
+          "pos": "sustantivo femenino singular"
+        },
+        "confianza": {
+          "word": "confianza",
+          "meaning": "信任，熟稔",
+          "en": "trust, familiarity",
+          "es": "Seguridad, familiaridad y trato estrecho que se tiene con alguien",
+          "lemma": "confianza",
+          "pos": "sustantivo femenino singular"
+        },
+        "conservar": {
+          "word": "conservar",
+          "meaning": "保留，保持",
+          "en": "to preserve, to maintain",
+          "es": "Mantener algo sin cambios apreciables en su forma o estado",
+          "lemma": "conservar",
+          "pos": "verbo infinitivo"
+        },
+        "consista": {
+          "word": "consista",
+          "meaning": "在于",
+          "en": "consists",
+          "es": "Tener algo su base, esencia o fundamento en determinada cosa",
+          "lemma": "consistir",
+          "pos": "verbo presente de subjuntivo 3.ª persona singular"
+        },
+        "contexto": {
+          "word": "contexto",
+          "meaning": "语境，上下文",
+          "en": "context",
+          "es": "Entorno lingüístico, cultural o situacional del cual depende el sentido de una expresión",
+          "lemma": "contexto",
+          "pos": "sustantivo masculino singular"
+        },
+        "convenciones": {
+          "word": "convenciones",
+          "meaning": "惯例，约定俗成的规矩",
+          "en": "conventions",
+          "es": "Normas o pautas implícitas aceptadas tácitamente por una comunidad",
+          "lemma": "convención",
+          "pos": "sustantivo femenino plural"
+        },
+        "conversación": {
+          "word": "conversación",
+          "meaning": "对话，交谈",
+          "en": "conversation",
+          "es": "Intercambio oral o escrito de mensajes entre dos o más personas",
+          "lemma": "conversación",
+          "pos": "sustantivo femenino singular"
+        },
+        "conviene": {
+          "word": "conviene",
+          "meaning": "适宜，有必要",
+          "en": "is advisable, is convenient",
+          "es": "Es oportuno, adecuado o provechoso hacer algo",
+          "lemma": "convenir",
+          "pos": "verbo presente de indicativo 3.ª persona singular"
+        },
+        "correspondencia": {
+          "word": "correspondencia",
+          "meaning": "对应关系",
+          "en": "correspondence, equivalence",
+          "es": "Relación de equivalencia o similitud que existe entre dos elementos",
+          "lemma": "correspondencia",
+          "pos": "sustantivo femenino singular"
+        },
+        "cortesía": {
+          "word": "cortesía",
+          "meaning": "礼貌，客气",
+          "en": "politeness, courtesy",
+          "es": "Demostración de respeto y consideración hacia los demás en el trato social",
+          "lemma": "cortesía",
+          "pos": "sustantivo femenino singular"
+        },
+        "criterio": {
+          "word": "criterio",
+          "meaning": "标准",
+          "en": "criterion, standard",
+          "es": "Pauta, regla o principio que sirve para juzgar o valorar algo",
+          "lemma": "criterio",
+          "pos": "sustantivo masculino singular"
+        },
+        "cuaderno": {
+          "word": "cuaderno",
+          "meaning": "笔记本",
+          "en": "notebook",
+          "es": "Conjunto de hojas encuadernadas que se usa para anotar cosas",
+          "lemma": "cuaderno",
+          "pos": "sustantivo masculino singular"
+        },
+        "cualquier": {
+          "word": "cualquier",
+          "meaning": "任何，随便哪个",
+          "en": "any",
+          "es": "Indica un elemento indeterminado sin importar cuál de todos sea",
+          "lemma": "cualquiera",
+          "pos": "determinante indefinido singular"
+        },
+        "cuando": {
+          "word": "cuando",
+          "meaning": "当……时",
+          "en": "when",
+          "es": "Introduce una circunstancia o momento en que se produce una acción",
+          "lemma": "cuando",
+          "pos": "conjunción subordinante"
+        },
+        "cuestionar": {
+          "word": "cuestionar",
+          "meaning": "质疑",
+          "en": "to question, to challenge",
+          "es": "Poner en duda la certeza o validez de una afirmación o hecho",
+          "lemma": "cuestionar",
+          "pos": "verbo infinitivo"
+        },
+        "culturales": {
+          "word": "culturales",
+          "meaning": "文化的",
+          "en": "cultural",
+          "es": "Relativos a la cultura o al conjunto de modos de vida de un grupo",
+          "lemma": "cultural",
+          "pos": "adjetivo plural"
+        },
+        "cuya": {
+          "word": "cuya",
+          "meaning": "其，它的",
+          "en": "whose, of which",
+          "es": "Pronombre relativo posesivo que concuerda en género y número con el sustantivo poseído",
+          "lemma": "cuyo",
+          "pos": "determinante relativo posesivo femenino singular"
+        },
+        "dar": {
+          "word": "dar",
+          "meaning": "想当然，当作（与 por sentado 连用）",
+          "en": "to take (for granted)",
+          "es": "Formar parte de la locución 'dar por sentado', considerar algo como seguro o admitido",
+          "lemma": "dar",
+          "pos": "verbo infinitivo"
+        },
+        "debe": {
+          "word": "debe",
+          "meaning": "必须，应当",
+          "en": "must, should",
+          "es": "Estar obligado a algo o resultar necesario que suceda",
+          "lemma": "deber",
+          "pos": "verbo presente de indicativo 3.ª persona singular"
+        },
+        "debería": {
+          "word": "debería",
+          "meaning": "应该，不应当（表建议或判断）",
+          "en": "should, ought to",
+          "es": "Indica conveniencia, obligación moral o recomendación en modo hipotético",
+          "lemma": "deber",
+          "pos": "verbo condicional simple 3.ª persona singular"
+        },
+        "deja": {
+          "word": "deja",
+          "meaning": "不失为，终究是（与 no ... de ser 连用）",
+          "en": "ceases (does not cease to be)",
+          "es": "Forma parte de la perífrasis 'no dejar de', que significa persistir o seguir siendo algo",
+          "lemma": "dejar",
+          "pos": "verbo presente de indicativo 3.ª persona singular"
+        },
+        "dejar": {
+          "word": "dejar",
+          "meaning": "保留为，留在（某种状态）",
+          "en": "to leave (implicit / aside)",
+          "es": "Mantener algo en cierta condición sin alterarlo expresamente",
+          "lemma": "dejar",
+          "pos": "verbo infinitivo"
         }
       },
       "dict": {
@@ -32236,7 +32620,55 @@
         "las": "阴性复数定冠词；她们/它们（直接宾语）",
         "los": "阳性复数定冠词；他们/它们（直接宾语）",
         "un": "一个；某个",
-        "una": "一个；某个（阴性）"
+        "una": "一个；某个（阴性）",
+        "activa": "唤起，激发",
+        "afirmación": "陈述，说法",
+        "ahora": "现在（用于连接词短语）",
+        "algunas": "某些，一些",
+        "alternativas": "备选项，其他选择",
+        "ambos": "两个，双方",
+        "anotarlo": "把它记下",
+        "aparentemente": "表面上，看似",
+        "aprender": "学习",
+        "aprendizajes": "学习内容，收获",
+        "aproximación": "近似，大体接近",
+        "aquello": "那，那个事物",
+        "basta": "足够，只需",
+        "bien": "不过（用于连接词短语）",
+        "buena": "好的，优秀的",
+        "cabe": "可以（被预料）",
+        "cada": "每个，各个",
+        "canal": "渠道，媒介",
+        "casos": "情况，情境",
+        "ceremoniosa": "讲究礼仪的，郑重过头的",
+        "como": "作为，如",
+        "compañero": "同事，伙伴",
+        "comprenda": "理解",
+        "comprobar": "确认，发现",
+        "comunicar": "传达，传递",
+        "comunicativa": "交际的，交际性的",
+        "comunidad": "群体，群体社会",
+        "confianza": "信任，熟稔",
+        "conservar": "保留，保持",
+        "consista": "在于",
+        "contexto": "语境，上下文",
+        "convenciones": "惯例，约定俗成的规矩",
+        "conversación": "对话，交谈",
+        "conviene": "适宜，有必要",
+        "correspondencia": "对应关系",
+        "cortesía": "礼貌，客气",
+        "criterio": "标准",
+        "cuaderno": "笔记本",
+        "cualquier": "任何，随便哪个",
+        "cuando": "当……时",
+        "cuestionar": "质疑",
+        "culturales": "文化的",
+        "cuya": "其，它的",
+        "dar": "想当然，当作（与 por sentado 连用）",
+        "debe": "必须，应当",
+        "debería": "应该，不应当（表建议或判断）",
+        "deja": "不失为，终究是（与 no ... de ser 连用）",
+        "dejar": "保留为，留在（某种状态）"
       },
       "library": "core",
       "core_key": "C1:0",
@@ -32572,9 +33004,9 @@
   "core_rotation_v34": 4,
   "teaching_api": {
     "date": "2026-12-29",
-    "calls": 2,
-    "core": 1,
-    "news": 1
+    "calls": 4,
+    "core": 2,
+    "news": 2
   },
   "course_status_v34": {
     "authored_total": 30,
@@ -32592,24 +33024,22 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-29T00:14:54.459290+00:00",
-    "new_published": 1,
-    "new_ids": [
-      "core-b2-03"
-    ],
+    "run_at": "2026-12-29T03:14:35.219033+00:00",
+    "new_published": 0,
+    "new_ids": [],
     "pending": 2,
-    "api_remaining": 3,
-    "api_error": "HTTP 503",
-    "next_retry_utc": "2026-12-29T00:44:28.290707+00:00"
+    "api_remaining": 1,
+    "api_error": "",
+    "next_retry_utc": null
   },
   "api_health_v41": {
     "last_model": "gemini-3.8-flash",
     "last_scope": "news",
-    "last_attempt": "2026-12-29T00:14:24.487194+00:00",
-    "consecutive_failures": 1,
-    "retry_after": 1798505068.290707,
-    "last_error": "HTTP 503",
-    "last_http": 503,
-    "last_success": "2026-12-29T00:14:22.086560+00:00"
+    "last_attempt": "2026-12-29T03:13:49.150874+00:00",
+    "consecutive_failures": 0,
+    "retry_after": 0,
+    "last_error": "",
+    "last_http": 200,
+    "last_success": "2026-12-29T03:14:34.979437+00:00"
   }
 }
