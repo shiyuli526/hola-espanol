@@ -32602,6 +32602,390 @@
           "es": "Mantener algo en cierta condición sin alterarlo expresamente",
           "lemma": "dejar",
           "pos": "verbo infinitivo"
+        },
+        "dejaría": {
+          "word": "dejaría",
+          "meaning": "会搁置，会忽略",
+          "en": "would leave aside, would overlook",
+          "es": "Forma del verbo dejar; en la locución 'dejar de lado', prescindir de algo o no tomarlo en consideración.",
+          "lemma": "dejar",
+          "pos": "verbo, condicional simple, 3.ª persona del singular"
+        },
+        "del": {
+          "word": "del",
+          "meaning": "的（de + el 缩合词）",
+          "en": "of the",
+          "es": "Contracción de la preposición 'de' y el artículo determinado masculino singular 'el'.",
+          "lemma": "del",
+          "pos": "contracción de preposición y artículo"
+        },
+        "depende": {
+          "word": "depende",
+          "meaning": "取决于",
+          "en": "depends",
+          "es": "Estar condicionado o subordinado algo a una circunstancia o causa determinada.",
+          "lemma": "depender",
+          "pos": "verbo, presente de indicativo, 3.ª persona del singular"
+        },
+        "desconocida": {
+          "word": "desconocida",
+          "meaning": "陌生的，未知的",
+          "en": "unknown, unfamiliar",
+          "es": "Que no es conocida o familiar para alguien.",
+          "lemma": "desconocido",
+          "pos": "adjetivo calificativo, femenino singular"
+        },
+        "dicho": {
+          "word": "dicho",
+          "meaning": "所说的（内容）",
+          "en": "said, what has been said",
+          "es": "Participio sustantivado del verbo decir; lo que se ha expresado con palabras.",
+          "lemma": "decir",
+          "pos": "sustantivo masculino singular (participio sustantivado)"
+        },
+        "diferencia": {
+          "word": "diferencia",
+          "meaning": "区别，差异",
+          "en": "difference",
+          "es": "Cualidad, accidente o rasgo por el cual una cosa se distingue de otra.",
+          "lemma": "diferencia",
+          "pos": "sustantivo, femenino singular"
+        },
+        "dificultad": {
+          "word": "dificultad",
+          "meaning": "难处，困难",
+          "en": "difficulty",
+          "es": "Cualidad de difícil; inconveniente o complicación que se opone a la realización o comprensión de algo.",
+          "lemma": "dificultad",
+          "pos": "sustantivo, femenino singular"
+        },
+        "discursivo": {
+          "word": "discursivo",
+          "meaning": "话语的，篇章的",
+          "en": "discursive",
+          "es": "Perteneciente o relativo al discurso o a las prácticas comunicativas estructuradas.",
+          "lemma": "discursivo",
+          "pos": "adjetivo, masculino singular"
+        },
+        "distancia": {
+          "word": "distancia",
+          "meaning": "距离，疏离感",
+          "en": "distance",
+          "es": "Espacio, intervalo o falta de cercanía y familiaridad entre personas o cosas.",
+          "lemma": "distancia",
+          "pos": "sustantivo, femenino singular"
+        },
+        "distinguir": {
+          "word": "distinguir",
+          "meaning": "区分，辨别",
+          "en": "to distinguish",
+          "es": "Reconocer o percibir las diferencias que separan una cosa de otra.",
+          "lemma": "distinguir",
+          "pos": "verbo, infinitivo"
+        },
+        "documento": {
+          "word": "documento",
+          "meaning": "文件，文书",
+          "en": "document",
+          "es": "Escrito, gráfico o soporte digital que ilustra o proporciona información formal sobre un asunto.",
+          "lemma": "documento",
+          "pos": "sustantivo, masculino singular"
+        },
+        "educada": {
+          "word": "educada",
+          "meaning": "有礼貌的",
+          "en": "polite, well-mannered",
+          "es": "Que muestra buenas maneras, cortesía y corrección social.",
+          "lemma": "educado",
+          "pos": "adjetivo, femenino singular"
+        },
+        "efecto": {
+          "word": "efecto",
+          "meaning": "效果，后果",
+          "en": "effect",
+          "es": "Aquello que sigue por virtud de una causa; impresión o repercusión que produce algo.",
+          "lemma": "efecto",
+          "pos": "sustantivo, masculino singular"
+        },
+        "elección": {
+          "word": "elección",
+          "meaning": "选择",
+          "en": "choice, selection",
+          "es": "Acción y resultado de elegir o preferir una opción entre varias.",
+          "lemma": "elección",
+          "pos": "sustantivo, femenino singular"
+        },
+        "elegida": {
+          "word": "elegida",
+          "meaning": "所选的",
+          "en": "chosen, selected",
+          "es": "Que ha sido seleccionada o escogida con preferencia sobre otras.",
+          "lemma": "elegido",
+          "pos": "adjetivo (participio), femenino singular"
+        },
+        "ello": {
+          "word": "ello",
+          "meaning": "此，这件事情",
+          "en": "this, that, it",
+          "es": "Pronombre demostrativo neutro que remite a una idea, hecho o proposición mencionada previamente.",
+          "lemma": "ello",
+          "pos": "pronombre demostrativo neutro"
+        },
+        "embargo": {
+          "word": "embargo",
+          "meaning": "然而（在 sin embargo 中）",
+          "en": "however, nevertheless (in 'sin embargo')",
+          "es": "Elemento de la locución adverbial 'sin embargo', que expresa contraposición o limitación frente a lo dicho.",
+          "lemma": "embargo",
+          "pos": "sustantivo masculino singular (componente de locución adverbial)"
+        },
+        "emisor": {
+          "word": "emisor",
+          "meaning": "发送者，发信人",
+          "en": "sender, speaker, emitter",
+          "es": "Persona o entidad que genera y transmite un mensaje en un acto de comunicación.",
+          "lemma": "emisor",
+          "pos": "sustantivo, masculino singular"
+        },
+        "empieza": {
+          "word": "empieza",
+          "meaning": "开始",
+          "en": "begins, starts",
+          "es": "Dar principio o inicio a una acción, proceso o estado.",
+          "lemma": "empezar",
+          "pos": "verbo, presente de indicativo, 3.ª persona del singular"
+        },
+        "empleen": {
+          "word": "empleen",
+          "meaning": "被使用",
+          "en": "are used, are employed",
+          "es": "Usar, utilizar o poner en práctica una palabra o medio con un fin específico.",
+          "lemma": "emplear",
+          "pos": "verbo, presente de subjuntivo, 3.ª persona del plural"
+        },
+        "entre": {
+          "word": "entre",
+          "meaning": "在……之间",
+          "en": "between, among",
+          "es": "Preposición que indica la situación o relación en medio de dos o más cosas o personas.",
+          "lemma": "entre",
+          "pos": "preposición"
+        },
+        "envíe": {
+          "word": "envíe",
+          "meaning": "发送",
+          "en": "sends, send",
+          "es": "Hacer que algo llegue a un destino o ponerlo en camino hacia una persona.",
+          "lemma": "enviar",
+          "pos": "verbo, presente de subjuntivo, 3.ª persona del singular"
+        },
+        "equivale": {
+          "word": "equivale",
+          "meaning": "等同于，相当于",
+          "en": "is equivalent, equals",
+          "es": "Tener igual valor, significación, estimación o efecto que otra cosa.",
+          "lemma": "equivaler",
+          "pos": "verbo, presente de indicativo, 3.ª persona del singular"
+        },
+        "equivalente": {
+          "word": "equivalente",
+          "meaning": "对应词，对等物",
+          "en": "equivalent, counterpart",
+          "es": "Término, elemento o expresión que tiene un valor, función o sentido semejante o correlativo.",
+          "lemma": "equivalente",
+          "pos": "sustantivo, masculino singular"
+        },
+        "es": {
+          "word": "es",
+          "meaning": "是",
+          "en": "is",
+          "es": "Tener cierta naturaleza, cualidad o estado definitorio y permanente.",
+          "lemma": "ser",
+          "pos": "verbo, presente de indicativo, 3.ª persona del singular"
+        },
+        "esa": {
+          "word": "esa",
+          "meaning": "那个，这种",
+          "en": "that",
+          "es": "Determinante demostrativo femenino singular que señala algo cercano al oyente o mencionado con anterioridad.",
+          "lemma": "ese",
+          "pos": "determinante demostrativo, femenino singular"
+        },
+        "escribe": {
+          "word": "escribe",
+          "meaning": "写信，书写",
+          "en": "writes",
+          "es": "Representar ideas mediante letras o dirigir una comunicación escrita a alguien.",
+          "lemma": "escribir",
+          "pos": "verbo, presente de indicativo, 3.ª persona del singular"
+        },
+        "especialmente": {
+          "word": "especialmente",
+          "meaning": "尤其，特别",
+          "en": "especially, particularly",
+          "es": "De manera especial, singular o preferente respecto a los demás casos.",
+          "lemma": "especialmente",
+          "pos": "adverbio"
+        },
+        "esperar": {
+          "word": "esperar",
+          "meaning": "期盼，预期",
+          "en": "to expect",
+          "es": "Considerar probable que acontezca un hecho determinado; tener expectativas de algo.",
+          "lemma": "esperar",
+          "pos": "verbo, infinitivo"
+        },
+        "establecer": {
+          "word": "establecer",
+          "meaning": "建立，设定",
+          "en": "to establish",
+          "es": "Fundar, fijar o dar origen formal a una relación, regla o situación.",
+          "lemma": "establecer",
+          "pos": "verbo, infinitivo"
+        },
+        "estructura": {
+          "word": "estructura",
+          "meaning": "结构",
+          "en": "structure",
+          "es": "Disposición, orden o configuración de las partes que integran un todo coherente.",
+          "lemma": "estructura",
+          "pos": "sustantivo, femenino singular"
+        },
+        "excesivamente": {
+          "word": "excesivamente",
+          "meaning": "过度地，过分地",
+          "en": "excessively, overly",
+          "es": "De un modo que sobrepasa los límites razonables, convenientes o proporcionados.",
+          "lemma": "excesivamente",
+          "pos": "adverbio"
+        },
+        "exigentes": {
+          "word": "exigentes",
+          "meaning": "苛刻的，具挑战性的",
+          "en": "demanding, challenging",
+          "es": "Que demanda gran esfuerzo, rigor, capacidad o atención rigurosa.",
+          "lemma": "exigente",
+          "pos": "adjetivo, plural común"
+        },
+        "expectativas": {
+          "word": "expectativas",
+          "meaning": "预期，期待",
+          "en": "expectations",
+          "es": "Esperanzas o supuestos previos que una persona abriga respecto al desarrollo de un acontecimiento.",
+          "lemma": "expectativa",
+          "pos": "sustantivo, femenino plural"
+        },
+        "explicitarse": {
+          "word": "explicitarse",
+          "meaning": "明确表达出，阐明",
+          "en": "to be made explicit",
+          "es": "Manifestar o poner en claro algo de forma expresa y sin ambigüedades.",
+          "lemma": "explicitar",
+          "pos": "verbo pronominal, infinitivo"
+        },
+        "expresión": {
+          "word": "expresión",
+          "meaning": "表达，说法",
+          "en": "expression, phrase",
+          "es": "Palabra, locución o conjunto de vocablos con que se manifiesta un pensamiento o intención.",
+          "lemma": "expresión",
+          "pos": "sustantivo, femenino singular"
+        },
+        "extensa": {
+          "word": "extensa",
+          "meaning": "冗长的，篇幅长的",
+          "en": "long, extensive",
+          "es": "Que tiene mucha amplitud, desarrollo o longitud formal en sus términos.",
+          "lemma": "extenso",
+          "pos": "adjetivo, femenino singular"
+        },
+        "finalidad": {
+          "word": "finalidad",
+          "meaning": "目的，宗旨",
+          "en": "purpose, aim",
+          "es": "Fin o propósito hacia el cual se encamina deliberadamente una acción o proceso.",
+          "lemma": "finalidad",
+          "pos": "sustantivo, femenino singular"
+        },
+        "forma": {
+          "word": "forma",
+          "meaning": "方式",
+          "en": "manner, way",
+          "es": "Modo, estilo o manera particular de ejecutar una acción o conducirse.",
+          "lemma": "forma",
+          "pos": "sustantivo, femenino singular"
+        },
+        "formular": {
+          "word": "formular",
+          "meaning": "提出，陈述",
+          "en": "to formulate, to put forward",
+          "es": "Expresar o manifestar algo, como una petición o pregunta, en términos claros y precisos.",
+          "lemma": "formular",
+          "pos": "verbo, infinitivo"
+        },
+        "frialdad": {
+          "word": "frialdad",
+          "meaning": "冷淡，疏离",
+          "en": "coldness, aloofness",
+          "es": "Cualidad de frío; falta de afecto, calor humano o cercanía emocional en el trato.",
+          "lemma": "frialdad",
+          "pos": "sustantivo, femenino singular"
+        },
+        "fórmula": {
+          "word": "fórmula",
+          "meaning": "惯用表达，表述公式",
+          "en": "formula, conventional phrase",
+          "es": "Modo fijado y tradicional de expresar un concepto o trámite de cortesía en el discurso.",
+          "lemma": "fórmula",
+          "pos": "sustantivo, femenino singular"
+        },
+        "fórmulas": {
+          "word": "fórmulas",
+          "meaning": "惯用语，套话",
+          "en": "formulas, set phrases",
+          "es": "Conjunto de enunciados convencionales pautados por el uso social o protocolario.",
+          "lemma": "fórmula",
+          "pos": "sustantivo, femenino plural"
+        },
+        "gramatical": {
+          "word": "gramatical",
+          "meaning": "语法的",
+          "en": "grammatical",
+          "es": "Perteneciente o relativo a la gramática y a las reglas que rigen una lengua.",
+          "lemma": "gramatical",
+          "pos": "adjetivo, común en cuanto al género, singular"
+        },
+        "género": {
+          "word": "género",
+          "meaning": "体裁，类型",
+          "en": "genre, type",
+          "es": "Clase o categoría textual de comunicación discursiva que responde a fines y pautas formales comunes.",
+          "lemma": "género",
+          "pos": "sustantivo, masculino singular"
+        },
+        "habría": {
+          "word": "habría",
+          "meaning": "应该，需要（与 que 构成 habría que）",
+          "en": "would be (habría que: one should, there would be a need to)",
+          "es": "Forma impersonal del verbo haber en condicional simple que, seguida de 'que' e infinitivo, denota conveniencia u obligación.",
+          "lemma": "haber",
+          "pos": "verbo auxiliar impersonal, condicional simple"
+        },
+        "idioma": {
+          "word": "idioma",
+          "meaning": "语言",
+          "en": "language",
+          "es": "Lengua propia o sistema de signos lingüísticos de una comunidad o nación.",
+          "lemma": "idioma",
+          "pos": "sustantivo, masculino singular"
+        },
+        "idéntico": {
+          "word": "idéntico",
+          "meaning": "完全相同的",
+          "en": "identical",
+          "es": "Exactamente igual o indistinguible en todas sus cualidades y propósito.",
+          "lemma": "idéntico",
+          "pos": "adjetivo, masculino singular"
         }
       },
       "dict": {
@@ -32668,7 +33052,55 @@
         "debe": "必须，应当",
         "debería": "应该，不应当（表建议或判断）",
         "deja": "不失为，终究是（与 no ... de ser 连用）",
-        "dejar": "保留为，留在（某种状态）"
+        "dejar": "保留为，留在（某种状态）",
+        "dejaría": "会搁置，会忽略",
+        "del": "的（de + el 缩合词）",
+        "depende": "取决于",
+        "desconocida": "陌生的，未知的",
+        "dicho": "所说的（内容）",
+        "diferencia": "区别，差异",
+        "dificultad": "难处，困难",
+        "discursivo": "话语的，篇章的",
+        "distancia": "距离，疏离感",
+        "distinguir": "区分，辨别",
+        "documento": "文件，文书",
+        "educada": "有礼貌的",
+        "efecto": "效果，后果",
+        "elección": "选择",
+        "elegida": "所选的",
+        "ello": "此，这件事情",
+        "embargo": "然而（在 sin embargo 中）",
+        "emisor": "发送者，发信人",
+        "empieza": "开始",
+        "empleen": "被使用",
+        "entre": "在……之间",
+        "envíe": "发送",
+        "equivale": "等同于，相当于",
+        "equivalente": "对应词，对等物",
+        "es": "是",
+        "esa": "那个，这种",
+        "escribe": "写信，书写",
+        "especialmente": "尤其，特别",
+        "esperar": "期盼，预期",
+        "establecer": "建立，设定",
+        "estructura": "结构",
+        "excesivamente": "过度地，过分地",
+        "exigentes": "苛刻的，具挑战性的",
+        "expectativas": "预期，期待",
+        "explicitarse": "明确表达出，阐明",
+        "expresión": "表达，说法",
+        "extensa": "冗长的，篇幅长的",
+        "finalidad": "目的，宗旨",
+        "forma": "方式",
+        "formular": "提出，陈述",
+        "frialdad": "冷淡，疏离",
+        "fórmula": "惯用表达，表述公式",
+        "fórmulas": "惯用语，套话",
+        "gramatical": "语法的",
+        "género": "体裁，类型",
+        "habría": "应该，需要（与 que 构成 habría que）",
+        "idioma": "语言",
+        "idéntico": "完全相同的"
       },
       "library": "core",
       "core_key": "C1:0",
@@ -33003,10 +33435,10 @@
   },
   "core_rotation_v34": 4,
   "teaching_api": {
-    "date": "2026-12-29",
-    "calls": 5,
-    "core": 2,
-    "news": 3
+    "date": "2026-12-30",
+    "calls": 2,
+    "core": 1,
+    "news": 1
   },
   "course_status_v34": {
     "authored_total": 30,
@@ -33024,22 +33456,22 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-29T21:51:47.480264+00:00",
+    "run_at": "2026-12-30T01:36:24.006563+00:00",
     "new_published": 0,
     "new_ids": [],
     "pending": 2,
-    "api_remaining": 0,
-    "api_error": "HTTP 503",
-    "next_retry_utc": "2026-12-29T15:30:08.130323+00:00"
+    "api_remaining": 3,
+    "api_error": "",
+    "next_retry_utc": null
   },
   "api_health_v41": {
     "last_model": "gemini-3.8-flash",
     "last_scope": "news",
-    "last_attempt": "2026-12-29T15:00:05.059118+00:00",
-    "consecutive_failures": 1,
-    "retry_after": 1798558208.130323,
-    "last_error": "HTTP 503",
-    "last_http": 503,
-    "last_success": "2026-12-29T03:14:34.979437+00:00"
+    "last_attempt": "2026-12-30T01:36:13.380496+00:00",
+    "consecutive_failures": 0,
+    "retry_after": 0,
+    "last_error": "",
+    "last_http": 200,
+    "last_success": "2026-12-30T01:36:23.769057+00:00"
   }
 }
