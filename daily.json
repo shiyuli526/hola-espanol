@@ -33370,6 +33370,390 @@
           "es": "Clase de palabras sin significado léxico fijo que señalan o sustituyen a un sustantivo.",
           "lemma": "pronombre",
           "pos": "sustantivo masculino plural"
+        },
+        "propias": {
+          "word": "propias",
+          "meaning": "特有的，固有的",
+          "en": "characteristic, inherent, specific to",
+          "es": "Pertenecientes de manera exclusiva o característica a alguien o algo.",
+          "lemma": "propio",
+          "pos": "adjetivo femenino plural"
+        },
+        "práctico": {
+          "word": "práctico",
+          "meaning": "实际的，实用的",
+          "en": "practical",
+          "es": "Relativo a la aplicación directa o a la utilidad concreta en la realidad.",
+          "lemma": "práctico",
+          "pos": "adjetivo masculino singular"
+        },
+        "puede": {
+          "word": "puede",
+          "meaning": "能够，可以",
+          "en": "can, may, is able to",
+          "es": "Tiene la capacidad, facultad o posibilidad de hacer algo.",
+          "lemma": "poder",
+          "pos": "verbo presente de indicativo tercera persona del singular"
+        },
+        "punto": {
+          "word": "punto",
+          "meaning": "程度（见于 hasta qué punto）",
+          "en": "point, extent, degree",
+          "es": "Grado, límite o extremo al que llega una situación o acción.",
+          "lemma": "punto",
+          "pos": "sustantivo masculino singular"
+        },
+        "que": {
+          "word": "que",
+          "meaning": "连接词/关系代词：引导从句或作“那个/所……的”",
+          "en": "that, which, who",
+          "es": "Pronombre o conjunción que introduce oraciones subordinadas sustantivas o de relativo.",
+          "lemma": "que",
+          "pos": "pronombre relativo / conjunción subordinante"
+        },
+        "quien": {
+          "word": "quien",
+          "meaning": "……的人（单数关系代词）",
+          "en": "who, the person who",
+          "es": "Pronombre relativo que designa a una persona no especificada.",
+          "lemma": "quien",
+          "pos": "pronombre relativo singular"
+        },
+        "quienes": {
+          "word": "quienes",
+          "meaning": "……的人（复数关系代词）",
+          "en": "who, those who",
+          "es": "Pronombre relativo que designa a varias personas de modo colectivo o indefinido.",
+          "lemma": "quien",
+          "pos": "pronombre relativo plural"
+        },
+        "quizá": {
+          "word": "quizá",
+          "meaning": "也许，可能",
+          "en": "perhaps, maybe",
+          "es": "Adverbio que indica duda o probabilidad de un hecho.",
+          "lemma": "quizá",
+          "pos": "adverbio de duda"
+        },
+        "qué": {
+          "word": "qué",
+          "meaning": "多么/什么（感叹或疑问词）",
+          "en": "what, which",
+          "es": "Pronombre o adjetivo interrogativo o exclamativo que indaga sobre la identidad, cualidad o cantidad de algo.",
+          "lemma": "qué",
+          "pos": "pronombre/determinante interrogativo"
+        },
+        "reconocer": {
+          "word": "reconocer",
+          "meaning": "承认，认识到",
+          "en": "to acknowledge, to recognize",
+          "es": "Aceptar como cierta o válida una realidad o circunstancia.",
+          "lemma": "reconocer",
+          "pos": "verbo infinitivo"
+        },
+        "reconocible": {
+          "word": "reconocible",
+          "meaning": "可辨认的，易认出的",
+          "en": "recognizable",
+          "es": "Que puede ser identificado o distinguido con facilidad.",
+          "lemma": "reconocible",
+          "pos": "adjetivo invariable en género singular"
+        },
+        "reducirse": {
+          "word": "reducirse",
+          "meaning": "简化为，缩小为",
+          "en": "to be reduced to, to boil down to",
+          "es": "Limitarse o quedar circunscrito a un solo aspecto o condición.",
+          "lemma": "reducirse",
+          "pos": "verbo pronominal infinitivo"
+        },
+        "registro": {
+          "word": "registro",
+          "meaning": "语域，语体",
+          "en": "register (linguistics)",
+          "es": "Modo de expresarse adecuado a una situación comunicativa concreta.",
+          "lemma": "registro",
+          "pos": "sustantivo masculino singular"
+        },
+        "relación": {
+          "word": "relación",
+          "meaning": "关系，联系",
+          "en": "relationship, connection",
+          "es": "Trato, correspondencia o vínculo existente entre personas o cosas.",
+          "lemma": "relación",
+          "pos": "sustantivo femenino singular"
+        },
+        "reproducir": {
+          "word": "reproducir",
+          "meaning": "复现，再现",
+          "en": "to reproduce, to replicate",
+          "es": "Volver a hacer presente o copiar exactamente algo ya existente.",
+          "lemma": "reproducir",
+          "pos": "verbo infinitivo"
+        },
+        "respetar": {
+          "word": "respetar",
+          "meaning": "保留，遵守，尊重",
+          "en": "to respect, to preserve, to adhere to",
+          "es": "Conservar o no alterar una propiedad, norma o valor.",
+          "lemma": "respetar",
+          "pos": "verbo infinitivo"
+        },
+        "resulta": {
+          "word": "resulta",
+          "meaning": "显得，表现为，带来（感受）",
+          "en": "turns out to be, proves to be",
+          "es": "Produce un determinado efecto o causa cierta impresión al experimentarse.",
+          "lemma": "resultar",
+          "pos": "verbo presente de indicativo tercera persona del singular"
+        },
+        "revela": {
+          "word": "revela",
+          "meaning": "揭示，显露",
+          "en": "reveals, shows",
+          "es": "Descubre o manifiesta algo que no resultaba evidente a primera vista.",
+          "lemma": "revelar",
+          "pos": "verbo presente de indicativo tercera persona del singular"
+        },
+        "rigor": {
+          "word": "rigor",
+          "meaning": "严谨，严密（见于 en rigor）",
+          "en": "rigor, strictness (in rigor = strictly speaking)",
+          "es": "Exactitud y precisión metódica aplicada a un análisis o definición.",
+          "lemma": "rigor",
+          "pos": "sustantivo masculino singular"
+        },
+        "se": {
+          "word": "se",
+          "meaning": "自反/被动/非人称代词",
+          "en": "oneself / itself / passive marker",
+          "es": "Pronombre personal usado para indicar reflexividad, pasividad o impersonalidad.",
+          "lemma": "se",
+          "pos": "pronombre personal / marca de impersonalidad o pasiva refleja"
+        },
+        "sea": {
+          "word": "sea",
+          "meaning": "是，为（虚拟式）",
+          "en": "be, is (subjunctive)",
+          "es": "Tenga existencia, condición o cualidad (modo que expresa posibilidad, duda o deseo).",
+          "lemma": "ser",
+          "pos": "verbo presente de subjuntivo tercera persona del singular"
+        },
+        "sencilla": {
+          "word": "sencilla",
+          "meaning": "简单的，简明的",
+          "en": "simple, straightforward",
+          "es": "Que no ofrece dificultad o complejidad en su composición o comprensión.",
+          "lemma": "sencillo",
+          "pos": "adjetivo femenino singular"
+        },
+        "sentado": {
+          "word": "sentado",
+          "meaning": "想当然，理所当然（见于 dar por sentado）",
+          "en": "taken for granted (in dar por sentado)",
+          "es": "Admitido o aceptado como indiscutible o evidente de antemano.",
+          "lemma": "sentar",
+          "pos": "participio masculino singular (en locución verbal)"
+        },
+        "sentido": {
+          "word": "sentido",
+          "meaning": "含义，意义",
+          "en": "meaning, sense",
+          "es": "Significado o interpretación intrínseca de una palabra o enunciado.",
+          "lemma": "sentido",
+          "pos": "sustantivo masculino singular"
+        },
+        "ser": {
+          "word": "ser",
+          "meaning": "是，处于……状态",
+          "en": "to be",
+          "es": "Tener cierta naturaleza, cualidad o carácter intrínseco.",
+          "lemma": "ser",
+          "pos": "verbo infinitivo"
+        },
+        "sería": {
+          "word": "sería",
+          "meaning": "会是，应当是（条件式）",
+          "en": "would be",
+          "es": "Forma condicional que indica la cualidad de ser sujeta a una hipótesis.",
+          "lemma": "ser",
+          "pos": "verbo condicional simple tercera persona del singular"
+        },
+        "señal": {
+          "word": "señal",
+          "meaning": "迹象，标志，表示",
+          "en": "sign, token, indication",
+          "es": "Indicio, muestra o manifestación exterior que da a conocer algo.",
+          "lemma": "señal",
+          "pos": "sustantivo femenino singular"
+        },
+        "simplificación": {
+          "word": "simplificación",
+          "meaning": "简化，过分简略",
+          "en": "simplification",
+          "es": "Acción de reducir un asunto complejo a elementos elementales, a veces perdiendo matices.",
+          "lemma": "simplificación",
+          "pos": "sustantivo femenino singular"
+        },
+        "sino": {
+          "word": "sino",
+          "meaning": "而是（用于否定后引出转折对照）",
+          "en": "but (rather)",
+          "es": "Conjunción adversativa que contrapone un concepto afirmativo a uno negativo previo.",
+          "lemma": "sino",
+          "pos": "conjunción adversativa"
+        },
+        "sirve": {
+          "word": "sirve",
+          "meaning": "用于，起到……作用",
+          "en": "serves to, is used to",
+          "es": "Es apto, útil o está destinado para un determinado fin.",
+          "lemma": "servir",
+          "pos": "verbo presente de indicativo tercera persona del singular"
+        },
+        "situación": {
+          "word": "situación",
+          "meaning": "情境，境况，场合",
+          "en": "situation, context, circumstance",
+          "es": "Conjunto de circunstancias o estado de cosas en un momento dado.",
+          "lemma": "situación",
+          "pos": "sustantivo femenino singular"
+        },
+        "sostener": {
+          "word": "sostener",
+          "meaning": "主张，持……观点",
+          "en": "to maintain, to argue, to hold",
+          "es": "Defender o afirmar con firmeza una idea o proposición.",
+          "lemma": "sostener",
+          "pos": "verbo infinitivo"
+        },
+        "su": {
+          "word": "su",
+          "meaning": "他/她/它的（物主代词）",
+          "en": "his, her, its, their",
+          "es": "Determinante posesivo de tercera persona que indica pertenencia.",
+          "lemma": "su",
+          "pos": "determinante posesivo singular"
+        },
+        "suavizar": {
+          "word": "suavizar",
+          "meaning": "缓和，淡化",
+          "en": "to soften, to mitigate, to tone down",
+          "es": "Hacer menos duro, directo o tajante un mensaje o petición.",
+          "lemma": "suavizar",
+          "pos": "verbo infinitivo"
+        },
+        "supuestos": {
+          "word": "supuestos",
+          "meaning": "预设，假定，前提",
+          "en": "assumptions, presuppositions",
+          "es": "Ideas o premisas que se dan por sentadas sin necesidad de demostración.",
+          "lemma": "supuesto",
+          "pos": "sustantivo masculino plural"
+        },
+        "tampoco": {
+          "word": "tampoco",
+          "meaning": "也不，同样不",
+          "en": "neither, nor, either (after negative)",
+          "es": "Adverbio que niega una cosa después de haberse negado otra.",
+          "lemma": "tampoco",
+          "pos": "adverbio de negación"
+        },
+        "tanto": {
+          "word": "tanto",
+          "meaning": "无论是……（见于 tanto... como）",
+          "en": "both (in tanto... como)",
+          "es": "Elemento correlativo que introduce el primer término de una equivalencia o inclusión.",
+          "lemma": "tanto",
+          "pos": "adverbio correlativo"
+        },
+        "texto": {
+          "word": "texto",
+          "meaning": "文本，语篇",
+          "en": "text",
+          "es": "Enunciado o conjunto de enunciados coherentes y estructurados producidos por escrito.",
+          "lemma": "texto",
+          "pos": "sustantivo masculino singular"
+        },
+        "tiene": {
+          "word": "tiene",
+          "meaning": "有，具有",
+          "en": "has, possesses",
+          "es": "Posee o guarda dentro de sí cierta cualidad o elemento.",
+          "lemma": "tener",
+          "pos": "verbo presente de indicativo tercera persona del singular"
+        },
+        "toda": {
+          "word": "toda",
+          "meaning": "所有，每一个（阴性单数）",
+          "en": "every, any, whole",
+          "es": "Determinante indefinido que hace referencia a la totalidad de miembros de una categoría.",
+          "lemma": "todo",
+          "pos": "determinante indefinido femenino singular"
+        },
+        "todas": {
+          "word": "todas",
+          "meaning": "所有，一切（见于 a todas luces）",
+          "en": "all (in a todas luces)",
+          "es": "Determinante indefinido femenino plural que designa la totalidad.",
+          "lemma": "todo",
+          "pos": "determinante indefinido femenino plural"
+        },
+        "traducción": {
+          "word": "traducción",
+          "meaning": "翻译，译文",
+          "en": "translation",
+          "es": "Expresión en una lengua de lo que ha sido expresado previamente en otra.",
+          "lemma": "traducción",
+          "pos": "sustantivo femenino singular"
+        },
+        "tranquilizador": {
+          "word": "tranquilizador",
+          "meaning": "令人安心的，使人放心的",
+          "en": "reassuring, calming",
+          "es": "Que infunde sosiego, calma o elimina la inquietud.",
+          "lemma": "tranquilizador",
+          "pos": "adjetivo masculino singular"
+        },
+        "transmitir": {
+          "word": "transmitir",
+          "meaning": "传达，传达出",
+          "en": "to convey, to transmit",
+          "es": "Hacer llegar a otros un mensaje, sentimiento o idea.",
+          "lemma": "transmitir",
+          "pos": "verbo infinitivo"
+        },
+        "tratamiento": {
+          "word": "tratamiento",
+          "meaning": "称谓，称呼方式",
+          "en": "form of address, title",
+          "es": "Título o pronombre con el que se dirige a una persona según la cortesía social.",
+          "lemma": "tratamiento",
+          "pos": "sustantivo masculino singular"
+        },
+        "uno": {
+          "word": "uno",
+          "meaning": "其中之一，一个",
+          "en": "one",
+          "es": "Pronombre indefinido que señala a un elemento individual de un grupo.",
+          "lemma": "uno",
+          "pos": "pronombre indefinido masculino singular"
+        },
+        "utilidad": {
+          "word": "utilidad",
+          "meaning": "效用，实用价值",
+          "en": "utility, usefulness",
+          "es": "Cualidad de ser beneficioso, provechoso o práctico para un propósito.",
+          "lemma": "utilidad",
+          "pos": "sustantivo femenino singular"
+        },
+        "utilizado": {
+          "word": "utilizado",
+          "meaning": "被使用的，所用的",
+          "en": "used, employed",
+          "es": "Que ha sido puesto en práctica o empleado para un determinado propósito.",
+          "lemma": "utilizar",
+          "pos": "participio masculino singular"
         }
       },
       "dict": {
@@ -33532,7 +33916,55 @@
         "pretendió": "意图，企图",
         "previa": "先前的",
         "primera": "第一，首次的",
-        "pronombres": "代词（复数）"
+        "pronombres": "代词（复数）",
+        "propias": "特有的，固有的",
+        "práctico": "实际的，实用的",
+        "puede": "能够，可以",
+        "punto": "程度（见于 hasta qué punto）",
+        "que": "连接词/关系代词：引导从句或作“那个/所……的”",
+        "quien": "……的人（单数关系代词）",
+        "quienes": "……的人（复数关系代词）",
+        "quizá": "也许，可能",
+        "qué": "多么/什么（感叹或疑问词）",
+        "reconocer": "承认，认识到",
+        "reconocible": "可辨认的，易认出的",
+        "reducirse": "简化为，缩小为",
+        "registro": "语域，语体",
+        "relación": "关系，联系",
+        "reproducir": "复现，再现",
+        "respetar": "保留，遵守，尊重",
+        "resulta": "显得，表现为，带来（感受）",
+        "revela": "揭示，显露",
+        "rigor": "严谨，严密（见于 en rigor）",
+        "se": "自反/被动/非人称代词",
+        "sea": "是，为（虚拟式）",
+        "sencilla": "简单的，简明的",
+        "sentado": "想当然，理所当然（见于 dar por sentado）",
+        "sentido": "含义，意义",
+        "ser": "是，处于……状态",
+        "sería": "会是，应当是（条件式）",
+        "señal": "迹象，标志，表示",
+        "simplificación": "简化，过分简略",
+        "sino": "而是（用于否定后引出转折对照）",
+        "sirve": "用于，起到……作用",
+        "situación": "情境，境况，场合",
+        "sostener": "主张，持……观点",
+        "su": "他/她/它的（物主代词）",
+        "suavizar": "缓和，淡化",
+        "supuestos": "预设，假定，前提",
+        "tampoco": "也不，同样不",
+        "tanto": "无论是……（见于 tanto... como）",
+        "texto": "文本，语篇",
+        "tiene": "有，具有",
+        "toda": "所有，每一个（阴性单数）",
+        "todas": "所有，一切（见于 a todas luces）",
+        "traducción": "翻译，译文",
+        "tranquilizador": "令人安心的，使人放心的",
+        "transmitir": "传达，传达出",
+        "tratamiento": "称谓，称呼方式",
+        "uno": "其中之一，一个",
+        "utilidad": "效用，实用价值",
+        "utilizado": "被使用的，所用的"
       },
       "library": "core",
       "core_key": "C1:0",
@@ -33868,9 +34300,9 @@
   "core_rotation_v34": 4,
   "teaching_api": {
     "date": "2026-12-31",
-    "calls": 2,
-    "core": 1,
-    "news": 1
+    "calls": 4,
+    "core": 2,
+    "news": 2
   },
   "course_status_v34": {
     "authored_total": 30,
@@ -33888,22 +34320,22 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-31T01:22:57.084356+00:00",
+    "run_at": "2026-12-31T14:32:08.452308+00:00",
     "new_published": 0,
     "new_ids": [],
     "pending": 2,
-    "api_remaining": 3,
-    "api_error": "ReadTimeout",
-    "next_retry_utc": "2026-12-31T01:52:56.926504+00:00"
+    "api_remaining": 1,
+    "api_error": "HTTP 503",
+    "next_retry_utc": "2026-12-31T15:02:08.240003+00:00"
   },
   "api_health_v41": {
     "last_model": "gemini-3.8-flash",
     "last_scope": "news",
-    "last_attempt": "2026-12-31T01:20:26.825635+00:00",
+    "last_attempt": "2026-12-31T14:31:59.050052+00:00",
     "consecutive_failures": 1,
-    "retry_after": 1798681976.926504,
-    "last_error": "ReadTimeout",
-    "last_http": null,
-    "last_success": "2026-12-31T01:20:23.736864+00:00"
+    "retry_after": 1798729328.240003,
+    "last_error": "HTTP 503",
+    "last_http": 503,
+    "last_success": "2026-12-31T14:31:55.509203+00:00"
   }
 }
