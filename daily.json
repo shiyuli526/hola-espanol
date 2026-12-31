@@ -32986,6 +32986,390 @@
           "es": "Exactamente igual o indistinguible en todas sus cualidades y propósito.",
           "lemma": "idéntico",
           "pos": "adjetivo, masculino singular"
+        },
+        "imaginar": {
+          "word": "imaginar",
+          "meaning": "想象",
+          "en": "to imagine",
+          "es": "Representar en la mente la imagen o idea de algo.",
+          "lemma": "imaginar",
+          "pos": "verbo infinitivo"
+        },
+        "implícito": {
+          "word": "implícito",
+          "meaning": "隐含的，不言自明的",
+          "en": "implicit",
+          "es": "Que se entiende incluido en otra cosa sin expresarlo de manera explícita.",
+          "lemma": "implícito",
+          "pos": "adjetivo masculino singular"
+        },
+        "importancia": {
+          "word": "importancia",
+          "meaning": "重要性",
+          "en": "importance",
+          "es": "Cualidad de lo que tiene valor, entidad o interés relevante.",
+          "lemma": "importancia",
+          "pos": "sustantivo femenino singular"
+        },
+        "información": {
+          "word": "información",
+          "meaning": "信息",
+          "en": "information",
+          "es": "Conjunto de datos o conocimientos transmitidos sobre un tema o hecho.",
+          "lemma": "información",
+          "pos": "sustantivo femenino singular"
+        },
+        "injustificada": {
+          "word": "injustificada",
+          "meaning": "无正当理由的，不合理的",
+          "en": "unjustified",
+          "es": "Que carece de motivo suficiente, razón o justificación válida.",
+          "lemma": "injustificado",
+          "pos": "adjetivo femenino singular"
+        },
+        "intención": {
+          "word": "intención",
+          "meaning": "意图，目的",
+          "en": "intention",
+          "es": "Propósito o fin con que se hace o se dice algo.",
+          "lemma": "intención",
+          "pos": "sustantivo femenino singular"
+        },
+        "intercambio": {
+          "word": "intercambio",
+          "meaning": "交流，交换",
+          "en": "exchange",
+          "es": "Acción recíproca de comunicarse o compartir algo entre dos o más partes.",
+          "lemma": "intercambio",
+          "pos": "sustantivo masculino singular"
+        },
+        "interlocutores": {
+          "word": "interlocutores",
+          "meaning": "对话者，对话双方",
+          "en": "interlocutors",
+          "es": "Personas que participan en un diálogo o conversación.",
+          "lemma": "interlocutor",
+          "pos": "sustantivo masculino plural"
+        },
+        "interpretarse": {
+          "word": "interpretarse",
+          "meaning": "被理解，被解释",
+          "en": "to be interpreted",
+          "es": "Atribuirse o entenderse un determinado sentido o significación a algo.",
+          "lemma": "interpretar",
+          "pos": "verbo infinitivo con pronombre enclítico"
+        },
+        "intervienen": {
+          "word": "intervienen",
+          "meaning": "参与，介入，起作用",
+          "en": "intervene, take part",
+          "es": "Toman parte o influyen activamente en un asunto o proceso.",
+          "lemma": "intervenir",
+          "pos": "verbo presente de indicativo 3ª persona plural"
+        },
+        "introducir": {
+          "word": "introducir",
+          "meaning": "引入，带来",
+          "en": "to introduce, to bring in",
+          "es": "Hacer que algo comience a formar parte de una situación o contexto.",
+          "lemma": "introducir",
+          "pos": "verbo infinitivo"
+        },
+        "lado": {
+          "word": "lado",
+          "meaning": "边，旁（用于短语 de lado: 置于一旁，忽略）",
+          "en": "side (in 'dejar de lado': to leave aside)",
+          "es": "Parte o aspecto exterior; en la locución 'dejar de lado', prescindir de algo.",
+          "lemma": "lado",
+          "pos": "sustantivo masculino singular"
+        },
+        "le": {
+          "word": "le",
+          "meaning": "对其，给他/她（间接宾语代词）",
+          "en": "to him/her (indirect object pronoun)",
+          "es": "Pronombre personal de tercera persona singular en función de complemento indirecto.",
+          "lemma": "él",
+          "pos": "pronombre personal átono 3ª persona singular"
+        },
+        "lector": {
+          "word": "lector",
+          "meaning": "读者",
+          "en": "reader",
+          "es": "Persona que lee un texto escrito.",
+          "lemma": "lector",
+          "pos": "sustantivo masculino singular"
+        },
+        "lengua": {
+          "word": "lengua",
+          "meaning": "语言",
+          "en": "language",
+          "es": "Sistema de signos verbales que utiliza una comunidad para comunicarse.",
+          "lemma": "lengua",
+          "pos": "sustantivo femenino singular"
+        },
+        "limita": {
+          "word": "limita",
+          "meaning": "局限于（se limita: 仅局限）",
+          "en": "limits (se limita: is limited to)",
+          "es": "Reduce o ciñe algo a unos términos específicos sin ir más allá.",
+          "lemma": "limitar",
+          "pos": "verbo presente de indicativo 3ª persona singular"
+        },
+        "lo": {
+          "word": "lo",
+          "meaning": "…的事情/东西（中性冠词或代词）",
+          "en": "the thing that, what",
+          "es": "Artículo neutro que sustantiva adjetivos, oraciones de relativo o participios.",
+          "lemma": "el",
+          "pos": "artículo neutro"
+        },
+        "luces": {
+          "word": "luces",
+          "meaning": "明摆着，显然（用于 a todas luces）",
+          "en": "lights (in 'a todas luces': clearly, obviously)",
+          "es": "Claridad o inteligencia; en la locución 'a todas luces', con total claridad y certeza.",
+          "lemma": "luz",
+          "pos": "sustantivo femenino plural"
+        },
+        "mantiene": {
+          "word": "mantiene",
+          "meaning": "保持，保留",
+          "en": "maintains, keeps",
+          "es": "Conserva o sostiene algo en su estado, condición o vigencia.",
+          "lemma": "mantener",
+          "pos": "verbo presente de indicativo 3ª persona singular"
+        },
+        "matiz": {
+          "word": "matiz",
+          "meaning": "细微差别，意味",
+          "en": "nuance",
+          "es": "Rasgo poco perceptible o ligera variación que distingue o caracteriza algo.",
+          "lemma": "matiz",
+          "pos": "sustantivo masculino singular"
+        },
+        "misma": {
+          "word": "misma",
+          "meaning": "相同的，同一的",
+          "en": "same",
+          "es": "Idéntica o no diferente de otra ya mencionada.",
+          "lemma": "mismo",
+          "pos": "adjetivo femenino singular"
+        },
+        "mismo": {
+          "word": "mismo",
+          "meaning": "相同的，同一的",
+          "en": "same",
+          "es": "Idéntico en cualidad, clase o número respecto a otro elemento de referencia.",
+          "lemma": "mismo",
+          "pos": "adjetivo masculino singular"
+        },
+        "modifican": {
+          "word": "modifican",
+          "meaning": "改变，更改",
+          "en": "modify, alter",
+          "es": "Cambian o transforman algún aspecto o condición de algo.",
+          "lemma": "modificar",
+          "pos": "verbo presente de indicativo 3ª persona plural"
+        },
+        "más": {
+          "word": "más",
+          "meaning": "更，更加",
+          "en": "more",
+          "es": "Adverbio comparativo que denota superioridad o aumento en grado o cantidad.",
+          "lemma": "más",
+          "pos": "adverbio comparativo"
+        },
+        "necesariamente": {
+          "word": "necesariamente",
+          "meaning": "必然地",
+          "en": "necessarily",
+          "es": "De forma forzosa, inevitable o indispensable.",
+          "lemma": "necesariamente",
+          "pos": "adverbio"
+        },
+        "nunca": {
+          "word": "nunca",
+          "meaning": "从未，绝不",
+          "en": "never",
+          "es": "En ningún momento ni ocasión.",
+          "lemma": "nunca",
+          "pos": "adverbio de tiempo"
+        },
+        "número": {
+          "word": "número",
+          "meaning": "数量，数目",
+          "en": "number, quantity",
+          "es": "Cantidad de elementos o unidades individuales reunidos.",
+          "lemma": "número",
+          "pos": "sustantivo masculino singular"
+        },
+        "objetivo": {
+          "word": "objetivo",
+          "meaning": "目标，目的",
+          "en": "objective, goal",
+          "es": "Fin o meta que se pretende alcanzar con una acción.",
+          "lemma": "objetivo",
+          "pos": "sustantivo masculino singular"
+        },
+        "origen": {
+          "word": "origen",
+          "meaning": "来源，母（用于 idioma de origen: 源语/母语）",
+          "en": "origin, source",
+          "es": "Punto de partida, principio o procedencia de una cosa.",
+          "lemma": "origen",
+          "pos": "sustantivo masculino singular"
+        },
+        "original": {
+          "word": "original",
+          "meaning": "原始的，原文的",
+          "en": "original",
+          "es": "Que sirve de modelo, principio o matriz de donde se toma una copia o traducción.",
+          "lemma": "original",
+          "pos": "adjetivo masculino/femenino singular"
+        },
+        "otra": {
+          "word": "otra",
+          "meaning": "另一个，另外的",
+          "en": "another, other",
+          "es": "Distinta de la que se habla o adicional a ella.",
+          "lemma": "otro",
+          "pos": "determinante indefinido femenino singular"
+        },
+        "palabra": {
+          "word": "palabra",
+          "meaning": "单词，话语",
+          "en": "word",
+          "es": "Unidad lingüística dotada de significado e independientemente articulable.",
+          "lemma": "palabra",
+          "pos": "sustantivo femenino singular"
+        },
+        "palabras": {
+          "word": "palabras",
+          "meaning": "词语，词汇（复数）",
+          "en": "words",
+          "es": "Plural de palabra; unidades del léxico empleadas en la comunicación.",
+          "lemma": "palabra",
+          "pos": "sustantivo femenino plural"
+        },
+        "para": {
+          "word": "para",
+          "meaning": "为了",
+          "en": "in order to, to",
+          "es": "Preposición que denota el fin, propósito o destinatario de una acción.",
+          "lemma": "para",
+          "pos": "preposición"
+        },
+        "participan": {
+          "word": "participan",
+          "meaning": "参与",
+          "en": "participate",
+          "es": "Toman parte en una actividad o acontecimiento colectivo.",
+          "lemma": "participar",
+          "pos": "verbo presente de indicativo 3ª persona plural"
+        },
+        "partida": {
+          "word": "partida",
+          "meaning": "出发，起始（用于 de partida: 源头的）",
+          "en": "departure, source (in 'de partida': source)",
+          "es": "Punto inicial o principio de un proceso o recorrido.",
+          "lemma": "partida",
+          "pos": "sustantivo femenino singular"
+        },
+        "pedir": {
+          "word": "pedir",
+          "meaning": "请求，要求",
+          "en": "to ask, to request",
+          "es": "Solicitar a alguien que dé, haga o conceda algo.",
+          "lemma": "pedir",
+          "pos": "verbo infinitivo"
+        },
+        "persona": {
+          "word": "persona",
+          "meaning": "人",
+          "en": "person",
+          "es": "Individuo de la especie humana considerado en su dimensión singular.",
+          "lemma": "persona",
+          "pos": "sustantivo femenino singular"
+        },
+        "petición": {
+          "word": "petición",
+          "meaning": "请求",
+          "en": "request",
+          "es": "Acción o fórmula con la que se solicita algo a alguien.",
+          "lemma": "petición",
+          "pos": "sustantivo femenino singular"
+        },
+        "por": {
+          "word": "por",
+          "meaning": "因为，通过，按（用于 por primera vez: 第一次）",
+          "en": "by, for (in 'por primera vez': for the first time)",
+          "es": "Preposición que expresa causa, medio, modo o tiempo en diversas locuciones.",
+          "lemma": "por",
+          "pos": "preposición"
+        },
+        "posible": {
+          "word": "posible",
+          "meaning": "可能的",
+          "en": "possible",
+          "es": "Que puede ser, realizarse o suceder según las circunstancias.",
+          "lemma": "posible",
+          "pos": "adjetivo masculino/femenino singular"
+        },
+        "precisamente": {
+          "word": "precisamente",
+          "meaning": "恰恰，确切地",
+          "en": "precisely, exactly",
+          "es": "De manera exacta, puntual o justamente en lo señalado.",
+          "lemma": "precisamente",
+          "pos": "adverbio"
+        },
+        "preguntarse": {
+          "word": "preguntarse",
+          "meaning": "自问，思考",
+          "en": "to ask oneself, to wonder",
+          "es": "Plantearse interiormente una duda o reflexión sobre un tema.",
+          "lemma": "preguntar",
+          "pos": "verbo infinitivo reflexivo"
+        },
+        "presupone": {
+          "word": "presupone",
+          "meaning": "预设，推定",
+          "en": "presupposes",
+          "es": "Da por sentado o asume como previo y necesario cierto hecho o condición.",
+          "lemma": "presuponer",
+          "pos": "verbo presente de indicativo 3ª persona singular"
+        },
+        "pretendió": {
+          "word": "pretendió",
+          "meaning": "意图，企图",
+          "en": "intended, sought",
+          "es": "Tuvo la intención o aspiró a lograr un efecto o resultado determinado.",
+          "lemma": "pretender",
+          "pos": "verbo pretérito perfecto simple de indicativo 3ª persona singular"
+        },
+        "previa": {
+          "word": "previa",
+          "meaning": "先前的",
+          "en": "prior, previous",
+          "es": "Que ocurre, se dice o se hace antes de otra cosa.",
+          "lemma": "previo",
+          "pos": "adjetivo femenino singular"
+        },
+        "primera": {
+          "word": "primera",
+          "meaning": "第一，首次的",
+          "en": "first",
+          "es": "Que precede a todas las demás en el orden del tiempo, espacio o serie.",
+          "lemma": "primero",
+          "pos": "adjetivo ordinal femenino singular"
+        },
+        "pronombres": {
+          "word": "pronombres",
+          "meaning": "代词（复数）",
+          "en": "pronouns",
+          "es": "Clase de palabras sin significado léxico fijo que señalan o sustituyen a un sustantivo.",
+          "lemma": "pronombre",
+          "pos": "sustantivo masculino plural"
         }
       },
       "dict": {
@@ -33100,7 +33484,55 @@
         "género": "体裁，类型",
         "habría": "应该，需要（与 que 构成 habría que）",
         "idioma": "语言",
-        "idéntico": "完全相同的"
+        "idéntico": "完全相同的",
+        "imaginar": "想象",
+        "implícito": "隐含的，不言自明的",
+        "importancia": "重要性",
+        "información": "信息",
+        "injustificada": "无正当理由的，不合理的",
+        "intención": "意图，目的",
+        "intercambio": "交流，交换",
+        "interlocutores": "对话者，对话双方",
+        "interpretarse": "被理解，被解释",
+        "intervienen": "参与，介入，起作用",
+        "introducir": "引入，带来",
+        "lado": "边，旁（用于短语 de lado: 置于一旁，忽略）",
+        "le": "对其，给他/她（间接宾语代词）",
+        "lector": "读者",
+        "lengua": "语言",
+        "limita": "局限于（se limita: 仅局限）",
+        "lo": "…的事情/东西（中性冠词或代词）",
+        "luces": "明摆着，显然（用于 a todas luces）",
+        "mantiene": "保持，保留",
+        "matiz": "细微差别，意味",
+        "misma": "相同的，同一的",
+        "mismo": "相同的，同一的",
+        "modifican": "改变，更改",
+        "más": "更，更加",
+        "necesariamente": "必然地",
+        "nunca": "从未，绝不",
+        "número": "数量，数目",
+        "objetivo": "目标，目的",
+        "origen": "来源，母（用于 idioma de origen: 源语/母语）",
+        "original": "原始的，原文的",
+        "otra": "另一个，另外的",
+        "palabra": "单词，话语",
+        "palabras": "词语，词汇（复数）",
+        "para": "为了",
+        "participan": "参与",
+        "partida": "出发，起始（用于 de partida: 源头的）",
+        "pedir": "请求，要求",
+        "persona": "人",
+        "petición": "请求",
+        "por": "因为，通过，按（用于 por primera vez: 第一次）",
+        "posible": "可能的",
+        "precisamente": "恰恰，确切地",
+        "preguntarse": "自问，思考",
+        "presupone": "预设，推定",
+        "pretendió": "意图，企图",
+        "previa": "先前的",
+        "primera": "第一，首次的",
+        "pronombres": "代词（复数）"
       },
       "library": "core",
       "core_key": "C1:0",
@@ -33435,10 +33867,10 @@
   },
   "core_rotation_v34": 4,
   "teaching_api": {
-    "date": "2026-12-30",
-    "calls": 5,
-    "core": 2,
-    "news": 3
+    "date": "2026-12-31",
+    "calls": 2,
+    "core": 1,
+    "news": 1
   },
   "course_status_v34": {
     "authored_total": 30,
@@ -33456,22 +33888,22 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2026-12-30T21:28:39.084369+00:00",
+    "run_at": "2026-12-31T01:22:57.084356+00:00",
     "new_published": 0,
     "new_ids": [],
     "pending": 2,
-    "api_remaining": 0,
-    "api_error": "HTTP 503",
-    "next_retry_utc": "2026-12-30T18:29:32.302597+00:00"
+    "api_remaining": 3,
+    "api_error": "ReadTimeout",
+    "next_retry_utc": "2026-12-31T01:52:56.926504+00:00"
   },
   "api_health_v41": {
     "last_model": "gemini-3.8-flash",
     "last_scope": "news",
-    "last_attempt": "2026-12-30T17:59:31.490639+00:00",
+    "last_attempt": "2026-12-31T01:20:26.825635+00:00",
     "consecutive_failures": 1,
-    "retry_after": 1798655372.302597,
-    "last_error": "HTTP 503",
-    "last_http": 503,
-    "last_success": "2026-12-30T17:59:29.813648+00:00"
+    "retry_after": 1798681976.926504,
+    "last_error": "ReadTimeout",
+    "last_http": null,
+    "last_success": "2026-12-31T01:20:23.736864+00:00"
   }
 }
