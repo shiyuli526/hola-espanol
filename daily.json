@@ -34373,6 +34373,390 @@
           "meaning": "一个；某个（阴性）",
           "en": "a; one",
           "es": "Introduce un nombre femenino singular no identificado o indica una unidad."
+        },
+        "abiertas": {
+          "word": "abiertas",
+          "meaning": "未决的，尚未解决的",
+          "en": "unresolved, open",
+          "es": "Dicho de una duda, tema o cuestión: que todavía no ha recibido resolución definitiva.",
+          "lemma": "abierto",
+          "pos": "adjetivo femenino plural"
+        },
+        "aceptar": {
+          "word": "aceptar",
+          "meaning": "接受，认可",
+          "en": "to accept",
+          "es": "Admitir voluntariamente lo que se le ofrece o propone.",
+          "lemma": "aceptar",
+          "pos": "verbo en infinitivo"
+        },
+        "actividades": {
+          "word": "actividades",
+          "meaning": "活动，事项",
+          "en": "activities",
+          "es": "Conjunto de operaciones o tareas propias de una persona o entidad.",
+          "lemma": "actividad",
+          "pos": "sustantivo femenino plural"
+        },
+        "adecuada": {
+          "word": "adecuada",
+          "meaning": "恰当的，适合的",
+          "en": "appropriate, suitable",
+          "es": "Apropiada o acomodada a las condiciones o necesidades de algo o alguien.",
+          "lemma": "adecuado",
+          "pos": "adjetivo femenino singular"
+        },
+        "adoptada": {
+          "word": "adoptada",
+          "meaning": "被采纳的，被通过的",
+          "en": "adopted, taken",
+          "es": "Tomada, acordada o puesta en práctica tratándose de una decisión, resolución o medida.",
+          "lemma": "adoptar",
+          "pos": "participio femenino singular"
+        },
+        "afecta": {
+          "word": "afecta",
+          "meaning": "影响",
+          "en": "affects",
+          "es": "Produce alteración, repercusión o efecto en una persona o cosa.",
+          "lemma": "afectar",
+          "pos": "verbo presente de indicativo tercera persona del singular"
+        },
+        "afectará": {
+          "word": "afectará",
+          "meaning": "将影响",
+          "en": "will affect",
+          "es": "Producirá un efecto o consecuencia sobre alguien o algo en el futuro.",
+          "lemma": "afectar",
+          "pos": "verbo futuro simple de indicativo tercera persona del singular"
+        },
+        "afirma": {
+          "word": "afirma",
+          "meaning": "断言，声称",
+          "en": "states, asserts",
+          "es": "Asegura o da por cierta una proposición o hecho de manera explícita.",
+          "lemma": "afirmar",
+          "pos": "verbo presente de indicativo tercera persona del singular"
+        },
+        "ahí": {
+          "word": "ahí",
+          "meaning": "由（此）",
+          "en": "there (hence, from that)",
+          "es": "Adverbio demostrativo de lugar que, en la locución 'de ahí que', designa el punto de partida o la causa de una deducción.",
+          "lemma": "ahí",
+          "pos": "adverbio demostrativo"
+        },
+        "ajenos": {
+          "word": "ajenos",
+          "meaning": "与……不相干的，外部的",
+          "en": "external, alien",
+          "es": "Que no pertenecen a algo o no forman parte de su naturaleza o contexto.",
+          "lemma": "ajeno",
+          "pos": "adjetivo masculino plural"
+        },
+        "al": {
+          "word": "al",
+          "meaning": "向，对",
+          "en": "to the",
+          "es": "Contracción de la preposición 'a' y el artículo masculino 'el'.",
+          "lemma": "al",
+          "pos": "contracción prepositiva masculina singular"
+        },
+        "algunos": {
+          "word": "algunos",
+          "meaning": "一些，某些",
+          "en": "some",
+          "es": "Designa una parte indeterminada de un conjunto.",
+          "lemma": "alguno",
+          "pos": "determinante indefinido masculino plural"
+        },
+        "ampliará": {
+          "word": "ampliará",
+          "meaning": "将延长，将扩大",
+          "en": "will extend, will expand",
+          "es": "Hará mayor en duración o alcance en el futuro.",
+          "lemma": "ampliar",
+          "pos": "verbo futuro simple de indicativo tercera persona del singular"
+        },
+        "antemano": {
+          "word": "antemano",
+          "meaning": "预先，事先",
+          "en": "advance, beforehand",
+          "es": "Con anticipación o antelación, usado en la locución 'de antemano'.",
+          "lemma": "antemano",
+          "pos": "sustantivo masculino en locución adverbial"
+        },
+        "anticipen": {
+          "word": "anticipen",
+          "meaning": "预见，提前提出",
+          "en": "anticipate, foresee",
+          "es": "Prevean, sospechen o hagan presente con antelación un hecho o consecuencia.",
+          "lemma": "anticipar",
+          "pos": "verbo presente de subjuntivo tercera persona del plural"
+        },
+        "anuncia": {
+          "word": "anuncia",
+          "meaning": "宣布",
+          "en": "announces",
+          "es": "Hace saber públicamente una noticia, resolución o propósito.",
+          "lemma": "anunciar",
+          "pos": "verbo presente de indicativo tercera persona del singular"
+        },
+        "anuncio": {
+          "word": "anuncio",
+          "meaning": "公告，通知",
+          "en": "announcement, notice",
+          "es": "Acción y efecto de dar a conocer algo públicamente mediante palabras o escritos.",
+          "lemma": "anuncio",
+          "pos": "sustantivo masculino singular"
+        },
+        "aparente": {
+          "word": "aparente",
+          "meaning": "表面的，貌似的",
+          "en": "apparent, seeming",
+          "es": "Que se muestra a la vista o parece verdadero sin serlo necesariamente en el fondo.",
+          "lemma": "aparente",
+          "pos": "adjetivo invariable singular"
+        },
+        "aplicará": {
+          "word": "aplicará",
+          "meaning": "将实施，将运用",
+          "en": "will be applied, will implement",
+          "es": "Pondrá en práctica una medida o norma en el futuro.",
+          "lemma": "aplicar",
+          "pos": "verbo futuro simple de indicativo tercera persona del singular"
+        },
+        "arreglo": {
+          "word": "arreglo",
+          "meaning": "依据，按照",
+          "en": "accordance, agreement",
+          "es": "Regla, orden o conformidad; forma parte de la locución 'con arreglo a' que significa con sujeción a.",
+          "lemma": "arreglo",
+          "pos": "sustantivo masculino singular en locución prepositiva"
+        },
+        "atención": {
+          "word": "atención",
+          "meaning": "服务，接待",
+          "en": "care, service, attention",
+          "es": "Servicio, cuidado o trato dispensado a usuarios, clientes o pacientes.",
+          "lemma": "atención",
+          "pos": "sustantivo femenino singular"
+        },
+        "atribuir": {
+          "word": "atribuir",
+          "meaning": "归因于，归咎于",
+          "en": "to attribute, to assign",
+          "es": "Adjudicar a una persona determinada cualidad, intención o responsabilidad.",
+          "lemma": "atribuir",
+          "pos": "verbo en infinitivo"
+        },
+        "ausencia": {
+          "word": "ausencia",
+          "meaning": "缺乏，不存在",
+          "en": "absence, lack",
+          "es": "Falta de una cosa o cualidad en un determinado contexto.",
+          "lemma": "ausencia",
+          "pos": "sustantivo femenino singular"
+        },
+        "autoriza": {
+          "word": "autoriza",
+          "meaning": "赋予理由，容许",
+          "en": "authorizes, warrants",
+          "es": "Da fundamento, motivo o derecho a hacer o inferir algo.",
+          "lemma": "autorizar",
+          "pos": "verbo presente de indicativo tercera persona del singular"
+        },
+        "averiguar": {
+          "word": "averiguar",
+          "meaning": "查明，探究",
+          "en": "to find out, to ascertain",
+          "es": "Buscar la verdad hasta descubrir algo mediante indagaciones.",
+          "lemma": "averiguar",
+          "pos": "verbo en infinitivo"
+        },
+        "aún": {
+          "word": "aún",
+          "meaning": "还，仍",
+          "en": "still, yet",
+          "es": "Adverbio temporal que indica la continuidad de un estado o situación hasta el momento de que se trata.",
+          "lemma": "aún",
+          "pos": "adverbio temporal"
+        },
+        "cabría": {
+          "word": "cabría",
+          "meaning": "能够，可能适合",
+          "en": "could be possible, would be appropriate",
+          "es": "Sería oportuno, posible o adecuado en una circunstancia dada.",
+          "lemma": "caber",
+          "pos": "verbo condicional simple de indicativo tercera persona del singular"
+        },
+        "cambio": {
+          "word": "cambio",
+          "meaning": "变化，变动",
+          "en": "change",
+          "es": "Modificación o alteración de las características o el estado previo de algo.",
+          "lemma": "cambio",
+          "pos": "sustantivo masculino singular"
+        },
+        "cambios": {
+          "word": "cambios",
+          "meaning": "变化，调整（复数）",
+          "en": "changes",
+          "es": "Modificaciones o novedades producidas respecto a un orden previo.",
+          "lemma": "cambio",
+          "pos": "sustantivo masculino plural"
+        },
+        "cara": {
+          "word": "cara",
+          "meaning": "面向，对于",
+          "en": "face (view, facing)",
+          "es": "Presencia o aspecto, usada en la locución 'de cara a' que significa en atención a o con vistas a.",
+          "lemma": "cara",
+          "pos": "sustantivo femenino singular en locución prepositiva"
+        },
+        "claridad": {
+          "word": "claridad",
+          "meaning": "清晰，明了",
+          "en": "clarity",
+          "es": "Propiedad de lo que se percibe, concibe o expresa de manera inteligible y comprensible.",
+          "lemma": "claridad",
+          "pos": "sustantivo femenino singular"
+        },
+        "comunicación": {
+          "word": "comunicación",
+          "meaning": "沟通，公告",
+          "en": "communication, announcement",
+          "es": "Transmisión de información o mensaje emitido por escrito u oralmente hacia un público.",
+          "lemma": "comunicación",
+          "pos": "sustantivo femenino singular"
+        },
+        "con": {
+          "word": "con",
+          "meaning": "依据，带有",
+          "en": "with",
+          "es": "Preposición que denota el medio, la condición, o el criterio que fundamenta una acción.",
+          "lemma": "con",
+          "pos": "preposición"
+        },
+        "concreción": {
+          "word": "concreción",
+          "meaning": "具体化，明确细节",
+          "en": "specificity, concretion",
+          "es": "Precisión o detalle con que se expresa una idea, en contraposición a lo abstracto o vago.",
+          "lemma": "concreción",
+          "pos": "sustantivo femenino singular"
+        },
+        "consecuencias": {
+          "word": "consecuencias",
+          "meaning": "后果，影响",
+          "en": "consequences",
+          "es": "Hechos o acontecimientos que resultan de modo necesario o previsible de otro hecho anterior.",
+          "lemma": "consecuencia",
+          "pos": "sustantivo femenino plural"
+        },
+        "consistirán": {
+          "word": "consistirán",
+          "meaning": "将由……组成，内容将是",
+          "en": "will consist",
+          "es": "Estarán compuestas de determinadas partes o fundamentadas en ciertos elementos en el futuro.",
+          "lemma": "consistir",
+          "pos": "verbo futuro simple de indicativo tercera persona del plural"
+        },
+        "consistiría": {
+          "word": "consistiría",
+          "meaning": "会由……构成，会在于",
+          "en": "would consist",
+          "es": "Tendría su base, materia o fundamento en algo en una situación hipotética.",
+          "lemma": "consistir",
+          "pos": "verbo condicional simple de indicativo tercera persona del singular"
+        },
+        "contrarias": {
+          "word": "contrarias",
+          "meaning": "反对的",
+          "en": "opposed, contrary",
+          "es": "Dicho de personas: opuestas o desfavorables a una idea, propuesta o propósito.",
+          "lemma": "contrario",
+          "pos": "adjetivo femenino plural"
+        },
+        "contrario": {
+          "word": "contrario",
+          "meaning": "相反，对面",
+          "en": "contrary, opposite",
+          "es": "Lo que es enteramente opuesto o diferente de algo; forma parte de la locución 'por el contrario'.",
+          "lemma": "contrario",
+          "pos": "sustantivo masculino singular en locución adverbial"
+        },
+        "conveniencia": {
+          "word": "conveniencia",
+          "meaning": "必要性，适宜性",
+          "en": "advisability, propriety",
+          "es": "Utilidad, provecho o adecuación de realizar una determinada acción.",
+          "lemma": "conveniencia",
+          "pos": "sustantivo femenino singular"
+        },
+        "conviene": {
+          "word": "conviene",
+          "meaning": "应当，适合",
+          "en": "it is advisable, it is fitting",
+          "es": "Es oportuno, provechoso o moralmente recomendable hacer una cosa.",
+          "lemma": "convenir",
+          "pos": "verbo presente de indicativo tercera persona del singular"
+        },
+        "criterios": {
+          "word": "criterios",
+          "meaning": "标准，原则",
+          "en": "criteria",
+          "es": "Reglas o normas para conocer la verdad, juzgar o evaluar algo.",
+          "lemma": "criterio",
+          "pos": "sustantivo masculino plural"
+        },
+        "críticamente": {
+          "word": "críticamente",
+          "meaning": "批判性地，审慎地",
+          "en": "critically",
+          "es": "De manera analítica, reflexiva y evaluativa sin aceptar las cosas de forma pasiva.",
+          "lemma": "críticamente",
+          "pos": "adverbio de modo"
+        },
+        "cuando": {
+          "word": "cuando",
+          "meaning": "当……时",
+          "en": "when",
+          "es": "Conjunción temporal que denota el tiempo o la ocasión en que se verifica una acción.",
+          "lemma": "cuando",
+          "pos": "conjunción subordinante temporal"
+        },
+        "cuestionar": {
+          "word": "cuestionar",
+          "meaning": "质疑，提出异议",
+          "en": "to question, to dispute",
+          "es": "Poner en duda lo afirmado o la validez de algo que se da por cierto.",
+          "lemma": "cuestionar",
+          "pos": "verbo en infinitivo"
+        },
+        "cuestiones": {
+          "word": "cuestiones",
+          "meaning": "问题，议题",
+          "en": "matters, questions",
+          "es": "Puntos dudosos, materias o temas que están pendientes de resolver o discutir.",
+          "lemma": "cuestión",
+          "pos": "sustantivo femenino plural"
+        },
+        "cuándo": {
+          "word": "cuándo",
+          "meaning": "何时，什么时候",
+          "en": "when",
+          "es": "Adverbio interrogativo que inquiere el tiempo o momento en que se produce una acción.",
+          "lemma": "cuándo",
+          "pos": "adverbio interrogativo"
+        },
+        "decisión": {
+          "word": "decisión",
+          "meaning": "决定，决议",
+          "en": "decision",
+          "es": "Determinación o resolución que se toma sobre un asunto tras una reflexión.",
+          "lemma": "decisión",
+          "pos": "sustantivo femenino singular"
         }
       },
       "dict": {
@@ -34390,7 +34774,55 @@
         "las": "阴性复数定冠词；她们/它们（直接宾语）",
         "los": "阳性复数定冠词；他们/它们（直接宾语）",
         "un": "一个；某个",
-        "una": "一个；某个（阴性）"
+        "una": "一个；某个（阴性）",
+        "abiertas": "未决的，尚未解决的",
+        "aceptar": "接受，认可",
+        "actividades": "活动，事项",
+        "adecuada": "恰当的，适合的",
+        "adoptada": "被采纳的，被通过的",
+        "afecta": "影响",
+        "afectará": "将影响",
+        "afirma": "断言，声称",
+        "ahí": "由（此）",
+        "ajenos": "与……不相干的，外部的",
+        "al": "向，对",
+        "algunos": "一些，某些",
+        "ampliará": "将延长，将扩大",
+        "antemano": "预先，事先",
+        "anticipen": "预见，提前提出",
+        "anuncia": "宣布",
+        "anuncio": "公告，通知",
+        "aparente": "表面的，貌似的",
+        "aplicará": "将实施，将运用",
+        "arreglo": "依据，按照",
+        "atención": "服务，接待",
+        "atribuir": "归因于，归咎于",
+        "ausencia": "缺乏，不存在",
+        "autoriza": "赋予理由，容许",
+        "averiguar": "查明，探究",
+        "aún": "还，仍",
+        "cabría": "能够，可能适合",
+        "cambio": "变化，变动",
+        "cambios": "变化，调整（复数）",
+        "cara": "面向，对于",
+        "claridad": "清晰，明了",
+        "comunicación": "沟通，公告",
+        "con": "依据，带有",
+        "concreción": "具体化，明确细节",
+        "consecuencias": "后果，影响",
+        "consistirán": "将由……组成，内容将是",
+        "consistiría": "会由……构成，会在于",
+        "contrarias": "反对的",
+        "contrario": "相反，对面",
+        "conveniencia": "必要性，适宜性",
+        "conviene": "应当，适合",
+        "criterios": "标准，原则",
+        "críticamente": "批判性地，审慎地",
+        "cuando": "当……时",
+        "cuestionar": "质疑，提出异议",
+        "cuestiones": "问题，议题",
+        "cuándo": "何时，什么时候",
+        "decisión": "决定，决议"
       },
       "library": "core",
       "core_key": "C1:1",
@@ -34452,9 +34884,9 @@
   "core_rotation_v34": 4,
   "teaching_api": {
     "date": "2027-01-01",
-    "calls": 2,
-    "core": 1,
-    "news": 1
+    "calls": 4,
+    "core": 2,
+    "news": 2
   },
   "course_status_v34": {
     "authored_total": 30,
@@ -34472,24 +34904,22 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2027-01-01T01:39:07.762628+00:00",
-    "new_published": 1,
-    "new_ids": [
-      "core-c1-01"
-    ],
+    "run_at": "2027-01-01T14:59:32.350122+00:00",
+    "new_published": 0,
+    "new_ids": [],
     "pending": 1,
-    "api_remaining": 3,
+    "api_remaining": 1,
     "api_error": "HTTP 503",
-    "next_retry_utc": "2027-01-01T02:08:35.364676+00:00"
+    "next_retry_utc": "2027-01-01T15:29:32.187105+00:00"
   },
   "api_health_v41": {
     "last_model": "gemini-3.8-flash",
     "last_scope": "news",
-    "last_attempt": "2027-01-01T01:38:19.537656+00:00",
+    "last_attempt": "2027-01-01T14:59:25.465921+00:00",
     "consecutive_failures": 1,
-    "retry_after": 1798769315.364676,
+    "retry_after": 1798817372.187105,
     "last_error": "HTTP 503",
     "last_http": 503,
-    "last_success": "2027-01-01T01:38:17.240855+00:00"
+    "last_success": "2027-01-01T14:59:23.309514+00:00"
   }
 }
