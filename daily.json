@@ -34757,6 +34757,390 @@
           "es": "Determinación o resolución que se toma sobre un asunto tras una reflexión.",
           "lemma": "decisión",
           "pos": "sustantivo femenino singular"
+        },
+        "declaración": {
+          "word": "declaración",
+          "meaning": "声明",
+          "en": "declaration",
+          "es": "manifestación o exposición de algo, generalmente por escrito u oficialmente",
+          "lemma": "declaración",
+          "pos": "nombre femenino singular"
+        },
+        "declararían": {
+          "word": "declararían",
+          "meaning": "会宣布",
+          "en": "would declare",
+          "es": "manifestar o exponer algo de forma oficial o pública (condicional simple de tercera persona del plural)",
+          "lemma": "declarar",
+          "pos": "verbo de la tercera conjugación, condicional, tercera persona del plural"
+        },
+        "deducir": {
+          "word": "deducir",
+          "meaning": "推断",
+          "en": "deduce",
+          "es": "sacar una conclusión o consecuencia de algo",
+          "lemma": "deducir",
+          "pos": "verbo de la tercera conjugación, infinitivo"
+        },
+        "dejen": {
+          "word": "dejen",
+          "meaning": "停止",
+          "en": "let / leave / stop",
+          "es": "permitir o cesar en una acción (presente de subjuntivo de tercera persona del plural)",
+          "lemma": "dejar",
+          "pos": "verbo de la primera conjugación, subjuntivo presente, tercera persona del plural"
+        },
+        "del": {
+          "word": "del",
+          "meaning": "的",
+          "en": "of the",
+          "es": "contracción de la preposición de y el artículo masculino singular",
+          "lemma": "de",
+          "pos": "contracción gramatical"
+        },
+        "deliberada": {
+          "word": "deliberada",
+          "meaning": "故意的",
+          "en": "deliberate",
+          "es": "hecho con intención, propósito y premeditación (adjetivo femenino singular)",
+          "lemma": "deliberado",
+          "pos": "adjetivo femenino singular"
+        },
+        "dependen": {
+          "word": "dependen",
+          "meaning": "取决于",
+          "en": "depend",
+          "es": "estar condicionado por algo (presente de indicativo de tercera persona del plural)",
+          "lemma": "depender",
+          "pos": "verbo de la segunda conjugación, indicativo presente, tercera persona del plural"
+        },
+        "detalles": {
+          "word": "detalles",
+          "meaning": "细节",
+          "en": "details",
+          "es": "cada una de las partes en que se divide un asunto o materia (nombre masculino plural)",
+          "lemma": "detalle",
+          "pos": "nombre masculino plural"
+        },
+        "determinados": {
+          "word": "determinados",
+          "meaning": "特定的",
+          "en": "certain / specific",
+          "es": "específicos o concretos (adjetivo masculino plural)",
+          "lemma": "determinado",
+          "pos": "adjetivo masculino plural"
+        },
+        "dificulta": {
+          "word": "dificulta",
+          "meaning": "使困难",
+          "en": "hinders",
+          "es": "poner obstáculos para la ejecución de algo (presente de indicativo de tercera persona del singular)",
+          "lemma": "dificultar",
+          "pos": "verbo de la primera conjugación, indicativo presente, tercera persona del singular"
+        },
+        "difícil": {
+          "word": "difícil",
+          "meaning": "困难的",
+          "en": "difficult",
+          "es": "que encierra dificultad o requiere esfuerzo (adjetivo de una sola terminación, singular)",
+          "lemma": "difícil",
+          "pos": "adjetivo singular"
+        },
+        "distinción": {
+          "word": "distinción",
+          "meaning": "区分",
+          "en": "distinction",
+          "es": "acción de distinguir o diferenciar dos cosas",
+          "lemma": "distinción",
+          "pos": "nombre femenino singular"
+        },
+        "distinguir": {
+          "word": "distinguir",
+          "meaning": "区分",
+          "en": "distinguish",
+          "es": "reconocer la diferencia entre varias cosas",
+          "lemma": "distinguir",
+          "pos": "verbo de la tercera conjugación, infinitivo"
+        },
+        "ello": {
+          "word": "ello",
+          "meaning": "这",
+          "en": "it",
+          "es": "pronombre personal átono o tónico neutro que se refiere a un hecho ya mencionado",
+          "lemma": "ello",
+          "pos": "pronombre personal neutro singular"
+        },
+        "eludir": {
+          "word": "eludir",
+          "meaning": "避开",
+          "en": "evade",
+          "es": "evitar una dificultad o obligación con astucia",
+          "lemma": "eludir",
+          "pos": "verbo de la tercera conjugación, infinitivo"
+        },
+        "empleada": {
+          "word": "empleada",
+          "meaning": "使用的",
+          "en": "employed / used",
+          "es": "utilizada o puesta en práctica (participio femenino singular)",
+          "lemma": "emplear",
+          "pos": "participio femenino singular"
+        },
+        "entre": {
+          "word": "entre",
+          "meaning": "在...之间",
+          "en": "between / among",
+          "es": "preposición que denota situación en medio de dos o más cosas",
+          "lemma": "entre",
+          "pos": "preposición"
+        },
+        "enunciado": {
+          "word": "enunciado",
+          "meaning": "语句",
+          "en": "statement",
+          "es": "conjunto de palabras con que se expresa una idea (nombre masculino singular)",
+          "lemma": "enunciado",
+          "pos": "nombre masculino singular"
+        },
+        "equivalga": {
+          "word": "equivalga",
+          "meaning": "相当于",
+          "en": "be equivalent to",
+          "es": "tener el mismo valor o significado (presente de subjuntivo de tercera persona del singular)",
+          "lemma": "equivaler",
+          "pos": "verbo de la segunda conjugación, subjuntivo presente, tercera persona del singular"
+        },
+        "es": {
+          "word": "es",
+          "meaning": "是",
+          "en": "is",
+          "es": "existir o poseer una característica (presente de indicativo de tercera persona del singular del verbo ser)",
+          "lemma": "ser",
+          "pos": "verbo irregular, indicativo presente, tercera persona del singular"
+        },
+        "esa": {
+          "word": "esa",
+          "meaning": "那个",
+          "en": "that",
+          "es": "demostrativo femenino singular que indica algo cercano al oyente",
+          "lemma": "ese",
+          "pos": "demostrativo femenino singular"
+        },
+        "especificar": {
+          "word": "especificar",
+          "meaning": "明确说明",
+          "en": "specify",
+          "es": "explicar detalladamente algo",
+          "lemma": "especificar",
+          "pos": "verbo de la primera conjugación, infinitivo"
+        },
+        "estrategia": {
+          "word": "estrategia",
+          "meaning": "策略",
+          "en": "strategy",
+          "es": "serie de acciones planificadas para tomar decisiones en un asunto",
+          "lemma": "estrategia",
+          "pos": "nombre femenino singular"
+        },
+        "evaluar": {
+          "word": "evaluar",
+          "meaning": "评估",
+          "en": "evaluate",
+          "es": "estimar, apreciar o calcular el valor de algo",
+          "lemma": "evaluar",
+          "pos": "verbo de la primera conjugación, infinitivo"
+        },
+        "exigir": {
+          "word": "exigir",
+          "meaning": "要求",
+          "en": "demand",
+          "es": "pedir algo imperiosamente o como un derecho",
+          "lemma": "exigir",
+          "pos": "verbo de la tercera conjugación, infinitivo"
+        },
+        "exime": {
+          "word": "exime",
+          "meaning": "免除",
+          "en": "exempts",
+          "es": "librar de una obligación o carga (presente de indicativo de tercera persona del singular)",
+          "lemma": "eximir",
+          "pos": "verbo de la tercera conjugación, indicativo presente, tercera persona del singular"
+        },
+        "expectativas": {
+          "word": "expectativas",
+          "meaning": "期待",
+          "en": "expectations",
+          "es": "esperanzas o ilusiones de realizar algo (nombre femenino plural)",
+          "lemma": "expectativa",
+          "pos": "nombre femenino plural"
+        },
+        "explicaciones": {
+          "word": "explicaciones",
+          "meaning": "说明",
+          "en": "explanations",
+          "es": "declaraciones que aclaran una duda o materia (nombre femenino plural)",
+          "lemma": "explicación",
+          "pos": "nombre femenino plural"
+        },
+        "explícita": {
+          "word": "explícita",
+          "meaning": "明确的",
+          "en": "explicit",
+          "es": "expresado clara y formalmente (adjetivo femenino singular)",
+          "lemma": "explícito",
+          "pos": "adjetivo femenino singular"
+        },
+        "explícito": {
+          "word": "explícito",
+          "meaning": "明确的",
+          "en": "explicit",
+          "es": "expresado clara y formalmente (adjetivo masculino singular)",
+          "lemma": "explícito",
+          "pos": "adjetivo masculino singular"
+        },
+        "falta": {
+          "word": "falta",
+          "meaning": "缺乏",
+          "en": "lack",
+          "es": "carencia o escasez de algo necesario (nombre femenino singular)",
+          "lemma": "falta",
+          "pos": "nombre femenino singular"
+        },
+        "favorable": {
+          "word": "favorable",
+          "meaning": "有利的",
+          "en": "favorable",
+          "es": "que muestra apoyo o resulta propicio (adjetivo singular)",
+          "lemma": "favorable",
+          "pos": "adjetivo singular"
+        },
+        "fecunda": {
+          "word": "fecunda",
+          "meaning": "富有成效的",
+          "en": "fruitful",
+          "es": "fructífero o que produce mucho (adjetivo femenino singular)",
+          "lemma": "fecundo",
+          "pos": "adjetivo femenino singular"
+        },
+        "formulación": {
+          "word": "formulación",
+          "meaning": "表述",
+          "en": "formulation",
+          "es": "manera de expresar algo con términos precisos",
+          "lemma": "formulación",
+          "pos": "nombre femenino singular"
+        },
+        "formular": {
+          "word": "formular",
+          "meaning": "提出",
+          "en": "formulate",
+          "es": "enunciar de forma clara y ordenada",
+          "lemma": "formular",
+          "pos": "verbo de la primera conjugación, infinitivo"
+        },
+        "futuro": {
+          "word": "futuro",
+          "meaning": "将来",
+          "en": "future",
+          "es": "tiempo posterior al presente (nombre masculino singular)",
+          "lemma": "futuro",
+          "pos": "nombre masculino singular"
+        },
+        "fórmula": {
+          "word": "fórmula",
+          "meaning": "措辞",
+          "en": "formula / expression",
+          "es": "modo establecido de expresar algo (nombre femenino singular)",
+          "lemma": "fórmula",
+          "pos": "nombre femenino singular"
+        },
+        "generar": {
+          "word": "generar",
+          "meaning": "产生",
+          "en": "generate",
+          "es": "producir o crear algo",
+          "lemma": "generar",
+          "pos": "verbo de la primera conjugación, infinitivo"
+        },
+        "habrá": {
+          "word": "habrá",
+          "meaning": "会有",
+          "en": "there will be",
+          "es": "existirá o tendrá lugar (futuro simple de tercera persona del singular de haber)",
+          "lemma": "haber",
+          "pos": "verbo auxiliar, indicativo futuro, tercera persona del singular"
+        },
+        "haga": {
+          "word": "haga",
+          "meaning": "作",
+          "en": "make / do",
+          "es": "ejecutar una acción (presente de subjuntivo de tercera persona del singular)",
+          "lemma": "hacer",
+          "pos": "verbo de la segunda conjugación, subjuntivo presente, tercera persona del singular"
+        },
+        "horario": {
+          "word": "horario",
+          "meaning": "时间表",
+          "en": "schedule",
+          "es": "tiempo concertado para realizar una actividad (nombre masculino singular)",
+          "lemma": "horario",
+          "pos": "nombre masculino singular"
+        },
+        "imposibles": {
+          "word": "imposibles",
+          "meaning": "不可能的",
+          "en": "impossible",
+          "es": "que no puede suceder o realizarse (adjetivo plural)",
+          "lemma": "imposible",
+          "pos": "adjetivo plural"
+        },
+        "indeterminación": {
+          "word": "indeterminación",
+          "meaning": "不确定性",
+          "en": "indetermination",
+          "es": "falta de definición o precisión (nombre femenino singular)",
+          "lemma": "indeterminación",
+          "pos": "nombre femenino singular"
+        },
+        "inferencias": {
+          "word": "inferencias",
+          "meaning": "推论",
+          "en": "inferences",
+          "es": "deducciones lógicas a partir de premisas (nombre femenino plural)",
+          "lemma": "inferencia",
+          "pos": "nombre femenino plural"
+        },
+        "información": {
+          "word": "información",
+          "meaning": "信息",
+          "en": "information",
+          "es": "conjunto de datos procesados sobre algo (nombre femenino singular)",
+          "lemma": "información",
+          "pos": "nombre femenino singular"
+        },
+        "inmediata": {
+          "word": "inmediata",
+          "meaning": "立刻的",
+          "en": "immediate",
+          "es": "que sucede enseguida sin tardanza (adjetivo femenino singular)",
+          "lemma": "inmediato",
+          "pos": "adjetivo femenino singular"
+        },
+        "institución": {
+          "word": "institución",
+          "meaning": "机构",
+          "en": "institution",
+          "es": "organización fundada para un fin benéfico, educativo o público",
+          "lemma": "institución",
+          "pos": "nombre femenino singular"
+        },
+        "intención": {
+          "word": "intención",
+          "meaning": "意图",
+          "en": "intention",
+          "es": "determinación de la voluntad de hacia dónde dirigir una acción",
+          "lemma": "intención",
+          "pos": "nombre femenino singular"
         }
       },
       "dict": {
@@ -34822,7 +35206,55 @@
         "cuestionar": "质疑，提出异议",
         "cuestiones": "问题，议题",
         "cuándo": "何时，什么时候",
-        "decisión": "决定，决议"
+        "decisión": "决定，决议",
+        "declaración": "声明",
+        "declararían": "会宣布",
+        "deducir": "推断",
+        "dejen": "停止",
+        "del": "的",
+        "deliberada": "故意的",
+        "dependen": "取决于",
+        "detalles": "细节",
+        "determinados": "特定的",
+        "dificulta": "使困难",
+        "difícil": "困难的",
+        "distinción": "区分",
+        "distinguir": "区分",
+        "ello": "这",
+        "eludir": "避开",
+        "empleada": "使用的",
+        "entre": "在...之间",
+        "enunciado": "语句",
+        "equivalga": "相当于",
+        "es": "是",
+        "esa": "那个",
+        "especificar": "明确说明",
+        "estrategia": "策略",
+        "evaluar": "评估",
+        "exigir": "要求",
+        "exime": "免除",
+        "expectativas": "期待",
+        "explicaciones": "说明",
+        "explícita": "明确的",
+        "explícito": "明确的",
+        "falta": "缺乏",
+        "favorable": "有利的",
+        "fecunda": "富有成效的",
+        "formulación": "表述",
+        "formular": "提出",
+        "futuro": "将来",
+        "fórmula": "措辞",
+        "generar": "产生",
+        "habrá": "会有",
+        "haga": "作",
+        "horario": "时间表",
+        "imposibles": "不可能的",
+        "indeterminación": "不确定性",
+        "inferencias": "推论",
+        "información": "信息",
+        "inmediata": "立刻的",
+        "institución": "机构",
+        "intención": "意图"
       },
       "library": "core",
       "core_key": "C1:1",
@@ -34883,10 +35315,10 @@
   },
   "core_rotation_v34": 4,
   "teaching_api": {
-    "date": "2027-01-01",
-    "calls": 5,
-    "core": 2,
-    "news": 3
+    "date": "2027-01-02",
+    "calls": 2,
+    "core": 1,
+    "news": 1
   },
   "course_status_v34": {
     "authored_total": 30,
@@ -34904,22 +35336,22 @@
     "pending_dictionary_complete": 0
   },
   "update_status_v41": {
-    "run_at": "2027-01-01T21:44:08.927186+00:00",
+    "run_at": "2027-01-02T01:39:27.984611+00:00",
     "new_published": 0,
     "new_ids": [],
     "pending": 1,
-    "api_remaining": 0,
-    "api_error": "",
-    "next_retry_utc": null
+    "api_remaining": 3,
+    "api_error": "ReadTimeout",
+    "next_retry_utc": "2027-01-02T02:09:27.828513+00:00"
   },
   "api_health_v41": {
-    "last_model": "gemini-3.6-flash",
+    "last_model": "gemini-3.8-flash",
     "last_scope": "news",
-    "last_attempt": "2027-01-01T18:28:48.259608+00:00",
-    "consecutive_failures": 0,
-    "retry_after": 0,
-    "last_error": "",
-    "last_http": 200,
-    "last_success": "2027-01-01T18:30:47.330991+00:00"
+    "last_attempt": "2027-01-02T01:36:57.721467+00:00",
+    "consecutive_failures": 1,
+    "retry_after": 1798855767.828513,
+    "last_error": "ReadTimeout",
+    "last_http": null,
+    "last_success": "2027-01-02T01:36:55.160462+00:00"
   }
 }
